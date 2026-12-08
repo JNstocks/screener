@@ -515,7 +515,6 @@ AEE,Ameren,USA
 AEM.TO,Agnico Eagle Mines Limited,Kanada
 AENA.MC,AENA,Spanien
 AEP,American Electric Power,USA
-AES,AES Corporation,USA
 AFI.AX,Australian Foundation Investment Company,Australien
 AFL,Aflac,USA
 AFX.DE,Carl Zeiss Meditec,Deutschland
@@ -1620,6 +1619,7 @@ RI.PA,Pernod Ricard,Frankreich
 RIO.AX,Rio Tinto,Australien
 RIO.L,Rio Tinto,Grossbritannien
 RJF,Raymond James Financial,USA
+RKT,Rocket Companies,USA
 RKT.L,Reckitt,Grossbritannien
 RL,Ralph Lauren Corporation,USA
 RMD,ResMed,USA
@@ -1718,6 +1718,7 @@ SMCI,Supermicro,USA
 SMIN.L,Smiths Group,Grossbritannien
 SMR.AX,Stanmore Resources,Australien
 SMT.L,Scottish Mortgage Investment Trust,Grossbritannien
+SN,SharkNinja,USA
 SN.L,Smith & Nephew,Grossbritannien
 SNA,Snap-on,USA
 SNDK,Sandisk,USA
@@ -1787,7 +1788,6 @@ TCS.NS,Tata Consultancy Services,Indien
 TD.TO,Toronto-Dominion Bank,Kanada
 TDG,TransDigm Group,USA
 TDY,Teledyne Technologies,USA
-TECH,Bio-Techne,USA
 TECHM.NS,Tech Mahindra,Indien
 TECK.TO,Teck Resources Limited,Kanada
 TEF.MC,Telefónica,Spanien
