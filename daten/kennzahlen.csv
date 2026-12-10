@@ -1,569 +1,496 @@
 ticker,name,land,kurs,aend_1m,aend_ytd,vom_hoch_pct,rsi14,zum_tief_pct,aend_3m,aend_12m,position_spanne,tief52,hoch52,marktkap_mrd,sektor,waehrung
-0881.HK,Zhongsheng Group,Hongkong,1.55,-25.7,-86.7,-88.0,34.0,9.9,-53.4,-87.0,1,1.41,12.92,10.8,Consumer Cyclical,HKD
-BRKM5.SA,Braskem,Brasilien,1.9,-37.3,-75.5,-85.0,29.9,2.7,-61.5,-75.0,0,1.85,12.7,3.9,Basic Materials,BRL
-LAC.TO,Lithium Americas Corp.,Kanada,1.67,-41.8,-74.5,-81.0,26.4,0.0,-62.1,-77.3,0,1.67,8.8,1.7,Basic Materials,CAD
-LTR.AX,Liontown Resources,Australien,0.51,-25.4,-68.2,-80.5,36.7,0.0,-51.9,-65.6,0,0.51,2.64,4.1,Basic Materials,AUD
-EFR.TO,Energy Fuels Inc.,Kanada,8.0,-22.5,-65.1,-78.7,37.9,13.2,-60.2,-62.9,3,7.07,37.55,5.2,Energy,CAD
-5706.T,5706,Japan,1242.5,-22.6,-32.5,-77.2,39.2,15.9,-51.0,-28.2,4,1072.0,5456.7,1680.8,Industrials,JPY
-DYL.AX,Deep Yellow,Australien,0.69,-20.6,-64.3,-76.1,44.1,12.1,-50.9,-62.3,3,0.62,2.91,1.4,Energy,AUD
-1024.HK,Kuaishou,Hongkong,20.7,-28.6,-68.2,-74.6,31.8,6.0,-36.0,-69.2,2,19.52,81.55,173.3,Communication Services,HKD
-CTD.AX,Corporate Travel Management,Australien,4.32,21.0,-73.1,-73.1,64.7,116.0,75.6,-73.1,16,2.0,16.07,0.0,unbekannt,
-GQG.AX,GQG Partners,Australien,0.47,-51.0,-69.4,-72.9,23.2,0.0,-55.3,-69.1,0,0.47,1.75,4.3,Financial Services,AUD
-DRO.AX,Droneshield,Australien,1.3,1.2,-61.0,-72.6,52.2,25.0,-21.7,-38.4,7,1.04,4.74,1.8,Industrials,AUD
-CVCB3.SA,CVC Brasil,Brasilien,0.75,-8.5,-65.9,-72.4,37.4,8.7,-58.1,-60.1,3,0.69,2.72,0.7,Consumer Cyclical,BRL
-GSY.TO,goeasy Ltd.,Kanada,38.6,-14.5,-70.6,-72.2,44.5,35.4,-9.4,-68.3,9,28.5,138.72,0.7,Financial Services,CAD
-CIA.AX,Champion Iron,Australien,1.91,-13.3,-68.6,-70.9,48.7,17.5,-41.4,-68.4,6,1.63,6.59,1.9,Basic Materials,AUD
-CSNA3.SA,CSN,Brasilien,3.3,-18.5,-62.1,-69.7,35.4,1.9,-48.3,-60.9,1,3.24,10.89,6.0,Basic Materials,BRL
-5803.T,5803,Japan,2385.0,-22.6,-21.4,-69.4,37.1,15.6,-51.4,-16.6,6,2062.5,7791.61,9379.5,Industrials,JPY
-LLC.AX,Lendlease,Australien,1.58,-37.1,-67.8,-68.6,32.4,3.9,-43.8,-67.7,2,1.52,5.03,2.2,Real Estate,AUD
-4DX.AX,4DMedical,Australien,2.18,-7.2,-52.0,-67.9,40.5,7.4,-35.1,6.9,3,2.03,6.8,2.2,Healthcare,AUD
-6976.T,6976,Japan,7470.0,12.3,106.6,-66.9,50.2,135.1,-15.2,136.8,22,3176.98,22542.88,1378.5,Technology,JPY
-5801.T,5801,Japan,2041.0,2.0,95.5,-66.0,44.5,127.7,-43.3,128.5,22,896.24,5996.52,2854.1,Industrials,JPY
-FICO,Fair Isaac,USA,644.11,-8.6,-60.8,-65.1,32.9,8.7,-34.5,-64.2,4,592.47,1844.98,23.5,Technology,USD
-IVN.TO,Ivanhoe Mines Ltd.,Kanada,6.61,-23.0,-58.8,-64.9,37.1,8.9,-50.9,-55.1,4,6.07,18.81,16.3,Basic Materials,CAD
-0960.HK,Longfor Properties,Hongkong,3.66,-16.0,-57.7,-64.8,41.8,13.8,-39.8,-62.8,6,3.22,10.41,44.4,Real Estate,HKD
-COIN,Coinbase,USA,98.67,-26.8,-58.3,-64.4,34.7,8.0,-43.5,-63.4,4,91.32,277.36,39.2,Financial Services,USD
-0241.HK,Alibaba Health,Hongkong,2.67,-12.4,-45.3,-63.3,44.3,4.1,-12.3,-48.2,2,2.57,7.3,52.5,Healthcare,HKD
-PLS.AX,PLS Group,Australien,2.47,-15.1,-42.2,-63.0,38.0,0.0,-45.4,-39.5,0,2.47,6.68,15.7,Basic Materials,AUD
-ALB,Albemarle Corporation,USA,79.71,-19.7,-44.2,-62.8,33.3,0.0,-36.5,-35.6,0,79.7,214.35,16.1,Basic Materials,USD
-RDDT,Reddit,USA,96.7,1.7,-60.0,-62.7,42.0,13.3,-34.0,-58.7,7,85.33,258.93,0.0,unbekannt,
-9984.T,9984,Japan,3290.0,-3.2,-28.5,-61.9,44.3,22.0,-34.2,-14.3,10,2696.5,8624.4,32706.1,Communication Services,JPY
-ASM.TO,Avino Silver & Gold Mines Ltd.,Kanada,5.81,-16.2,-28.4,-61.9,46.3,19.5,-42.7,-23.9,9,4.86,15.26,1.7,Basic Materials,CAD
-FIS,Fidelity National Information Services,USA,25.19,-12.3,-60.4,-61.5,32.9,0.0,-33.1,-60.8,0,25.19,65.45,22.2,Technology,USD
-9888.HK,Baidu,Hongkong,62.2,-22.0,-56.7,-61.2,33.9,4.0,-32.5,-46.2,2,59.8,160.5,273.5,Communication Services,HKD
-7735.T,7735,Japan,7547.0,-4.7,-4.4,-61.1,39.0,21.9,-41.5,23.6,10,6189.89,19406.23,2699.2,Technology,JPY
-COGN3.SA,Cogna,Brasilien,1.79,28.8,-42.5,-60.8,47.3,29.7,-25.4,-47.4,13,1.38,4.57,4.2,Consumer Defensive,BRL
-INTC,Intel,USA,55.35,-1.7,40.6,-60.7,39.8,53.5,-47.9,33.7,18,36.05,140.94,541.8,Technology,USD
-ORCL,Oracle Corporation,USA,97.18,-16.3,-49.7,-60.6,36.3,2.5,-39.7,-54.7,2,94.8,246.38,433.6,Technology,USD
-8267.T,8267,Japan,1126.5,-12.9,-54.3,-60.5,37.5,0.7,-19.0,-59.2,0,1119.0,2852.79,3801.3,Consumer Cyclical,JPY
-WDC,Western Digital,USA,298.52,13.2,59.3,-60.0,45.8,79.8,-38.1,77.0,23,166.0,745.59,175.4,Technology,USD
-RHM.DE,Rheinmetall,Deutschland,778.1,-4.3,-50.9,-59.1,43.3,12.2,-23.1,-50.4,7,693.4,1901.0,56.1,Industrials,EUR
-APTV,Aptiv,USA,36.36,-7.8,-53.6,-59.0,37.4,2.9,-18.3,-52.4,2,35.33,88.67,10.5,Consumer Cyclical,USD
-AG.TO,First Majestic Silver Corp.,Kanada,18.04,-19.4,-18.0,-58.5,45.6,17.7,-38.3,-13.1,10,15.33,43.52,13.2,Basic Materials,CAD
-3436.T,3436,Japan,2205.5,23.0,52.6,-58.4,49.3,80.6,-30.0,90.3,24,1221.2,5307.0,1371.0,Technology,JPY
-CLS.TO,Celestica Inc.,Kanada,272.73,-13.3,-34.2,-58.2,37.6,1.3,-40.7,-39.3,1,269.23,652.82,58.7,Technology,CAD
-GLW,Corning Inc.,USA,106.85,0.9,18.7,-58.0,44.2,26.3,-36.4,25.2,13,84.58,254.61,142.7,Technology,USD
-CIEN,Ciena,USA,263.74,8.4,7.2,-57.9,44.7,29.3,-22.0,30.8,14,203.9,627.0,60.7,Technology,USD
-5802.T,5802,Japan,1465.0,2.1,-10.9,-57.7,45.8,18.8,-29.7,-1.4,10,1233.5,3461.1,7443.6,Consumer Cyclical,JPY
-INTU,Intuit,USA,283.0,-17.1,-54.4,-57.6,41.2,12.0,-9.4,-57.4,7,252.77,667.14,94.6,Technology,USD
-GDG.AX,Generation Development Group,Australien,2.63,-17.6,-55.2,-57.5,40.4,5.6,-16.2,-53.0,4,2.49,6.19,1.5,Financial Services,AUD
-BYD.TO,Boyd Group Services Inc.,Kanada,105.57,-17.0,-51.0,-56.9,41.6,8.7,-8.3,-55.0,6,97.11,244.99,3.7,Consumer Cyclical,CAD
-FLEX,Flex Ltd.,USA,69.98,0.3,9.9,-56.8,42.4,19.0,-37.9,12.1,11,58.83,162.07,46.6,Technology,USD
-LRCX,Lam Research,USA,188.97,-5.6,2.6,-56.3,40.4,22.5,-40.0,19.6,12,154.28,432.18,415.9,Technology,USD
-BESI.AS,BE Semiconductors,Niederlande,139.85,-2.5,-5.6,-56.3,42.5,8.8,-26.0,0.2,6,128.49,320.3,18.5,Technology,EUR
-AMAT,Applied Materials,USA,316.38,-4.8,18.3,-56.1,41.3,28.1,-32.4,18.7,15,247.02,721.14,402.7,Technology,USD
-6981.T,6981,Japan,5388.0,9.2,64.0,-55.8,46.8,77.1,-21.6,78.8,26,3042.8,12196.43,14990.3,Technology,JPY
-PXA.AX,Pexa Group,Australien,7.05,-4.6,-47.4,-55.7,60.9,13.7,3.7,-49.9,9,6.2,15.92,1.4,Technology,AUD
-HAPV3.SA,Grupo Hapvida,Brasilien,7.32,75.1,-49.7,-55.6,60.7,83.9,-0.1,-48.1,27,3.98,16.49,3.2,Financial Services,BRL
-LULU,Lululemon Athletica,USA,96.12,-13.2,-54.4,-55.5,37.4,4.6,-3.6,-49.4,3,91.88,215.88,13.6,Consumer Cyclical,USD
-EVT.DE,Evotec,Deutschland,2.92,-7.6,-47.0,-55.4,55.5,19.6,-6.8,-46.8,12,2.44,6.55,0.6,Healthcare,EUR
-BSX,Boston Scientific,USA,44.07,3.1,-53.5,-55.3,49.7,6.0,-2.0,-54.8,4,41.58,98.65,75.1,Healthcare,USD
-KGX.DE,KION Group,Deutschland,31.16,-9.2,-54.7,-55.0,44.3,6.7,-32.4,-51.9,5,29.2,69.26,5.5,Industrials,EUR
-1378.HK,China Hongqiao Group,Hongkong,17.19,-12.2,-46.6,-54.8,41.8,7.0,-29.7,-42.9,5,16.07,38.07,222.9,Basic Materials,HKD
-0968.HK,Xinyi Solar,Hongkong,1.68,-19.8,-44.9,-54.4,39.8,3.7,-22.4,-47.5,3,1.62,3.69,20.7,Technology,HKD
-FSLR,First Solar,USA,145.04,-27.9,-47.1,-54.4,36.4,5.4,-28.6,-43.7,4,137.59,318.25,24.2,Technology,USD
-PODD,Insulet Corporation,USA,137.6,-6.1,-51.4,-54.0,46.2,5.5,-0.2,-54.8,4,130.47,299.17,9.9,Healthcare,USD
-GBF.DE,Bilfinger,Deutschland,57.0,-7.2,-46.5,-54.0,42.8,5.7,-29.2,-43.7,4,53.95,123.87,2.8,Industrials,EUR
-AIXA.DE,Aixtron,Deutschland,27.94,-8.1,43.0,-53.8,43.6,70.1,-26.2,58.0,26,16.42,60.42,4.7,Technology,EUR
-KLAC,KLA Corporation,USA,139.71,1.0,10.2,-53.6,44.7,19.8,-23.5,15.6,13,116.59,300.91,266.2,Technology,USD
-MRVL,Marvell Technology,USA,146.79,4.0,64.5,-53.6,43.0,99.3,-37.5,48.7,30,73.66,316.28,199.3,Technology,USD
-HFG.DE,HelloFresh,Deutschland,2.86,-4.3,-51.7,-53.5,42.4,25.2,0.4,-51.8,15,2.29,6.16,0.5,Consumer Defensive,EUR
-ON,ON Semiconductor,USA,62.22,-1.7,9.7,-53.5,41.6,16.7,-12.3,13.7,11,53.33,133.93,32.2,Technology,USD
-AAI.AX,Alcoa,Australien,54.5,-9.5,-31.8,-53.2,44.7,6.3,-19.2,-17.6,5,51.26,116.46,18.5,Basic Materials,AUD
-DML.TO,Denison Mines Corp.,Kanada,2.8,-15.7,-32.4,-53.1,45.9,16.2,-39.5,-26.3,11,2.41,5.97,4.0,Energy,CAD
-IGO.AX,IGO,Australien,4.72,-9.6,-42.2,-52.7,42.6,4.9,-37.7,-32.0,4,4.5,9.97,6.0,Basic Materials,AUD
-1211.HK,BYD Company,Hongkong,53.4,-25.8,-45.7,-52.6,26.7,0.0,-34.7,-45.2,0,53.4,112.66,804.6,Consumer Cyclical,HKD
-0285.HK,BYD Electronics,Hongkong,17.04,-20.7,-51.4,-52.4,31.9,0.0,-31.6,-49.2,0,17.04,35.83,53.2,Technology,HKD
-ECOR3.SA,EcoRodovias,Brasilien,7.02,43.9,-30.7,-52.4,48.1,43.9,-8.1,-32.7,22,4.88,14.75,4.1,Industrials,BRL
-PDN.AX,Paladin Energy,Australien,6.93,-20.2,-31.6,-52.3,47.7,18.5,-32.6,-22.7,12,5.85,14.54,4.6,Energy,AUD
-GIL.TO,Gildan Activewear Inc.,Kanada,47.75,-6.6,-43.6,-50.8,38.0,1.6,-31.1,-40.1,2,46.98,97.01,14.4,Consumer Cyclical,CAD
-LITE,Lumentum,USA,557.22,3.5,44.3,-50.8,44.2,76.3,-43.7,68.1,29,316.15,1133.4,0.0,unbekannt,
-6618.HK,JD Health,Hongkong,34.32,-19.9,-39.1,-50.7,40.9,7.3,-2.7,-46.0,6,31.98,69.65,126.0,Healthcare,HKD
-IGG.L,IG Group,Grossbritannien,960.0,2.6,-26.5,-50.5,49.2,5.5,-29.1,-16.9,5,910.0,1937.79,4.5,Financial Services,GBp
-9988.HK,Alibaba Group,Hongkong,85.8,-15.6,-42.4,-50.5,41.9,6.5,-21.9,-44.5,6,80.55,173.31,2299.1,Consumer Cyclical,HKD
-6506.T,6506,Japan,3772.0,5.4,-23.0,-50.4,51.5,18.6,-16.2,-0.9,13,3180.0,7598.56,1408.6,Industrials,JPY
-PPTA.TO,Perpetua Resources Corp.,Kanada,25.29,-15.2,-24.9,-50.3,53.9,23.4,-26.2,-29.5,16,20.5,50.89,4.4,Basic Materials,CAD
-NOW,ServiceNow,USA,86.17,-15.5,-41.6,-50.3,30.5,3.8,-34.3,-49.6,4,83.0,173.5,128.2,Technology,USD
-7012.T,7012,Japan,1798.5,-11.2,-18.5,-50.3,48.3,21.6,-26.0,-7.0,15,1479.5,3621.35,2488.2,Industrials,JPY
-0175.HK,Geely Auto,Hongkong,12.15,-15.6,-31.5,-50.1,33.8,2.4,-26.8,-26.9,2,11.86,24.34,192.2,Consumer Cyclical,HKD
-5713.T,5713,Japan,6345.0,-19.4,-1.7,-50.0,42.2,33.6,-36.9,35.4,20,4748.83,12686.23,2573.5,Basic Materials,JPY
-1928.HK,Sands China,Hongkong,10.18,-9.8,-45.2,-50.0,42.7,4.9,-23.2,-48.9,5,9.7,20.36,114.6,Consumer Cyclical,HKD
-ABRA.TO,AbraSilver Resource Corp.,Kanada,9.51,-21.9,-10.2,-50.0,42.8,16.1,-42.1,-3.7,12,8.19,19.02,0.0,unbekannt,
-9992.HK,Pop Mart,Hongkong,132.9,-9.3,-30.0,-49.9,37.8,3.4,-14.9,-37.1,3,128.5,265.1,202.1,Consumer Cyclical,HKD
-ATS.TO,ATS Corporation,Kanada,24.52,-2.2,-36.0,-49.9,43.2,3.8,-8.2,-35.0,4,23.63,48.99,2.8,Industrials,CAD
-RYM.AX,Ryman Healthcare,Australien,1.3,-13.9,-49.2,-49.8,34.6,1.2,-18.2,-46.7,1,1.29,2.6,1.5,Healthcare,AUD
-6963.T,6963,Japan,2968.5,4.8,32.0,-49.8,45.0,46.7,-37.0,48.6,24,2023.15,5919.22,0.0,unbekannt,
-5631.T,5631,Japan,5164.0,-4.8,-34.9,-49.7,47.0,21.1,-28.7,-39.9,15,4263.0,10269.89,575.1,Industrials,JPY
-EZTC3.SA,Eztec,Brasilien,9.86,8.7,-26.3,-49.7,42.0,10.9,-25.0,-36.6,9,8.89,19.61,3.0,Real Estate,BRL
-0992.HK,Lenovo,Hongkong,18.86,-0.8,101.1,-49.6,47.0,122.3,-41.6,98.9,36,8.48,37.4,0.0,unbekannt,
-CYL.AX,Catalyst Metals,Australien,4.87,7.3,-34.0,-49.5,61.5,39.5,-23.7,-19.8,22,3.49,9.64,1.6,Basic Materials,AUD
-SVM.TO,Silvercorp Metals Inc.,Kanada,10.83,-21.0,-5.2,-49.5,45.4,15.2,-37.4,-0.8,12,9.4,21.46,3.7,Basic Materials,CAD
-6146.T,6146,Japan,44600.0,5.1,-11.9,-49.4,46.4,9.9,-17.2,5.3,8,40590.0,88177.48,7101.4,Technology,JPY
-CSGP,CoStar Group,USA,34.59,13.2,-47.3,-49.3,60.9,28.3,16.9,-49.1,19,26.95,68.23,13.1,Real Estate,USD
-HOOD,Robinhood Markets,USA,69.38,-14.3,-39.8,-49.1,39.5,11.6,-39.8,-47.4,10,62.17,136.43,85.9,Financial Services,USD
-APE.AX,Eagers Automotive,Australien,14.32,-7.1,-39.8,-49.0,40.3,5.0,-27.5,-39.9,5,13.64,28.09,6.6,Consumer Cyclical,AUD
-CURA.TO,"Curaleaf Holdings, Inc.",Kanada,9.94,-21.6,-7.4,-48.9,37.6,25.5,-29.5,-12.6,17,7.92,19.47,3.5,Healthcare,CAD
-7201.T,7201,Japan,238.0,-14.7,-39.4,-48.7,37.6,2.7,-24.9,-35.3,3,231.8,463.8,1153.8,Consumer Cyclical,JPY
-8035.T,8035,Japan,8039.0,-5.3,10.7,-48.6,41.8,34.8,-24.0,31.4,21,5961.58,15643.87,26883.5,Technology,JPY
-AMER3.SA,Americanas,Brasilien,3.91,-6.9,-22.1,-48.6,40.5,15.3,-26.5,-34.2,12,3.39,7.61,0.7,Consumer Cyclical,BRL
-CCO.TO,Cameco Corporation,Kanada,93.2,-12.1,-31.0,-48.6,44.1,12.4,-32.7,-26.0,10,82.89,181.18,59.0,Energy,CAD
-IFX.DE,Infineon Technologies,Deutschland,45.4,-0.8,19.5,-48.4,44.4,30.3,-20.3,21.6,20,34.83,88.0,80.2,Technology,EUR
-RENT3.SA,Localiza,Brasilien,28.12,-3.3,-32.7,-48.4,37.5,2.6,-22.4,-34.6,3,27.41,54.51,37.0,Industrials,BRL
-MRVE3.SA,MRV,Brasilien,5.39,31.5,-30.2,-48.3,52.3,34.4,-3.9,-42.0,21,4.01,10.43,2.7,Real Estate,BRL
-9501.T,9501,Japan,415.5,-2.8,-42.1,-48.1,38.5,1.3,-27.0,-45.7,1,410.1,800.6,828.3,Utilities,JPY
-6753.T,6753,Japan,424.0,-21.2,-46.7,-48.1,25.3,0.2,-33.9,-45.4,0,423.0,817.3,438.7,Technology,JPY
-6723.T,6723,Japan,2674.0,4.5,20.2,-47.8,46.3,49.7,-18.7,52.4,27,1786.07,5123.0,6845.8,Technology,JPY
-NIC.AX,Nickel Industries,Australien,0.57,-10.2,-36.1,-47.7,40.8,3.6,-27.7,-23.8,4,0.56,1.1,3.6,Basic Materials,AUD
-ASB.AX,Austal,Australien,4.58,2.2,-32.4,-47.7,57.1,35.1,5.0,-28.7,22,3.39,8.76,1.8,Industrials,AUD
-4755.T,4755,Japan,546.7,-16.0,-45.5,-47.6,42.0,6.9,-25.6,-40.4,7,511.5,1043.0,1666.6,Consumer Cyclical,JPY
-EDR.TO,Endeavour Silver Corp.,Kanada,10.16,-13.9,-18.1,-47.4,50.5,25.1,-34.0,-15.4,18,8.12,19.33,4.4,Basic Materials,CAD
-NKE,"Nike, Inc.",USA,34.38,-9.9,-43.6,-47.3,42.8,5.6,-6.9,-45.8,6,32.55,65.29,60.4,Consumer Cyclical,USD
-6361.T,6361,Japan,3559.0,9.7,-7.9,-47.2,48.4,12.4,-18.9,-4.6,11,3165.0,6739.22,0.0,unbekannt,
-CAT,Caterpillar Inc.,USA,563.4,0.9,-5.0,-46.9,41.3,10.4,-30.8,-5.8,10,510.45,1060.41,0.0,unbekannt,
-NRG,NRG Energy,USA,97.07,9.9,-40.7,-46.6,50.5,20.5,-15.4,-39.6,16,80.55,181.92,26.5,Utilities,USD
-9961.HK,Trip.com Group,Hongkong,325.6,-7.1,-44.2,-46.5,51.1,10.0,2.8,-40.1,9,296.0,609.0,219.9,Consumer Cyclical,HKD
-2015.HK,Li Auto,Hongkong,41.32,-17.9,-39.3,-46.2,38.6,0.0,-13.2,-41.2,0,41.32,76.85,93.2,Consumer Cyclical,HKD
-COHR,Coherent Corp.,USA,230.5,19.5,18.6,-46.0,49.5,35.8,-24.0,26.8,24,169.76,426.89,63.7,Technology,USD
-K.TO,Kinross Gold Corporation,Kanada,27.91,-13.2,-27.7,-45.9,45.6,12.5,-33.0,-25.6,12,24.81,51.61,44.9,Basic Materials,CAD
-FRES.L,Fresnillo plc,Grossbritannien,2412.0,-4.0,-28.0,-45.8,52.6,16.2,-20.9,-10.4,14,2076.0,4446.56,21.2,Basic Materials,GBp
-JUN3.DE,Jungheinrich,Deutschland,20.48,-9.3,-42.5,-45.7,40.6,3.4,-22.6,-40.1,4,19.8,37.71,2.5,Industrials,EUR
-2618.HK,JD Logistics,Hongkong,8.71,-19.0,-26.3,-45.7,36.5,3.4,-19.9,-30.0,4,8.42,16.05,74.9,Industrials,HKD
-NVDA,Nvidia,USA,129.86,-30.3,-31.0,-45.6,31.5,3.6,-41.8,-28.5,4,125.33,238.86,0.0,unbekannt,
-CSAN3.SA,Cosan,Brasilien,3.71,48.4,-29.3,-45.4,55.3,64.9,-2.9,-39.8,32,2.25,6.8,13.1,Energy,BRL
-BE,Bloom Energy,USA,188.74,8.9,91.2,-45.4,47.5,145.2,-29.9,58.4,42,76.97,345.85,0.0,unbekannt,
-STMPA.PA,STMicroelectronics,Frankreich,37.85,0.6,62.6,-45.3,45.5,74.7,-15.0,71.8,34,21.66,69.25,41.6,Technology,EUR
-ARB.AX,ARB Corporation,Australien,17.17,-8.2,-44.2,-45.3,45.7,4.3,-5.3,-43.6,5,16.47,31.38,1.6,Consumer Cyclical,AUD
-NDA.DE,Aurubis,Deutschland,120.2,-12.6,-3.8,-45.2,41.2,12.2,-33.4,1.8,12,107.1,219.2,7.3,Industrials,EUR
-MIN.AX,Mineral Resources,Australien,40.21,-17.9,-26.5,-45.2,41.1,7.4,-32.3,-21.1,8,37.43,73.35,0.0,unbekannt,
-MU,Micron Technology,USA,665.15,-3.6,111.0,-45.2,42.9,195.3,-35.3,180.7,45,225.26,1213.18,0.0,unbekannt,
-CS.TO,Capstone Copper Corp.,Kanada,9.15,-21.8,-32.6,-45.1,43.6,14.5,-42.9,-30.0,13,7.99,16.66,9.6,Basic Materials,CAD
-KER.PA,Kering,Frankreich,171.6,-8.3,-42.8,-45.1,35.0,0.0,-26.1,-39.7,0,171.6,312.63,32.9,Consumer Cyclical,EUR
-FIX,Comfort Systems USA,USA,1137.95,11.9,13.6,-44.9,45.4,29.1,-29.5,13.9,22,881.77,2063.66,0.0,unbekannt,
-AGI.TO,Alamos Gold Inc.,Kanada,41.5,-9.6,-20.9,-44.9,52.3,16.6,-18.5,-16.4,15,35.6,75.31,19.4,Basic Materials,CAD
-NFLX,Netflix,USA,59.46,-6.2,-34.7,-44.8,42.7,4.8,-21.8,-40.7,5,56.73,107.79,325.5,Communication Services,USD
-BBAS3.SA,Banco do Brasil,Brasilien,15.04,-8.8,-29.0,-44.7,37.8,6.5,-33.0,-31.2,7,14.12,27.18,104.9,Financial Services,BRL
-PAAS.TO,Pan American Silver Corp.,Kanada,51.01,-14.4,-26.1,-44.7,47.4,16.5,-29.8,-15.7,15,43.78,92.26,27.3,Basic Materials,CAD
-NHY.OL,Norsk Hydro,Norwegen,66.04,-3.4,-14.5,-44.7,43.0,3.7,-28.8,-6.8,4,63.66,119.45,176.6,Basic Materials,NOK
-6479.T,6479,Japan,2880.0,3.7,-8.1,-44.6,47.9,15.4,-10.2,-0.4,14,2496.49,5201.88,1514.0,Technology,JPY
-ZIM.AX,Zimplats Holdings,Australien,13.61,-5.4,-40.8,-44.5,49.6,8.7,-17.6,-23.5,9,12.52,24.52,1.6,Basic Materials,AUD
-CSC.AX,Capstone Copper,Australien,9.75,-17.4,-32.8,-44.4,44.1,14.0,-33.2,-32.3,13,8.55,17.54,0.0,unbekannt,
-EQX.TO,Equinox Gold Corp.,Kanada,14.18,-16.5,-24.2,-44.3,50.4,18.3,-19.9,-26.0,16,11.99,25.45,18.8,Basic Materials,CAD
-LWSA3.SA,LocaWeb,Brasilien,3.2,1.3,-16.8,-44.2,40.1,6.0,-23.4,-26.4,7,3.02,5.73,0.0,unbekannt,BRL
-LXS.DE,Lanxess,Deutschland,11.98,-8.5,-31.2,-44.2,50.5,9.5,-20.3,-29.5,10,10.94,21.46,1.3,Basic Materials,EUR
-360.AX,Life360,Australien,19.47,3.0,-40.0,-44.1,44.3,8.7,-1.3,-44.2,9,17.91,34.83,5.8,Technology,AUD
-0700.HK,Tencent Holdings Limited,Hongkong,350.0,-16.2,-43.2,-44.1,41.8,4.7,-19.4,-42.8,5,334.4,625.71,3965.4,Communication Services,HKD
-NGEX.TO,NGEx Minerals Ltd.,Kanada,17.8,-22.7,-28.9,-44.1,43.0,11.9,-36.9,-28.9,12,15.9,31.84,0.0,unbekannt,
-NXE.TO,NexGen Energy Ltd.,Kanada,10.56,-14.4,-25.0,-43.9,46.4,14.9,-28.4,-18.8,14,9.19,18.84,9.5,Energy,CAD
-PRX.AS,Prosus,Niederlande,31.12,-16.5,-41.7,-43.8,41.1,6.3,-12.3,-39.7,7,29.27,55.35,79.7,Consumer Cyclical,EUR
-ZIP.AX,Zip,Australien,10.02,-4.1,-40.2,-43.7,56.1,38.7,-5.9,-33.2,26,7.22,17.8,3.4,Financial Services,AUD
-ERO.TO,Ero Copper Corp.,Kanada,31.5,-28.7,-21.0,-43.6,35.8,2.4,-40.4,-8.9,3,30.76,55.85,0.0,unbekannt,CAD
-2899.HK,Zijin Mining,Hongkong,25.48,-12.5,-29.0,-43.2,46.8,12.7,-32.2,-18.9,13,22.6,44.84,925.4,Basic Materials,HKD
-LVS,Las Vegas Sands,USA,37.26,-8.5,-41.4,-43.2,44.5,5.3,-13.3,-42.3,6,35.39,65.62,29.9,Consumer Cyclical,USD
-EFN.TO,Element Fleet Management Corp.,Kanada,20.49,2.3,-41.9,-43.2,50.3,5.3,-18.6,-42.6,6,19.46,36.06,11.0,Industrials,CAD
-6862.HK,Haidilao,Hongkong,9.47,-6.1,-30.2,-43.1,44.2,4.3,-8.5,-28.5,5,9.07,16.64,61.8,Consumer Cyclical,HKD
-NXG.AX,Nexgen Energy,Australien,11.13,-12.2,-22.2,-43.0,46.9,9.8,-21.3,-20.8,11,10.14,19.52,9.6,Energy,AUD
-CYRE3.SA,Cyrela Brazil Realty,Brasilien,20.32,11.7,-15.2,-42.9,45.3,21.1,-19.8,-38.3,19,16.78,35.57,7.8,Consumer Cyclical,BRL
-6526.T,6526,Japan,1704.5,7.9,-23.1,-42.9,48.4,18.1,-10.7,-14.9,17,1443.0,2984.53,371.4,Industrials,JPY
-RMS.PA,Hermès,Frankreich,1268.5,-6.9,-39.1,-42.8,43.8,3.5,-10.0,-39.8,4,1225.5,2217.65,165.1,Consumer Cyclical,EUR
-1801.T,1801,Japan,11350.0,2.7,-23.7,-42.7,48.6,8.5,-9.6,-12.2,10,10460.0,19821.83,2127.3,Industrials,JPY
-0762.HK,China Unicom,Hongkong,5.13,-7.1,-35.1,-42.6,35.5,0.0,-11.2,-42.0,0,5.13,8.94,193.8,Communication Services,HKD
-5332.T,5332,Japan,5323.0,-4.3,24.0,-42.3,44.5,33.7,-9.0,36.2,26,3981.76,9219.41,1090.5,Industrials,JPY
-MSB.AX,Mesoblast,Australien,1.77,-14.7,-35.9,-42.2,44.8,5.3,-17.4,-35.2,6,1.68,3.07,2.9,Healthcare,AUD
-LREN3.SA,Lojas Renner,Brasilien,8.88,-6.8,-30.1,-42.1,36.7,0.0,-20.4,-39.7,0,8.88,15.33,10.8,Consumer Cyclical,BRL
-ADYEN.AS,Adyen,Niederlande,848.0,-5.9,-39.3,-42.1,47.5,8.0,-10.9,-36.4,9,785.2,1465.4,33.5,Technology,EUR
-MCHP,Microchip Technology,USA,58.6,1.3,-7.6,-42.1,42.9,6.6,-19.1,-8.7,8,54.98,101.26,43.0,Technology,USD
-ASM.AS,ASM International,Niederlande,624.6,-4.1,13.2,-42.1,42.3,23.4,-25.5,14.3,21,506.23,1079.0,0.0,unbekannt,
-1810.HK,Xiaomi,Hongkong,24.92,-18.6,-38.1,-42.0,39.4,16.3,-5.5,-38.2,16,21.42,42.96,659.5,Technology,HKD
-0981.HK,Semiconductor Manufacturing International Corporation,Hongkong,52.0,10.1,-30.8,-41.8,53.0,22.0,-20.0,-25.1,20,42.62,89.4,606.1,Technology,HKD
-DELL,Dell Technologies,USA,341.99,4.1,170.4,-41.8,46.3,209.8,-36.0,148.8,49,110.39,587.59,0.0,unbekannt,
-COH.AX,Cochlear,Australien,157.86,3.6,-38.2,-41.8,62.8,77.1,18.8,-38.6,38,89.13,271.14,8.7,Healthcare,AUD
-NEM.DE,Nemetschek,Deutschland,54.6,-15.7,-38.9,-41.6,38.6,7.1,-9.6,-39.8,8,51.0,93.55,7.1,Technology,EUR
-EOS.AX,Electro Optic Systems Holdings,Australien,7.16,-5.9,-28.0,-41.6,44.3,42.9,-21.7,51.4,30,5.01,12.26,1.9,Industrials,AUD
-FM.TO,First Quantum Minerals Ltd.,Kanada,28.44,-19.0,-23.7,-41.6,44.4,16.5,-38.6,-14.6,17,24.42,48.69,0.0,unbekannt,
-7013.T,7013,Japan,2608.0,8.8,-12.5,-41.6,60.7,19.6,-0.8,-1.2,19,2181.0,4468.55,3210.2,Industrials,JPY
-6594.T,6594,Japan,1697.0,3.2,-18.9,-41.5,49.5,8.5,-31.3,-11.3,10,1564.0,2899.0,0.0,unbekannt,
-7011.T,7011,Japan,3031.0,-1.0,-26.7,-41.3,49.0,15.6,-19.8,-21.3,16,2622.0,5161.58,13766.8,Industrials,JPY
-ROL,"Rollins, Inc.",USA,37.95,0.5,-34.6,-41.2,56.1,28.5,10.4,-37.2,24,29.54,64.53,17.4,Consumer Cyclical,USD
-CASH3.SA,Méliuz,Brasilien,3.48,-11.7,-9.1,-41.1,32.8,7.4,-38.1,-13.6,9,3.24,5.91,0.0,unbekannt,BRL
-APP,AppLovin,USA,433.38,10.8,-29.9,-40.9,64.2,89.7,42.1,-37.4,41,228.5,733.6,105.6,Communication Services,USD
-PAH3.DE,Porsche SE,Deutschland,23.1,-11.6,-39.9,-40.7,38.8,3.7,-20.8,-40.5,5,22.28,38.97,8.5,Consumer Cyclical,EUR
-5333.T,5333,Japan,4612.0,4.7,38.0,-40.6,49.4,56.4,-8.9,59.0,35,2948.62,7761.31,1667.8,Industrials,JPY
-PGHN.SW,Partners Group Holding AG,Schweiz,619.2,-8.1,-36.6,-40.5,39.9,5.1,-5.3,-30.5,7,589.4,1039.98,18.8,Financial Services,CHF
-5214.T,5214,Japan,4820.0,4.4,-21.5,-40.5,49.1,9.7,3.8,-11.3,12,4394.0,8094.66,379.1,Technology,JPY
-LUN.TO,Lundin Mining Corporation,Kanada,26.39,-16.8,-10.9,-40.4,47.5,17.0,-29.1,2.8,18,22.56,44.26,30.1,Basic Materials,CAD
-DXCO3.SA,Dexco,Brasilien,4.97,8.5,-1.0,-40.3,44.1,11.4,-11.9,4.8,13,4.46,8.32,0.0,unbekannt,BRL
-HVN.AX,Harvey Norman,Australien,4.03,-10.2,-38.8,-40.0,39.5,1.5,-0.2,-38.9,2,3.97,6.71,6.0,Consumer Cyclical,AUD
-4506.T,4506,Japan,1915.5,0.1,-22.2,-39.8,48.5,55.7,14.5,-23.1,35,1230.0,3184.0,615.5,Healthcare,JPY
-5201.T,5201,Japan,4896.0,2.8,-4.9,-39.6,47.3,8.7,-13.9,-3.6,11,4504.0,8100.2,1266.2,Industrials,JPY
-6762.T,6762,Japan,2464.0,16.7,11.5,-39.6,50.5,30.7,-12.3,2.0,26,1884.73,4076.22,6093.1,Technology,JPY
-ACS.MC,ACS,Spanien,83.65,-5.3,-0.3,-39.5,43.2,5.2,-13.6,-0.1,7,79.55,138.35,0.0,unbekannt,
-CMI,Cummins,USA,437.0,-2.4,-15.0,-39.4,44.1,8.3,-20.8,-13.1,11,403.61,721.11,0.0,unbekannt,USD
-ALPA4.SA,Alpargatas,Brasilien,11.09,-12.4,-5.5,-39.4,29.9,4.3,-19.3,2.1,6,10.63,18.29,8.7,Consumer Cyclical,BRL
-A2M.AX,a2 Milk Company,Australien,5.7,-22.2,-34.2,-39.3,25.8,15.5,-13.5,-31.0,17,4.94,9.39,4.9,Consumer Defensive,AUD
-BEEF3.SA,Minerva Foods,Brasilien,3.82,50.4,-28.3,-38.9,57.4,54.0,0.8,-36.5,36,2.48,6.25,3.2,Consumer Defensive,BRL
-0101.HK,Hang Lung Properties Limited,Hongkong,5.92,-10.1,-27.9,-38.8,28.5,0.0,-15.5,-30.3,0,5.92,9.67,36.9,Real Estate,HKD
-JBL,Jabil,USA,235.9,-1.3,-1.8,-38.8,42.0,11.1,-24.2,7.3,14,212.33,385.43,0.0,unbekannt,USD
-AXON,Axon Enterprise,USA,397.42,27.0,-29.5,-38.5,62.4,36.5,-18.9,-27.9,30,291.14,645.72,49.8,Industrials,USD
-EL.PA,EssilorLuxottica,Frankreich,171.4,-11.6,-33.9,-38.4,46.9,23.3,15.0,-38.4,23,139.0,278.32,74.7,Healthcare,EUR
-ADBE,Adobe Inc.,USA,220.58,-7.8,-33.8,-38.3,40.6,14.0,-13.5,-36.3,17,193.41,357.53,104.9,Technology,USD
-LYC.AX,Lynas Rare Earths,Australien,13.61,-0.7,11.4,-38.3,51.4,27.1,-5.3,7.5,26,10.71,22.07,16.5,Basic Materials,AUD
-IAU.TO,I-80 Gold Corp.,Kanada,1.76,-16.2,-12.0,-38.2,48.8,21.4,-28.5,0.0,22,1.45,2.85,0.0,unbekannt,
-6752.T,6752,Japan,2971.5,-0.1,44.9,-37.7,42.9,64.5,-28.8,71.6,39,1806.29,4769.0,0.0,unbekannt,JPY
-Q,Qnity Electronics,USA,109.83,-6.1,29.6,-37.4,44.3,44.4,-12.4,34.2,34,76.07,175.4,0.0,unbekannt,
-BMW.DE,BMW,Deutschland,57.64,-2.9,-36.7,-37.4,53.2,10.5,-8.0,-37.2,14,52.18,92.11,35.4,Consumer Cyclical,EUR
-DECK,Deckers Brands,USA,75.75,-12.6,-29.1,-37.4,36.6,0.0,-5.6,-24.0,0,75.75,120.94,12.7,Consumer Cyclical,USD
-HBM.TO,Hudbay Minerals Inc.,Kanada,27.59,-14.2,0.1,-37.3,46.5,19.0,-30.7,14.2,21,23.18,44.03,0.0,unbekannt,
-7211.T,7211,Japan,278.9,-17.4,-22.9,-37.3,31.5,1.2,-25.5,-22.0,2,275.7,444.91,458.8,Consumer Cyclical,JPY
-BBDC4.SA,Bradesco,Brasilien,14.05,2.2,-17.8,-37.2,39.2,3.7,-19.4,-22.1,6,13.54,22.36,179.8,Financial Services,BRL
-GEV,GE Vernova,USA,739.55,-4.5,9.1,-37.0,42.8,20.7,-22.2,17.4,23,612.7,1174.17,0.0,unbekannt,USD
-HOT.DE,Hochtief,Deutschland,345.6,-5.5,3.7,-37.0,44.4,9.6,-20.7,9.1,13,315.3,549.0,0.0,unbekannt,
-1812.T,1812,Japan,4716.0,0.9,-19.1,-36.9,49.1,7.2,-2.7,-13.8,10,4399.0,7468.81,2275.7,Industrials,JPY
-RADL3.SA,RaiaDrogasil,Brasilien,16.77,14.2,-28.1,-36.9,53.7,22.2,-16.9,-27.2,24,13.72,26.6,30.7,Healthcare,BRL
-MC.PA,LVMH,Frankreich,399.0,-1.0,-35.9,-36.9,55.2,6.9,-1.6,-33.5,10,373.29,632.72,226.0,Consumer Cyclical,EUR
-NXT.AX,NextDC,Australien,10.37,-3.9,-17.3,-36.7,61.7,93.8,-14.0,-23.5,46,5.35,16.37,0.0,unbekannt,
-QCOM,Qualcomm,USA,156.7,-4.7,-7.5,-36.7,42.4,28.2,-10.7,-8.5,28,122.27,247.37,174.1,Technology,USD
-LEN,Lennar,USA,76.32,-14.0,-25.1,-36.7,37.3,3.8,-4.9,-37.0,6,73.53,120.62,20.9,Consumer Cyclical,USD
-LII,Lennox International,USA,361.85,5.8,-26.8,-36.6,55.5,8.9,-3.3,-28.4,12,332.18,570.79,14.6,Industrials,USD
-FMG.AX,Fortescue,Australien,14.22,-7.4,-32.1,-36.5,47.2,8.1,-14.7,-33.9,11,13.16,22.39,54.3,Basic Materials,AUD
-6857.T,6857,Japan,26590.0,-6.3,25.9,-36.5,43.7,41.8,-17.5,39.8,34,18752.16,41850.0,0.0,unbekannt,
-3690.HK,Meituan,Hongkong,67.4,-10.7,-35.6,-36.5,47.7,9.7,-13.4,-32.3,13,61.45,106.1,538.2,Consumer Cyclical,HKD
-5711.T,5711,Japan,3827.0,-2.4,5.9,-36.5,43.3,26.7,-28.3,26.0,27,3020.22,6030.7,0.0,unbekannt,
-6920.T,6920,Japan,36420.0,12.1,15.3,-36.4,51.4,37.9,8.1,38.6,32,26403.41,57263.49,3479.5,Technology,JPY
-CEG,Constellation Energy,USA,240.12,-3.8,-34.0,-36.2,42.7,2.1,-18.2,-32.9,3,235.28,376.35,100.1,Utilities,USD
-MGLU3.SA,Magazine Luiza,Brasilien,8.67,59.7,-0.9,-36.2,48.2,123.5,55.9,-10.6,49,3.88,13.58,3.0,Consumer Cyclical,BRL
-1803.T,1803,Japan,2200.5,4.2,-16.2,-36.1,53.4,12.3,-5.9,-11.2,16,1959.5,3445.2,1640.6,Industrials,JPY
-FCT.MI,Fincantieri,Italien,12.98,11.1,-26.5,-35.8,64.0,32.4,7.0,-29.4,30,9.81,20.24,4.8,Industrials,EUR
-PXT.TO,Parex Resources Inc.,Kanada,18.96,-2.4,7.9,-35.8,36.9,16.7,-33.2,7.5,20,16.24,29.53,0.0,unbekannt,
-HPE,Hewlett Packard Enterprise,USA,47.18,5.4,97.5,-35.8,48.8,138.7,-19.7,105.9,51,19.76,73.46,0.0,unbekannt,
-2313.HK,Shenzhou International,Hongkong,42.86,0.9,-27.4,-35.7,58.7,28.0,19.1,-35.7,28,33.48,66.67,62.3,Consumer Cyclical,HKD
-DDOG,Datadog,USA,188.88,5.5,41.2,-35.6,49.2,84.1,-16.2,24.7,45,102.61,293.26,0.0,unbekannt,USD
-AMD,Advanced Micro Devices,USA,418.96,-6.7,87.5,-35.5,41.7,119.4,-19.6,92.2,50,190.95,649.42,0.0,unbekannt,USD
-7911.T,7911,Japan,1856.0,-4.7,-19.3,-35.4,45.5,12.0,-26.0,-12.8,16,1657.5,2875.0,0.0,unbekannt,
-SEA.TO,Seabridge Gold Inc.,Kanada,32.51,-17.6,-15.1,-35.3,49.6,31.1,-27.3,-16.0,30,24.8,50.28,0.0,unbekannt,
-OGC.TO,OceanaGold Corporation,Kanada,37.22,-9.3,-2.8,-35.3,51.2,20.1,-13.0,6.0,23,30.99,57.52,8.8,Basic Materials,CAD
-MBG.DE,Mercedes-Benz Group,Deutschland,37.51,-9.7,-35.2,-35.2,37.1,0.8,-19.7,-34.7,1,37.24,57.87,44.1,Consumer Cyclical,EUR
-4061.T,4061,Japan,2899.5,0.2,8.7,-35.1,51.5,17.4,-9.7,19.6,22,2469.16,4464.36,304.8,Basic Materials,JPY
-WEIR.L,Weir,Grossbritannien,2300.0,-2.5,-19.9,-35.1,49.0,11.4,-17.5,-19.8,16,2064.0,3545.45,6.9,Industrials,GBp
-BA,Boeing,USA,163.92,-5.5,-28.0,-35.0,40.0,5.2,-20.6,-18.8,8,155.89,252.15,0.0,unbekannt,
-AVGO,Broadcom,USA,312.04,6.2,-9.7,-35.0,44.6,7.0,-14.2,-19.4,11,291.53,479.94,0.0,unbekannt,
-CIGI.TO,Colliers International Group Inc.,Kanada,133.28,-1.3,-33.1,-35.0,49.8,9.1,1.9,-33.7,13,122.15,204.98,7.5,Real Estate,CAD
-PNR,Pentair,USA,69.32,1.8,-33.3,-35.0,54.1,33.7,21.1,-32.5,32,51.86,106.7,10.7,Industrials,USD
-RKT,Rocket Companies,USA,15.26,1.3,-23.2,-34.9,60.7,44.9,13.6,-19.8,37,10.53,23.44,0.0,unbekannt,
-AT1.DE,Aroundtown,Deutschland,1.93,15.7,-23.8,-34.9,73.0,42.7,2.9,-24.2,36,1.35,2.96,2.2,Real Estate,EUR
-5301.T,5301,Japan,1551.5,-1.2,61.5,-34.8,44.4,72.7,-15.1,59.9,44,898.49,2380.0,0.0,unbekannt,JPY
-ZTS,Zoetis,USA,83.98,5.8,-31.8,-34.8,57.6,22.4,15.3,-27.6,26,68.64,128.76,0.0,unbekannt,
-TKO.TO,Taseko Mines Limited,Kanada,8.78,-17.2,14.5,-34.7,43.1,23.7,-28.8,19.9,26,7.1,13.44,0.0,unbekannt,CAD
-QUAL3.SA,Qualicorp,Brasilien,1.71,23.0,-25.6,-34.7,45.4,32.6,11.8,-23.3,32,1.29,2.62,0.5,Healthcare,BRL
-1965.T,1965,Japan,1836.0,17.3,-15.1,-34.7,49.4,17.3,-14.3,7.2,22,1565.0,2812.25,123.6,Industrials,JPY
-5714.T,5714,Japan,7610.0,0.1,5.1,-34.6,45.7,32.8,-19.5,33.6,32,5729.31,11640.0,548.1,Basic Materials,JPY
-BBDC3.SA,Bradesco,Brasilien,12.84,1.3,-12.2,-34.5,39.4,3.5,-16.3,-16.1,6,12.41,19.6,155.4,Financial Services,BRL
-4043.T,4043,Japan,3631.0,-0.7,-10.2,-34.5,47.5,8.9,-6.2,-3.5,13,3335.0,5539.81,305.3,Basic Materials,JPY
-ANTO.L,Antofagasta plc,Grossbritannien,2922.0,-6.1,-10.2,-34.4,47.9,16.7,-26.9,-1.2,21,2503.0,4454.24,0.0,unbekannt,
-NWL.AX,Netwealth Group,Australien,17.38,-11.8,-31.4,-34.4,40.4,12.7,-8.7,-33.8,18,15.42,26.49,5.9,Technology,AUD
-B3SA3.SA,B3,Brasilien,15.57,8.4,19.6,-34.3,46.2,24.7,-9.1,10.4,28,12.48,23.71,73.2,Financial Services,BRL
-KKR,KKR & Co.,USA,93.14,-3.3,-27.2,-34.3,46.0,11.7,-10.3,-27.5,17,83.38,141.67,105.3,Financial Services,USD
-IP,International Paper,USA,30.75,-9.7,-19.7,-34.3,42.5,8.9,-10.0,-17.3,14,28.24,46.81,0.0,unbekannt,
-ELD.TO,Eldorado Gold Corporation,Kanada,44.05,-16.4,-8.7,-34.2,50.0,24.4,-28.2,3.3,27,35.41,66.93,0.0,unbekannt,
-ILU.AX,Iluka Resources,Australien,5.63,-12.6,-3.2,-33.9,47.0,15.0,-9.8,-1.2,20,4.9,8.51,3.1,Basic Materials,AUD
-MOS,Mosaic Company (The),USA,20.16,-8.9,-16.4,-33.8,46.8,17.9,-21.6,-11.4,23,17.1,30.47,6.9,Basic Materials,USD
-FCX,Freeport-McMoRan,USA,52.81,-11.1,2.6,-33.8,42.7,19.0,-30.6,17.9,24,44.39,79.74,0.0,unbekannt,USD
-6504.T,6504,Japan,11360.0,4.4,-4.4,-33.7,48.7,14.5,-10.8,7.2,20,9922.0,17136.35,0.0,unbekannt,
-DVA,DaVita,USA,159.78,-16.5,39.5,-33.7,39.2,53.8,-12.7,36.1,41,103.87,240.96,11.6,Healthcare,USD
-8830.T,8830,Japan,3500.0,5.5,-9.1,-33.6,54.2,14.4,8.4,-4.4,20,3060.0,5268.48,3123.7,Real Estate,JPY
-BRAP4.SA,Bradespar,Brasilien,16.18,-10.4,-15.8,-33.6,35.5,2.7,-25.0,-6.3,5,15.76,24.39,8.0,Financial Services,BRL
-FVI.TO,Fortuna Mining Corp.,Kanada,12.39,-12.8,-5.3,-33.5,48.9,18.0,-27.4,-3.3,23,10.5,18.64,4.4,Basic Materials,CAD
-LYB,LyondellBasell,USA,53.04,-11.6,25.0,-33.5,32.6,31.2,-16.8,28.0,32,40.43,79.73,20.6,Basic Materials,USD
-WYNN,Wynn Resorts,USA,84.2,1.6,-30.6,-33.5,53.6,18.3,-6.4,-32.2,23,71.17,126.64,10.6,Consumer Cyclical,USD
-REG.AX,Regis Healthcare,Australien,4.79,-5.1,-28.7,-33.5,51.3,13.7,6.2,-33.9,19,4.21,7.2,1.9,Healthcare,AUD
-MGM,MGM Resorts,USA,33.71,4.2,-7.6,-33.5,54.2,23.6,-17.1,-6.5,27,27.27,50.69,10.0,Consumer Cyclical,USD
-PRY.MI,Prysmian,Italien,104.6,3.6,17.2,-33.3,47.9,28.6,-17.6,22.6,31,81.31,156.9,36.1,Industrials,EUR
-0868.HK,Xinyi Glass,Hongkong,7.49,-9.8,-8.3,-33.3,40.0,2.6,-17.5,-10.8,5,7.3,11.24,39.6,Basic Materials,HKD
-MDA.TO,MDA Space Ltd.,Kanada,44.8,3.2,62.1,-33.3,60.7,84.1,12.4,79.9,48,24.34,67.13,7.9,Industrials,CAD
-0288.HK,WH Group,Hongkong,6.73,0.0,-16.8,-33.2,49.0,7.9,-2.4,-12.4,13,6.24,10.07,101.2,Consumer Defensive,HKD
-STJ.L,St. James's Place,Grossbritannien,1037.0,-7.7,-27.1,-33.2,41.3,1.7,-7.3,-24.8,3,1020.0,1552.77,6.0,Financial Services,GBp
-ARIS.TO,Aris Mining Corporation,Kanada,20.68,-12.1,-4.5,-33.1,50.8,20.0,-25.6,5.7,25,17.23,30.9,0.0,unbekannt,
-AAF.L,Airtel Africa,Grossbritannien,281.2,1.3,-22.2,-33.1,51.8,8.6,-17.5,-9.4,14,258.98,420.13,12.0,Communication Services,GBp
-ECHO,EchoStar,USA,94.93,0.3,-15.4,-33.1,52.7,13.2,4.0,15.8,19,83.89,141.8,26.7,Communication Services,USD
-NVR,"NVR, Inc.",USA,5452.5,-13.4,-25.1,-32.7,37.6,0.0,-11.9,-27.7,0,5452.5,8097.25,16.8,Consumer Cyclical,USD
-SCR.TO,Strathcona Resources Ltd.,Kanada,33.83,-5.2,20.7,-32.6,34.4,34.3,-24.2,7.4,35,25.19,50.22,0.0,unbekannt,
-2628.HK,China Life,Hongkong,22.96,-6.4,-17.0,-32.6,46.5,7.9,-20.9,-11.8,13,21.28,34.08,757.5,Financial Services,HKD
-6954.T,6954,Japan,5616.0,5.2,-8.9,-32.5,52.7,16.3,-1.3,19.2,23,4827.31,8325.13,6004.9,Industrials,JPY
-ENR.DE,Siemens Energy,Deutschland,126.6,7.2,3.5,-32.5,50.3,12.6,-12.8,8.3,19,112.46,187.62,0.0,unbekannt,EUR
-0688.HK,China Overseas Land & Investment Limited,Hongkong,10.74,-17.5,-10.6,-32.4,35.7,1.8,-15.5,-15.7,4,10.55,15.88,0.0,unbekannt,
-PRN.AX,Perenti,Australien,1.99,-8.9,-26.9,-32.4,53.5,19.6,-7.0,-26.6,25,1.66,2.94,2.1,Basic Materials,AUD
-BPAC11.SA,BTG Pactual,Brasilien,55.21,2.5,7.3,-32.4,44.6,13.9,-6.1,5.0,20,48.49,81.71,168.5,Financial Services,BRL
-7004.T,7004,Japan,983.0,7.9,5.0,-32.3,49.0,9.1,-15.3,6.5,15,901.0,1453.0,195.5,Industrials,JPY
-MONC.MI,Moncler,Italien,38.53,-15.1,-27.5,-32.3,30.2,0.0,-14.7,-31.3,0,38.53,56.91,0.0,unbekannt,
-SDF.DE,K+S,Deutschland,12.32,-7.8,-1.7,-32.2,41.2,6.2,-28.9,6.1,11,11.6,18.18,2.6,Basic Materials,EUR
-DPM.TO,Dundee Precious Metals Inc.,Kanada,47.62,-17.7,13.1,-32.1,47.6,21.8,-21.3,19.1,27,39.11,70.09,0.0,unbekannt,
-LNW.AX,Light & Wonder,Australien,123.83,5.1,-20.6,-32.1,55.8,20.6,0.8,-18.3,27,102.66,182.5,10.4,Consumer Cyclical,AUD
-2413.T,2413,Japan,1778.5,-6.3,-13.0,-32.0,51.0,35.4,1.2,-30.2,36,1313.5,2614.62,1133.0,Healthcare,JPY
-4385.T,4385,Japan,3424.0,-10.0,9.6,-31.9,48.0,31.4,-21.1,35.1,34,2606.0,5030.0,0.0,unbekannt,
-BG,Bunge Global,USA,88.39,-10.2,-2.1,-31.8,38.4,5.2,-27.9,-3.2,10,84.06,129.64,0.0,unbekannt,
-YAR.OL,Yara International,Norwegen,390.6,-2.6,-0.8,-31.8,48.3,7.4,-17.2,7.2,13,363.71,572.42,106.6,Basic Materials,NOK
-7731.T,7731,Japan,1579.5,2.2,-8.2,-31.7,46.8,6.9,-16.3,-9.6,12,1477.5,2314.07,0.0,unbekannt,
-HII,Huntington Ingalls Industries,USA,306.52,6.7,-10.9,-31.5,56.3,19.8,9.7,2.3,26,255.84,447.56,12.9,Industrials,USD
-1942.T,1942,Japan,4981.0,18.6,-2.2,-31.4,55.8,22.6,-11.3,5.8,29,4062.0,7261.64,1098.6,Industrials,JPY
-ARE,Alexandria Real Estate Equities,USA,39.17,-12.6,-16.4,-31.4,38.7,2.4,-21.0,-8.7,5,38.27,57.14,8.3,Real Estate,USD
-ALQ.AX,ALS,Australien,17.44,-17.1,-19.0,-31.4,36.8,7.0,-15.9,-16.1,12,16.3,25.42,0.0,unbekannt,AUD
-LIF.TO,Labrador Iron Ore Royalty Corporation,Kanada,21.16,-2.5,-25.3,-31.3,53.1,7.2,-17.7,-26.9,13,19.73,30.81,0.0,unbekannt,
-FLT.AX,Flight Centre Travel Group,Australien,10.87,-13.7,-24.7,-31.3,44.3,16.2,2.5,-23.3,23,9.36,15.83,2.6,Consumer Cyclical,AUD
-EME,Emcor,USA,648.67,6.6,1.8,-31.2,46.5,9.0,-14.0,4.2,15,595.19,942.76,0.0,unbekannt,
-7974.T,7974,Japan,8885.0,3.2,-14.1,-31.1,54.5,36.1,1.3,-30.3,37,6526.4,12901.17,10260.6,Communication Services,JPY
-JHSF3.SA,JHSF Participações,Brasilien,9.92,5.8,37.1,-31.1,44.5,42.4,-13.3,40.7,40,6.97,14.39,7.2,Real Estate,BRL
-XYL,Xylem Inc.,USA,99.23,1.9,-26.5,-31.0,54.4,13.0,-7.4,-27.5,20,87.84,143.88,27.9,Industrials,USD
-F,Ford Motor Company,USA,11.79,-4.1,-7.4,-30.8,47.9,9.0,-11.3,-5.2,16,10.82,17.05,0.0,unbekannt,
-ANA.MC,Acciona,Spanien,192.6,-11.7,3.2,-30.8,44.6,12.0,-8.2,11.3,19,171.91,278.26,11.2,Industrials,EUR
-CRM,Salesforce,USA,183.38,-14.2,-27.2,-30.6,33.5,22.4,-24.8,-29.0,29,149.86,264.42,160.7,Technology,USD
-COF,Capital One,USA,176.17,-12.4,-27.8,-30.6,29.8,1.2,-16.1,-22.4,3,174.01,253.91,0.0,unbekannt,
-BKNG,Booking Holdings,USA,151.32,-5.8,-28.4,-30.6,47.1,4.4,-12.5,-26.7,9,144.91,218.11,0.0,unbekannt,
-WSM,"Williams-Sonoma, Inc.",USA,187.8,-26.1,1.3,-30.5,25.5,12.1,-17.2,6.1,20,167.57,270.08,0.0,unbekannt,USD
-EDV.L,Endeavour Mining,Grossbritannien,3686.0,-10.0,1.0,-30.3,52.1,17.5,-21.1,8.1,26,3136.0,5287.97,9.9,Basic Materials,GBp
-CHRW,C.H. Robinson,USA,145.0,16.2,-10.1,-30.2,57.8,16.9,-3.2,-6.3,25,124.07,207.62,17.4,Industrials,USD
-1109.HK,China Resources Land Limited,Hongkong,25.84,-18.7,-3.2,-30.1,32.3,0.0,-13.4,-12.4,0,25.84,36.97,0.0,unbekannt,
-BKR,Baker Hughes,USA,48.16,1.1,3.8,-30.1,45.5,10.0,-24.0,-0.6,17,43.78,68.85,0.0,unbekannt,
-MKC,McCormick & Company,USA,48.74,0.7,-25.5,-30.0,53.0,11.6,-4.3,-20.2,20,43.68,69.64,14.7,Consumer Defensive,USD
-DOW,Dow Inc.,USA,28.36,-8.6,22.2,-30.0,37.4,29.9,-2.4,29.2,35,21.83,40.5,22.4,Basic Materials,USD
-HUB.AX,HUB24,Australien,71.75,-8.8,-24.3,-29.9,46.7,17.0,1.3,-25.6,25,61.31,102.33,7.1,Financial Services,AUD
-WDO.TO,Wesdome Gold Mines Ltd.,Kanada,25.96,-12.5,19.6,-29.9,45.6,23.7,-25.1,21.1,31,20.98,37.05,0.0,unbekannt,CAD
-EGIE3.SA,ENGIE Brasil,Brasilien,26.05,-2.2,-13.5,-29.9,44.7,5.4,-14.2,-11.8,11,24.71,37.14,39.7,Utilities,BRL
-GOOG,Alphabet Inc. (Class C),USA,280.06,-1.3,-10.9,-29.7,44.1,6.2,-14.6,-12.8,12,263.79,398.23,0.0,unbekannt,
-ODFL,Old Dominion,USA,174.49,6.0,10.2,-29.6,47.1,17.9,-4.0,13.1,26,148.03,247.95,0.0,unbekannt,USD
-BOL.ST,Boliden,Schweden,497.5,-1.2,-2.4,-29.6,52.7,11.4,-12.9,9.9,20,446.5,706.64,149.1,Basic Materials,SEK
-LHX,L3Harris,USA,262.01,1.3,-12.5,-29.6,50.1,12.7,5.1,-4.3,21,232.55,372.12,54.3,Industrials,USD
-GIS,General Mills,USA,32.72,-7.9,-23.5,-29.6,40.0,5.4,-10.1,-23.8,11,31.03,46.49,20.3,Consumer Defensive,USD
-5019.T,5019,Japan,1167.5,-7.4,1.2,-29.5,33.0,4.6,-20.8,4.2,9,1116.59,1654.95,1566.0,Energy,JPY
-AKAM,Akamai Technologies,USA,113.62,36.7,33.5,-29.5,71.1,46.0,2.6,36.1,43,77.84,161.14,18.0,Technology,USD
-YAL.AX,Yancoal Australia,Australien,6.07,7.2,24.6,-29.4,62.9,30.3,-2.4,18.6,36,4.66,8.6,7.6,Energy,AUD
-XRO.AX,Xero,Australien,81.73,17.4,-27.2,-29.3,66.1,47.8,21.9,-27.9,44,55.31,115.64,14.1,Technology,AUD
-1605.T,1605,Japan,3405.0,-3.1,11.1,-29.3,42.5,14.7,-12.4,9.4,24,2969.53,4818.11,4395.5,Energy,JPY
-GS,Goldman Sachs,USA,806.23,-6.3,-10.0,-29.3,39.6,4.6,-21.2,-3.7,10,770.42,1139.7,0.0,unbekannt,
-PETR4.SA,Petrobras,Brasilien,40.97,-8.2,46.1,-29.3,37.8,51.3,-11.3,45.6,45,27.07,57.97,0.0,unbekannt,
-4519.T,4519,Japan,7324.0,1.9,-13.2,-29.3,55.9,21.7,6.5,-10.0,30,6019.0,10362.18,11410.1,Healthcare,JPY
-4004.T,4004,Japan,13745.0,25.4,103.6,-29.3,52.1,139.8,-11.0,148.5,58,5731.14,19450.0,0.0,unbekannt,
-JIOFIN.NS,Jio Financial Services,Indien,215.3,-6.9,-27.0,-29.2,42.1,5.3,-10.1,-29.2,11,204.5,304.14,1644.5,Financial Services,INR
-GOOGL,Alphabet Inc. (Class A),USA,284.55,-0.0,-9.5,-29.2,45.4,7.3,-13.9,-11.1,14,265.09,401.81,0.0,unbekannt,
-2802.T,2802,Japan,4347.0,-1.9,32.2,-29.2,47.4,33.1,-15.6,23.9,38,3265.47,6142.93,0.0,unbekannt,
-1979.T,1979,Japan,3475.0,2.4,8.6,-29.1,48.8,15.2,-9.6,13.4,24,3015.4,4899.41,247.6,Industrials,JPY
-IGTI11.SA,Iguatemi,Brasilien,23.46,2.8,-5.1,-29.1,45.6,8.8,-11.2,-9.1,16,21.57,33.08,0.0,Real Estate,BRL
-2331.HK,Li-Ning,Hongkong,12.84,1.3,-12.1,-29.1,59.6,27.2,16.5,-6.7,34,10.09,18.11,36.8,Consumer Cyclical,HKD
-6472.T,6472,Japan,334.6,0.7,-6.9,-29.0,49.9,9.6,-10.6,-2.7,18,305.3,471.34,0.0,unbekannt,
-CARR,Carrier Global,USA,53.56,2.3,1.7,-29.0,48.1,7.2,-7.2,0.2,14,49.96,75.4,0.0,unbekannt,
-COO,Cooper Companies (The),USA,59.94,-3.9,-26.1,-28.9,47.9,12.5,-5.6,-26.4,21,53.27,84.32,0.0,unbekannt,
-ASML.AS,ASML Holding,Niederlande,1222.6,-4.8,24.7,-28.8,44.1,40.7,-18.3,30.0,42,868.69,1717.03,0.0,unbekannt,
-AXIA3.SA,Eletrobras,Brasilien,47.88,0.4,-4.2,-28.7,43.3,5.2,-14.1,-23.4,11,45.52,67.15,0.0,unbekannt,BRL
-PETR3.SA,Petrobras,Brasilien,46.2,-8.4,55.1,-28.7,37.1,60.9,-9.8,54.6,48,28.72,64.79,0.0,unbekannt,
-ISRG,Intuitive Surgical,USA,423.17,-6.5,-24.7,-28.6,47.9,27.5,19.8,-26.4,35,332.02,592.85,141.3,Healthcare,USD
-CPRT,Copart,USA,29.68,-7.1,-21.4,-28.6,45.6,13.0,-7.3,-23.3,22,26.27,41.54,30.5,Industrials,USD
-EQTL3.SA,Equatorial Energia,Brasilien,36.03,9.3,-5.3,-28.6,47.4,12.7,-6.8,-8.5,22,31.96,50.44,43.8,Utilities,BRL
-8031.T,8031,Japan,4659.0,-2.5,0.3,-28.4,43.7,16.4,-10.1,19.6,26,4003.8,6505.92,13675.0,Industrials,JPY
-2688.HK,ENN Energy,Hongkong,49.9,0.0,-24.7,-28.4,55.1,25.1,-1.6,-26.5,34,39.89,69.65,51.6,Utilities,HKD
-P,Everpure,USA,112.43,16.2,62.9,-28.4,51.9,97.3,15.8,59.6,55,56.99,156.97,0.0,unbekannt,
-CRH,CRH plc,USA,92.68,-1.8,-25.6,-28.4,49.1,17.5,4.2,-21.2,27,78.87,129.38,64.6,Basic Materials,USD
-MAU.TO,Montage Gold Corp.,Kanada,15.15,-12.4,53.5,-28.3,50.9,88.9,-23.6,79.3,54,8.02,21.12,6.6,Basic Materials,CAD
-ETN,Eaton Corporation,USA,329.02,-3.4,1.7,-28.2,42.7,5.7,-20.5,-1.4,12,311.33,458.55,0.0,unbekannt,
-CHTR,Charter Communications,USA,178.39,51.1,-14.8,-28.1,77.1,74.6,33.2,-13.0,52,102.18,248.19,20.8,Communication Services,USD
-6645.T,6645,Japan,5017.0,4.1,28.2,-28.1,51.5,32.2,-18.3,33.7,38,3796.37,6981.32,0.0,unbekannt,JPY
-6471.T,6471,Japan,983.5,3.1,2.2,-28.0,53.7,12.0,-10.0,13.2,22,878.16,1366.28,0.0,unbekannt,
-GNRC,Generac,USA,212.68,20.3,50.7,-28.0,52.3,56.0,14.0,31.0,48,136.37,295.54,12.9,Industrials,USD
-EXE,Expand Energy,USA,83.82,-0.3,-21.8,-27.9,42.3,3.8,-12.7,-30.1,9,80.79,116.25,22.7,Energy,USD
-2768.T,2768,Japan,4957.0,0.8,2.6,-27.9,44.9,13.2,-12.8,14.0,23,4380.41,6879.61,0.0,unbekannt,
-4021.T,4021,Japan,6555.0,-5.7,26.4,-27.9,37.4,33.1,-17.2,32.3,39,4923.4,9090.0,0.0,unbekannt,
-6841.T,6841,Japan,4422.0,11.4,-12.7,-27.8,53.4,14.9,-4.4,-7.5,25,3850.0,6127.75,0.0,unbekannt,
-9999.HK,NetEase,Hongkong,165.1,-18.9,-27.6,-27.7,41.7,7.3,-9.8,-25.5,15,153.89,228.46,619.8,Communication Services,HKD
-GGP.AX,Greatland Resources,Australien,11.01,-2.1,4.3,-27.7,62.7,28.3,2.0,28.2,37,8.58,15.23,8.1,Basic Materials,AUD
-CNA.L,Centrica,Grossbritannien,158.0,4.3,-9.4,-27.7,61.9,8.8,4.5,-6.0,17,145.2,218.63,7.2,Utilities,GBp
-LDOS,Leidos,USA,142.33,7.3,-21.7,-27.6,64.5,42.8,11.4,-22.9,44,99.68,196.51,18.1,Technology,USD
-CBK.DE,Commerzbank,Deutschland,30.95,-19.0,-12.4,-27.6,24.2,7.8,-26.5,-7.5,16,28.71,42.75,36.0,Financial Services,EUR
-AAUC.TO,Allied Gold Corporation,Kanada,31.67,-4.5,0.0,-27.5,61.6,32.0,-0.1,3.2,39,24.0,43.7,4.4,Basic Materials,CAD
-NCLH,Norwegian Cruise Line Holdings,USA,18.15,1.3,-20.3,-27.5,54.3,28.5,22.2,-4.1,37,14.12,25.02,8.7,Consumer Cyclical,USD
-YDUQ3.SA,YDUQS,Brasilien,10.7,18.0,-12.2,-27.5,52.3,46.2,12.8,-17.6,45,7.32,14.76,1.9,Consumer Defensive,BRL
-BAC,Bank of America,USA,46.54,-5.2,-14.9,-27.3,32.1,1.3,-25.2,-11.8,3,45.93,64.05,0.0,unbekannt,
-8801.T,8801,Japan,1526.5,-3.0,-11.8,-27.3,47.4,7.9,2.0,-13.3,16,1415.0,2098.41,3922.5,Real Estate,JPY
-6103.T,6103,Japan,4005.0,2.6,13.0,-27.3,47.0,19.5,-11.5,21.8,30,3350.31,5509.37,0.0,unbekannt,
-OTEX.TO,Open Text Corporation,Kanada,32.41,-6.7,-22.2,-27.2,41.1,18.2,5.0,-26.8,29,27.41,44.53,8.2,Technology,CAD
-ABX.TO,Barrick Gold Corporation,Kanada,51.26,-13.8,-13.5,-27.1,47.2,13.9,-16.3,-7.8,25,45.02,70.35,0.0,unbekannt,
-1975.T,1975,Japan,3350.0,3.1,-1.5,-27.1,48.9,14.1,-11.5,15.7,25,2937.29,4597.29,96.5,Industrials,JPY
-7532.T,7532,Japan,766.7,-1.1,-15.8,-27.0,43.7,13.1,0.9,-16.2,24,678.1,1050.14,0.0,unbekannt,
-KLBN11.SA,Klabin,Brasilien,15.36,-13.3,-19.5,-26.9,24.1,0.0,-21.5,-8.2,0,15.36,21.02,0.0,unbekannt,BRL
-FDR.MC,Fluidra,Spanien,18.37,-3.2,-19.1,-26.7,50.1,10.0,2.8,-17.8,20,16.7,25.07,0.0,unbekannt,
-ILMN,"Illumina, Inc.",USA,215.36,1.0,60.3,-26.7,48.3,88.2,5.1,67.0,56,114.44,293.69,0.0,unbekannt,USD
-1963.T,1963,Japan,2099.5,2.3,8.0,-26.7,51.4,18.2,-11.6,11.8,30,1776.4,2863.0,0.0,unbekannt,
-DASH,DoorDash,USA,174.04,-3.1,-20.8,-26.5,50.5,18.7,-11.8,-22.6,30,146.6,236.93,94.0,Consumer Cyclical,USD
-6305.T,6305,Japan,4996.0,-0.6,10.0,-26.4,47.5,14.4,-15.8,16.0,26,4366.2,6790.91,1146.6,Industrials,JPY
-BTE.TO,Baytex Energy Corp.,Kanada,5.7,-1.7,26.9,-26.4,39.9,38.9,-17.2,28.5,44,4.1,7.74,0.0,unbekannt,
-TLX.AX,Telix Pharmaceuticals,Australien,13.13,-4.9,15.6,-26.4,42.1,52.1,-16.2,-4.2,49,8.63,17.85,0.0,unbekannt,
-ADM,Archer Daniels Midland,USA,64.34,-7.4,12.0,-26.4,31.0,15.1,-25.1,12.1,27,55.89,87.43,0.0,unbekannt,
-1959.T,1959,Japan,7554.0,6.1,-0.4,-26.4,48.0,9.6,-6.6,-0.3,20,6894.0,10269.72,0.0,unbekannt,
-CDNS,Cadence Design Systems,USA,307.0,-4.0,-1.1,-26.3,48.7,15.6,7.9,-9.0,27,265.66,416.39,89.6,Technology,USD
-NTAP,NetApp,USA,176.27,4.2,67.3,-26.3,48.2,89.3,-4.4,52.6,57,93.14,239.18,0.0,unbekannt,USD
-1945.T,1945,Japan,1916.0,8.6,5.2,-26.2,52.6,14.6,-6.9,8.5,26,1671.27,2595.98,67.1,Industrials,JPY
-BTRW.L,Barratt Redrow,Grossbritannien,295.2,-11.3,-22.1,-26.2,41.4,22.4,0.5,-18.7,34,241.19,399.91,4.5,Consumer Cyclical,GBp
-7202.T,7202,Japan,2066.0,-3.6,-12.7,-26.2,45.3,3.2,-5.4,-8.4,8,2002.0,2798.96,1556.9,Consumer Cyclical,JPY
-HLMA.L,Halma plc,Grossbritannien,3602.0,7.5,2.9,-26.2,55.9,11.0,-2.4,-1.4,22,3244.0,4877.8,13.9,Industrials,GBp
-RIO.L,Rio Tinto,Grossbritannien,6131.0,-2.4,2.5,-26.2,51.8,11.0,-19.4,12.0,22,5525.38,8306.27,0.0,unbekannt,
-4063.T,4063,Japan,5741.0,5.5,17.5,-26.2,48.8,26.1,-1.7,29.4,37,4554.49,7779.15,0.0,unbekannt,
-6971.T,6971,Japan,2871.5,2.4,31.1,-26.1,41.5,38.5,-17.5,40.0,44,2072.78,3886.39,0.0,unbekannt,
-4183.T,4183,Japan,1709.5,7.8,-12.1,-26.0,44.9,8.7,-24.6,-4.1,18,1573.0,2311.32,0.0,unbekannt,
-1944.T,1944,Japan,6198.0,13.7,-9.2,-26.0,54.6,16.2,-10.8,0.6,28,5334.0,8377.1,0.0,unbekannt,
-AMRZ.SW,Amrize AG,Schweiz,36.57,4.6,-16.5,-26.0,62.3,22.4,12.2,-11.6,34,29.88,49.4,20.7,Basic Materials,CHF
-6503.T,6503,Japan,4836.0,0.2,2.1,-25.9,50.6,15.8,-8.4,17.9,28,4175.09,6522.25,0.0,unbekannt,
-2318.HK,Ping An Insurance,Hongkong,51.55,-2.6,-18.5,-25.9,49.7,6.6,-7.0,-4.5,15,48.38,69.58,988.7,Financial Services,HKD
-6273.T,6273,Japan,62380.0,8.2,10.2,-25.7,52.4,19.2,-6.3,17.9,32,52348.98,83954.88,0.0,unbekannt,
-MULT3.SA,Multiplan,Brasilien,28.91,10.2,10.0,-25.7,50.4,15.5,-3.9,-0.3,28,25.04,38.91,13.1,Real Estate,BRL
-ENGI11.SA,Energisa,Brasilien,51.12,14.1,9.8,-25.6,47.4,17.8,-0.5,4.8,31,43.4,68.71,13.4,Utilities,BRL
-1968.T,1968,Japan,2302.0,2.0,7.6,-25.6,49.5,10.4,-7.3,6.4,21,2084.91,3095.0,150.6,Industrials,JPY
-HAL,Halliburton,USA,31.54,-0.4,8.6,-25.6,45.3,18.2,-14.6,13.0,31,26.68,42.38,0.0,unbekannt,USD
-0883.HK,CNOOC Limited,Hongkong,21.4,-6.0,3.8,-25.6,39.4,12.6,-14.0,5.9,25,19.01,28.76,1132.2,Energy,HKD
-KRN.DE,Krones,Deutschland,103.6,-6.8,-21.9,-25.5,41.4,1.8,-9.0,-20.4,5,101.8,139.07,0.0,unbekannt,
-EXPE,Expedia Group,USA,251.76,-2.7,-10.3,-25.5,46.5,34.6,-7.5,-3.7,43,187.06,337.97,0.0,unbekannt,
-KNT.TO,K92 Mining Inc.,Kanada,24.73,-13.1,10.0,-25.4,48.8,21.2,-16.9,17.9,34,20.4,33.17,6.4,Basic Materials,CAD
-MS,Morgan Stanley,USA,168.5,-7.1,-5.3,-25.4,38.9,11.0,-21.3,-2.4,23,151.78,225.92,0.0,unbekannt,
-MRL.MC,Merlin Properties,Spanien,11.55,1.4,-4.5,-25.4,50.8,5.7,-9.1,-3.4,14,10.93,15.47,0.0,unbekannt,
-WCH.DE,Wacker Chemie,Deutschland,78.9,-0.6,10.4,-25.3,47.3,20.9,-13.9,18.6,34,65.25,105.6,0.0,unbekannt,EUR
-EFX.TO,Equifax Inc.,Kanada,29.21,2.4,34.5,-25.2,50.7,47.9,-6.1,47.2,49,19.75,39.04,0.0,unbekannt,
-HDFCLIFE.NS,HDFC Life,Indien,579.9,2.6,-22.4,-25.2,52.3,12.9,6.1,-24.1,25,513.6,775.09,1163.8,Financial Services,INR
-HBAN,Huntington Bancshares,USA,14.03,-9.3,-17.4,-25.1,30.2,0.0,-14.8,-13.8,0,14.03,18.72,0.0,unbekannt,
-1332.T,1332,Japan,1137.0,9.5,2.5,-25.1,57.9,11.3,-10.2,-5.1,23,1022.0,1518.29,0.0,unbekannt,
-FISV,Fiserv,USA,52.33,-16.8,-20.2,-25.1,38.9,18.0,7.6,-21.0,31,44.36,69.85,28.9,unbekannt,USD
-1808.T,1808,Japan,2528.5,-7.6,-15.6,-25.1,42.6,1.4,-11.4,-10.3,4,2493.5,3375.46,0.0,unbekannt,
-AEM.TO,Agnico Eagle Mines Limited,Kanada,256.19,-9.3,10.5,-25.1,55.1,34.3,-8.3,10.7,43,190.73,342.27,131.1,Basic Materials,CAD
-MPC,Marathon Petroleum,USA,362.08,-2.6,122.4,-25.1,38.6,125.9,-9.1,92.8,62,160.32,483.57,0.0,unbekannt,
-RRL.AX,Regis Resources,Australien,7.01,1.2,-4.1,-25.0,59.2,28.8,-9.2,2.5,40,5.44,9.35,5.6,Basic Materials,AUD
-WSP.TO,WSP Global Inc.,Kanada,202.95,9.7,-18.4,-25.0,63.6,26.6,13.8,-15.4,39,160.27,270.58,26.4,Industrials,CAD
-EQT,EQT Corporation,USA,50.46,2.1,-4.5,-25.0,45.1,4.2,-7.3,-15.8,11,48.41,67.32,33.2,Energy,USD
-IT,Gartner,USA,191.17,0.6,-19.3,-24.9,51.6,52.0,12.7,-16.8,51,125.73,254.59,11.4,Technology,USD
-PCT.L,Polar Capital Technology Trust,Grossbritannien,551.0,0.8,19.0,-24.9,46.0,23.5,-16.4,16.0,37,446.0,733.5,0.0,unbekannt,
-HRL,Hormel Foods,USA,19.4,-11.6,-12.5,-24.8,32.7,2.7,-6.1,-15.9,7,18.9,25.8,0.0,unbekannt,
-ASAI3.SA,Sendas Distribuidora,Brasilien,10.51,24.4,46.3,-24.8,53.3,50.0,15.4,12.7,50,7.01,13.98,10.8,Consumer Defensive,BRL
-TPR,"Tapestry, Inc.",USA,123.1,-7.0,-3.4,-24.7,44.6,11.9,8.6,7.2,24,109.98,163.58,25.7,Consumer Cyclical,USD
-NDX1.DE,Nordex,Deutschland,37.7,-12.3,24.6,-24.6,49.0,42.9,-4.7,46.0,48,26.38,50.0,9.3,Industrials,EUR
-JEN.DE,Jenoptik,Deutschland,35.82,0.1,78.1,-24.5,48.7,91.4,-12.4,87.0,60,18.72,47.46,0.0,unbekannt,
-PCG,PG&E Corporation,USA,14.3,10.3,-11.2,-24.4,59.4,20.2,1.2,-4.4,34,11.9,18.92,0.0,unbekannt,
-2382.HK,Sunny Optical,Hongkong,62.4,-6.4,-6.8,-24.4,46.9,20.2,-10.3,-6.1,34,51.93,82.57,63.1,Technology,HKD
-EVN.AX,Evolution Mining,Australien,13.02,-5.8,5.4,-24.4,58.0,28.1,-7.0,9.1,40,10.16,17.22,26.8,Basic Materials,AUD
-6326.T,6326,Japan,2427.0,-1.7,9.3,-24.4,43.3,11.7,-19.8,16.5,25,2172.29,3211.37,0.0,unbekannt,
-6113.T,6113,Japan,2392.0,10.1,30.5,-24.3,53.3,35.3,-2.1,37.4,45,1768.34,3159.04,786.4,Industrials,JPY
-NOC,Northrop Grumman,USA,573.85,9.8,-0.4,-24.3,61.8,21.7,11.8,6.3,36,471.38,757.84,83.2,Industrials,USD
-8802.T,8802,Japan,3974.0,-1.0,4.3,-24.2,49.7,15.7,8.0,14.6,30,3434.0,5245.42,4414.9,Real Estate,JPY
-0016.HK,Sun Hung Kai Properties Limited,Hongkong,108.0,-5.9,15.5,-24.2,46.3,18.9,-6.4,11.0,33,90.82,142.55,337.6,Real Estate,HKD
-BC8.DE,Bechtle,Deutschland,33.34,-0.2,-22.6,-24.2,48.6,32.4,-5.1,-21.5,43,25.19,43.96,4.4,Technology,EUR
-1952.T,1952,Japan,3115.0,14.7,1.1,-24.2,55.8,17.1,0.9,6.9,31,2661.0,4111.19,142.8,Industrials,JPY
-0005.HK,HSBC Holdings plc,Hongkong,127.0,-11.4,6.1,-24.2,34.2,20.9,-23.5,19.4,35,105.05,167.51,0.0,unbekannt,HKD
-GLEN.L,Glencore,Grossbritannien,476.55,-3.8,16.6,-24.2,44.7,27.7,-23.8,25.5,40,373.22,629.0,0.0,unbekannt,
-CTSH,Cognizant,USA,64.3,-0.1,-19.0,-24.1,54.0,67.9,11.1,-18.5,56,38.3,84.72,27.8,Technology,USD
-MLM,Martin Marietta Materials,USA,534.84,3.4,-15.2,-24.0,52.7,13.7,6.5,-13.8,28,470.37,704.0,32.9,Basic Materials,USD
-AFX.DE,Carl Zeiss Meditec,Deutschland,32.42,-7.3,-16.3,-24.0,46.8,41.5,5.3,-22.3,48,22.9,42.66,2.8,Healthcare,EUR
-AC.TO,Air Canada,Kanada,23.3,0.0,17.9,-23.9,56.7,40.7,-17.2,23.4,48,16.56,30.61,0.0,unbekannt,
-KEYS,Keysight Technologies,USA,295.17,8.5,42.9,-23.9,49.5,48.7,-10.8,40.2,51,198.53,388.03,0.0,unbekannt,USD
-TATASTEEL.NS,Tata Steel,Indien,165.09,-11.4,-7.4,-23.8,42.2,4.9,-12.6,-0.1,13,157.42,216.66,0.0,unbekannt,
-8002.T,8002,Japan,4694.0,-3.8,8.0,-23.8,45.1,19.0,-8.6,22.8,34,3944.04,6157.43,8020.4,Industrials,JPY
-CVS,CVS Health,USA,83.31,-0.6,7.2,-23.7,46.2,21.5,-12.0,13.5,36,68.55,109.14,0.0,unbekannt,
-ITH.L,Ithaca Energy,Grossbritannien,238.4,-3.9,46.9,-23.7,39.3,55.1,-15.0,37.3,53,153.68,312.6,0.0,unbekannt,
-ADI,Analog Devices,USA,338.2,-6.7,25.0,-23.6,42.2,26.3,-7.1,22.1,40,267.79,442.73,0.0,unbekannt,
-1929.HK,Chow Tai Fook,Hongkong,11.36,-6.0,-5.4,-23.6,49.7,12.1,-6.4,-15.2,26,10.13,14.87,122.3,Consumer Cyclical,HKD
-BEI.DE,Beiersdorf,Deutschland,82.8,-2.9,-9.6,-23.5,54.2,23.0,10.8,-4.7,38,67.3,108.22,17.1,Consumer Defensive,EUR
-4005.T,4005,Japan,473.0,-2.1,7.7,-23.5,39.5,11.6,-23.5,3.4,25,423.83,618.06,0.0,unbekannt,
-ORA.AX,Orora,Australien,1.71,5.2,-19.2,-23.4,66.5,40.2,18.0,-17.4,48,1.22,2.22,1.8,Consumer Cyclical,AUD
-BX,Blackstone Inc.,USA,120.23,0.6,-21.2,-23.4,51.7,21.2,-6.0,-17.7,36,99.21,157.02,172.0,Financial Services,USD
-ROST,Ross Stores,USA,194.67,-15.6,7.4,-23.4,29.5,10.9,-13.4,10.6,24,175.56,254.16,0.0,unbekannt,
-NST.AX,Northern Star Resources,Australien,23.8,-10.6,-0.5,-23.4,46.2,40.1,7.8,-8.5,48,16.99,31.07,32.1,Basic Materials,AUD
-INFY.NS,Infosys,Indien,1241.8,5.1,-20.4,-23.2,66.9,28.9,12.4,-17.0,43,963.23,1616.97,4735.4,Technology,INR
-III.L,3i,Grossbritannien,2689.0,6.5,-16.2,-23.1,55.3,29.2,-0.4,-15.8,43,2081.24,3495.73,27.9,unbekannt,GBp
-HLE.DE,Hella,Deutschland,65.1,-1.8,-21.5,-23.1,40.5,1.1,-8.4,-18.7,3,64.4,84.64,0.0,unbekannt,EUR
-FTT.TO,Finning International Inc.,Kanada,86.96,-8.3,17.1,-23.1,46.5,22.6,-7.1,18.4,38,70.9,113.13,0.0,unbekannt,
-WY,Weyerhaeuser,USA,20.12,-3.1,-12.3,-23.0,48.8,10.0,-10.0,-3.8,23,18.28,26.13,0.0,unbekannt,USD
-1964.T,1964,Japan,3830.0,4.2,-8.5,-23.0,60.1,7.3,-3.5,-11.1,18,3570.0,4976.92,0.0,unbekannt,
-1044.HK,Hengan International Group Co. Ltd,Hongkong,21.2,-3.5,-19.6,-23.0,49.2,10.4,-0.7,-19.6,24,19.2,27.55,0.0,unbekannt,
-RNO.PA,Renault,Frankreich,26.75,-7.4,-20.8,-23.0,43.5,8.4,-8.4,-20.1,21,24.68,34.76,0.0,unbekannt,
-MPWR,Monolithic Power Systems,USA,1299.29,9.1,39.5,-22.9,49.4,44.1,8.1,35.8,51,901.84,1684.83,0.0,unbekannt,
-DOO.TO,BRP Inc.,Kanada,85.48,-9.0,-12.5,-22.9,46.3,23.1,2.6,-18.6,39,69.42,110.85,6.5,Consumer Cyclical,CAD
-RTO.L,Rentokil Initial,Grossbritannien,391.4,11.2,-11.7,-22.8,77.7,32.2,16.7,-8.1,45,296.1,506.75,8.8,Industrials,GBp
-JBH.AX,JB Hi-Fi,Australien,71.37,-7.7,-22.5,-22.8,38.6,10.2,10.0,-16.6,24,64.74,92.48,8.9,Consumer Cyclical,AUD
-GAW.L,Games Workshop,Grossbritannien,16930.0,5.3,-8.2,-22.8,58.3,7.4,-3.6,-13.7,19,15770.0,21936.54,0.0,unbekannt,
-RUS.TO,Russel Metals Inc.,Kanada,73.04,-4.3,72.1,-22.8,39.2,82.4,-3.0,83.8,60,40.03,94.63,0.0,unbekannt,
-SANB11.SA,Santander Brasil,Brasilien,27.49,6.0,-12.4,-22.8,49.2,14.8,-8.4,-13.6,30,23.94,35.63,154.2,Financial Services,BRL
-NXPI,NXP Semiconductors,USA,255.08,2.7,16.8,-22.7,49.6,37.2,14.7,13.9,48,185.92,330.06,59.2,Technology,USD
-3289.T,3289,Japan,1177.0,-1.2,-14.2,-22.6,44.8,1.1,-9.2,-13.6,4,1164.5,1521.37,0.0,unbekannt,
-IMG.TO,Iamgold Corporation,Kanada,25.98,-7.0,16.8,-22.6,58.0,32.7,-8.6,23.0,46,19.58,33.56,14.5,Basic Materials,CAD
-MPCC.OL,MPC Container Ships,Norwegen,22.99,-3.8,39.9,-22.6,35.8,42.2,-13.7,37.2,50,16.17,29.7,10.7,Industrials,NOK
-1950.T,1950,Japan,4065.0,14.8,25.5,-22.6,62.9,35.3,1.6,32.3,47,3004.22,5250.0,227.9,Industrials,JPY
-6301.T,6301,Japan,6072.0,1.7,23.2,-22.4,47.3,27.0,-18.1,23.6,42,4780.1,7829.0,0.0,unbekannt,
-EQB.TO,EQB Inc.,Kanada,115.6,-9.1,12.5,-22.4,39.4,22.6,-9.9,22.1,39,94.33,148.88,0.0,unbekannt,
-VNT.AX,Ventia Services Group,Australien,5.14,3.0,-10.7,-22.4,51.2,13.0,-9.8,-6.2,29,4.55,6.62,4.2,Industrials,AUD
-BAB.L,Babcock International,Grossbritannien,1165.0,15.8,-8.5,-22.4,67.4,31.3,21.3,-0.9,45,887.18,1501.9,5.7,Industrials,GBp
-ONGC.NS,Oil and Natural Gas Corporation,Indien,224.89,0.5,0.6,-22.4,53.6,5.9,-0.8,-2.3,16,212.31,289.9,2974.0,Energy,INR
-7912.T,7912,Japan,2555.5,-3.7,-6.0,-22.4,41.8,2.4,-15.4,1.6,8,2494.77,3294.49,0.0,unbekannt,
-RSG.AX,Resolute Mining,Australien,1.27,-1.5,3.2,-22.3,61.1,42.5,-6.9,17.5,51,0.89,1.64,2.4,Basic Materials,AUD
-BARC.L,Barclays,Grossbritannien,412.05,-2.0,-14.0,-22.3,46.6,10.2,-15.5,-5.7,24,373.86,530.34,0.0,unbekannt,
-ARES,Ares Management,USA,133.01,-0.7,-17.3,-22.3,51.4,42.6,0.0,-16.3,51,93.27,171.2,47.5,Financial Services,USD
-MRO.L,Melrose Industries,Grossbritannien,529.4,13.8,-13.2,-22.3,66.9,20.8,10.0,-8.8,37,438.3,681.7,6.2,Industrials,GBp
-ITC.NS,ITC,Indien,302.2,6.7,-12.9,-22.2,59.6,18.5,14.4,-21.6,35,255.0,388.41,3485.8,Consumer Defensive,INR
-AYA.TO,Aya Gold & Silver Inc.,Kanada,33.22,-12.1,71.0,-22.2,53.4,91.9,-19.5,83.5,63,17.31,42.68,0.0,unbekannt,CAD
-AZO,AutoZone,USA,3018.95,-6.1,-8.6,-22.2,36.9,8.1,3.7,-21.0,21,2792.03,3882.47,49.4,Consumer Cyclical,USD
-WTC.AX,Wisetech Global,Australien,55.06,19.7,-19.2,-22.0,60.2,92.1,68.4,-22.0,63,28.66,70.57,14.6,Technology,AUD
-SGP.AX,Stockland,Australien,4.39,-3.5,-20.7,-21.9,48.0,22.6,7.3,-20.4,40,3.58,5.62,10.5,Real Estate,AUD
-ABBN.SW,ABB Ltd,Schweiz,69.2,0.9,14.7,-21.9,49.3,22.6,-11.1,20.4,40,56.46,88.56,0.0,unbekannt,CHF
-8308.T,8308,Japan,2038.5,-7.0,33.2,-21.9,41.5,38.6,-19.5,32.8,50,1470.41,2610.0,0.0,unbekannt,
-2269.HK,WuXi Biologics,Hongkong,45.26,-8.8,39.1,-21.8,48.8,52.4,-7.3,42.7,55,29.7,57.9,0.0,unbekannt,HKD
-2057.HK,ZTO Express,Hongkong,159.5,-2.1,-4.1,-21.8,49.8,4.6,-2.1,-0.9,14,152.5,204.0,0.0,unbekannt,
-JBHT,J.B. Hunt,USA,232.46,6.9,19.0,-21.8,52.3,23.4,-13.0,24.3,40,188.33,297.3,0.0,unbekannt,
-PRIO3.SA,PetroRio,Brasilien,57.72,-6.2,38.2,-21.8,36.8,53.7,-6.1,55.1,56,37.56,73.8,0.0,unbekannt,
-ROVI.MC,Laboratorios Rovi,Spanien,65.75,-4.2,5.6,-21.8,55.0,22.6,14.0,8.9,40,53.65,84.08,0.0,unbekannt,
-8804.T,8804,Japan,3358.0,0.1,-3.1,-21.8,52.7,10.2,-1.0,4.2,25,3047.92,4293.59,700.8,Real Estate,JPY
-9502.T,9502,Japan,2512.5,5.5,5.7,-21.7,49.3,18.3,-14.6,9.1,36,2123.53,3209.88,0.0,unbekannt,
-RIO.AX,Rio Tinto,Australien,149.83,-2.0,5.5,-21.7,55.6,11.4,-11.0,11.4,27,134.52,191.26,0.0,unbekannt,
-CCA.TO,Cogeco Communications Inc.,Kanada,57.18,7.3,-9.0,-21.7,64.3,19.6,-0.9,-9.0,37,47.8,72.99,0.0,unbekannt,
-BPT.AX,Beach Energy,Australien,1.01,11.6,-10.8,-21.7,73.8,25.3,14.8,-9.3,42,0.81,1.29,2.0,Energy,AUD
-GDDY,GoDaddy,USA,100.4,-12.2,-15.3,-21.7,42.5,33.9,7.3,-21.8,48,74.99,128.3,12.0,Technology,USD
-HWM,Howmet Aerospace,USA,229.01,11.3,8.4,-21.7,57.8,23.3,-1.5,20.2,41,185.78,292.45,0.0,unbekannt,
-HUBB,Hubbell Incorporated,USA,433.18,1.2,-5.3,-21.6,47.9,7.7,-4.5,-0.4,21,402.25,552.52,0.0,unbekannt,
-SFR.AX,Sandfire Resources,Australien,18.68,-8.5,5.4,-21.5,49.7,28.9,-12.1,13.2,45,14.5,23.78,0.0,unbekannt,AUD
-ALGN,Align Technology,USA,155.02,-6.6,-0.6,-21.5,43.6,10.8,1.4,-1.4,26,139.87,197.51,0.0,unbekannt,
-1946.T,1946,Japan,1900.0,11.0,-2.0,-21.5,54.7,14.8,-13.0,6.3,32,1655.0,2419.99,0.0,unbekannt,
-SNPS,Synopsys,USA,419.81,-6.8,-12.6,-21.5,46.0,14.2,6.8,-10.1,31,367.7,534.56,80.7,Technology,USD
-PUM.DE,Puma,Deutschland,23.58,-12.1,5.3,-21.4,43.5,27.5,3.6,17.5,44,18.5,30.0,0.0,unbekannt,
-C,Citigroup,USA,113.36,-4.8,-2.5,-21.4,38.2,9.1,-17.3,6.3,24,103.9,144.14,0.0,unbekannt,
-WDAY,"Workday, Inc.",USA,176.4,-8.6,-14.3,-21.4,43.7,56.8,-5.2,-19.8,57,112.5,224.49,47.2,Technology,USD
-1802.T,1802,Japan,3379.0,11.2,4.8,-21.3,56.9,21.0,12.6,11.7,39,2793.0,4295.68,2097.3,Industrials,JPY
-2914.T,2914,Japan,6114.0,16.0,11.0,-21.3,48.9,16.1,-12.0,12.3,34,5265.0,7769.0,0.0,unbekannt,
-7261.T,7261,Japan,1040.0,-5.7,-12.3,-21.3,39.6,7.3,-11.8,-2.7,20,969.5,1322.22,0.0,unbekannt,JPY
-PBH.TO,Premium Brands Holdings Corporation,Kanada,80.81,3.7,-18.5,-21.3,65.7,15.8,5.3,-14.9,34,69.76,102.74,4.2,Consumer Defensive,CAD
-CASY,Casey's,USA,720.5,4.8,30.0,-21.2,59.4,35.6,14.7,27.5,49,531.4,914.72,0.0,unbekannt,
-WGX.AX,Westgold Resources,Australien,6.23,3.1,-1.7,-21.2,64.1,45.8,12.7,7.1,54,4.27,7.91,5.4,Basic Materials,AUD
-APO,Apollo Global Management,USA,118.29,1.8,-17.9,-21.2,47.9,19.5,-9.3,-12.9,38,98.98,150.08,0.0,unbekannt,
-CFG,Citizens Financial Group,USA,58.53,-7.4,1.4,-21.1,34.1,8.0,-15.0,8.6,22,54.19,74.14,0.0,unbekannt,USD
-9618.HK,JD.com,Hongkong,102.9,-8.2,-10.2,-21.1,50.4,7.2,-3.2,-11.7,20,96.0,130.4,301.0,Consumer Cyclical,HKD
-9005.T,9005,Japan,1549.0,-5.8,-13.0,-21.1,45.8,2.0,-4.4,-14.1,7,1518.0,1962.77,0.0,unbekannt,
-AMP.AX,AMP,Australien,2.1,-7.1,18.0,-21.1,43.8,83.3,-14.6,18.7,63,1.15,2.66,0.0,unbekannt,AUD
-ITUB4.SA,Itaú Unibanco,Brasilien,39.79,-0.4,3.9,-21.1,40.7,7.5,-5.0,6.5,21,37.0,50.43,423.0,Financial Services,BRL
-NAS.OL,Norwegian Air Shuttle,Norwegen,13.45,4.0,-19.4,-21.0,62.7,24.7,5.5,-18.4,43,10.79,17.03,14.0,Industrials,NOK
-FGR.PA,Eiffage,Frankreich,111.3,5.0,-6.4,-21.0,61.7,14.2,3.2,-3.1,32,97.42,140.91,0.0,unbekannt,
-HSBA.L,HSBC,Grossbritannien,1261.2,-3.3,5.9,-21.0,42.3,18.5,-18.6,18.8,37,1064.15,1597.23,0.0,unbekannt,GBp
-PNI.AX,Pinnacle Investment Management,Australien,14.95,-5.0,-9.4,-20.9,50.7,19.7,7.4,-6.5,38,12.49,18.91,0.0,unbekannt,
-PWR,Quanta Services,USA,621.05,14.8,41.3,-20.9,51.0,50.4,-0.9,34.9,56,412.96,784.99,0.0,unbekannt,USD
-PSH.L,Pershing Square Holdings,Grossbritannien,3986.0,3.1,-17.4,-20.9,57.0,10.1,5.5,-21.7,26,3621.83,5039.1,6.9,Financial Services,GBp
-PRU.L,Prudential plc,Grossbritannien,964.4,4.5,-16.5,-20.9,54.8,9.5,-3.3,-12.1,25,880.8,1219.76,0.0,unbekannt,
-ACX.MC,Acerinox,Spanien,14.64,-2.0,17.6,-20.8,39.5,28.6,-18.1,30.1,46,11.39,18.48,0.0,unbekannt,EUR
-FRA.DE,Fraport,Deutschland,66.8,-2.3,-3.6,-20.8,53.9,16.6,10.4,-7.0,35,57.3,84.37,6.1,Industrials,EUR
-MARUTI.NS,Maruti Suzuki,Indien,13567.0,7.2,-18.0,-20.8,59.8,21.5,5.5,-13.8,40,11170.0,17120.06,4304.2,Consumer Cyclical,INR
-8354.T,8354,Japan,6373.0,-4.5,27.7,-20.7,39.4,37.3,-18.6,39.9,51,4641.28,8033.0,0.0,unbekannt,
-ITSA4.SA,Itaúsa,Brasilien,13.11,2.4,15.7,-20.6,42.3,19.9,-4.4,19.2,39,10.94,16.51,0.0,unbekannt,
-4902.T,4902,Japan,565.3,0.4,-15.9,-20.6,46.9,19.6,-13.6,-6.5,39,472.57,712.02,0.0,unbekannt,
-ADANIENT.NS,Adani Enterprises,Indien,2549.3,-7.2,12.9,-20.6,35.8,45.0,-13.2,12.8,54,1758.01,3212.1,0.0,unbekannt,INR
-1969.T,1969,Japan,4387.0,22.0,-0.7,-20.5,55.6,23.3,4.0,3.4,42,3557.0,5520.95,567.7,Industrials,JPY
-CCC.L,Computacenter,Grossbritannien,4528.0,-1.4,55.1,-20.5,45.6,60.1,-12.8,47.8,59,2827.54,5695.0,0.0,unbekannt,
-0027.HK,Galaxy Entertainment Group Ltd.,Hongkong,33.22,-5.4,-9.6,-20.4,51.7,16.7,0.0,-12.4,36,28.47,41.75,0.0,unbekannt,
-RMS.AX,Ramelius Resources,Australien,3.95,0.5,-5.2,-20.4,62.2,41.2,6.5,5.3,53,2.8,4.96,6.8,Basic Materials,AUD
-HSY,Hershey Company (The),USA,183.56,3.9,3.7,-20.4,62.2,17.4,7.5,3.8,37,156.3,230.71,37.0,Consumer Defensive,USD
-SYK,Stryker Corporation,USA,305.72,-6.2,-11.4,-20.4,43.5,13.7,11.4,-15.1,32,268.9,384.17,0.0,unbekannt,
-IBKR,Interactive Brokers,USA,77.98,3.0,16.6,-20.4,50.4,25.5,-13.5,21.5,44,62.15,97.92,0.0,unbekannt,USD
-IRM,Iron Mountain,USA,105.18,-1.3,29.3,-20.3,42.1,36.4,-8.0,29.0,51,77.09,132.03,0.0,unbekannt,
-1209.HK,China Resources Mixc Lifestyle,Hongkong,38.06,-8.8,-7.0,-20.3,45.7,6.7,-3.5,-11.6,20,35.66,47.76,0.0,unbekannt,
-ADSK,Autodesk,USA,240.1,-8.3,-16.3,-20.3,44.6,27.9,16.2,-21.7,46,187.72,301.39,53.1,Technology,USD
-PET.TO,Pet Valu Holdings Ltd.,Kanada,23.19,8.4,-14.2,-20.2,68.4,39.1,28.1,-17.9,53,16.67,29.06,1.3,Consumer Cyclical,CAD
-EBO.AX,EBOS Group,Australien,18.72,5.8,-16.6,-20.2,63.3,25.1,14.1,-17.6,44,14.96,23.46,3.6,Healthcare,AUD
-WHC.AX,Whitehaven Coal,Australien,7.81,8.0,1.2,-20.1,60.3,16.9,-9.2,3.6,37,6.68,9.77,6.3,Energy,AUD
-ABB.ST,ABB Ltd,Schweden,843.6,4.4,23.9,-20.1,50.1,26.0,-9.1,26.5,45,669.37,1055.5,0.0,unbekannt,
-7270.T,7270,Japan,2748.5,-1.5,-16.5,-20.1,50.1,22.8,5.9,-16.4,43,2237.54,3439.51,1820.2,Consumer Cyclical,JPY
-OTIS,Otis Worldwide,USA,73.54,-6.3,-14.9,-20.0,38.7,15.5,6.7,-13.0,35,63.68,91.97,27.6,Industrials,USD
+0881.HK,Zhongsheng Group,Hongkong,1.51,-26.8,-87.0,-88.3,32.6,7.4,-52.7,-87.3,1,1.41,12.92,10.8,Consumer Cyclical,HKD
+BRKM5.SA,Braskem,Brasilien,1.81,-40.1,-76.6,-85.7,28.5,0.0,-63.4,-76.3,0,1.81,12.7,3.9,Basic Materials,BRL
+LAC.TO,Lithium Americas Corp.,Kanada,1.7,-36.8,-74.0,-80.7,28.5,1.8,-59.4,-77.0,0,1.67,8.8,1.7,Basic Materials,CAD
+LTR.AX,Liontown Resources,Australien,0.54,-25.2,-67.0,-79.7,40.4,3.9,-50.0,-63.9,1,0.51,2.64,4.1,Basic Materials,AUD
+EFR.TO,Energy Fuels Inc.,Kanada,8.14,-15.0,-64.5,-78.3,39.8,15.1,-56.8,-62.1,4,7.07,37.55,5.2,Energy,CAD
+USA.TO,Americas Gold And Silver Corporation,Kanada,3.06,-28.2,-56.3,-77.7,38.7,14.2,-56.6,-52.0,3,2.68,13.72,2.5,Basic Materials,CAD
+5706.T,5706,Japan,1269.0,-27.6,-31.0,-76.7,40.6,18.4,-50.2,-28.4,4,1072.0,5456.7,1680.8,Industrials,JPY
+DYL.AX,Deep Yellow,Australien,0.72,-18.2,-63.0,-75.3,48.0,16.1,-44.2,-62.8,4,0.62,2.91,1.4,Energy,AUD
+1024.HK,Kuaishou,Hongkong,20.98,-26.8,-67.8,-74.3,35.1,7.5,-33.7,-69.0,2,19.52,81.55,173.3,Communication Services,HKD
+GSY.TO,goeasy Ltd.,Kanada,37.65,-16.3,-71.4,-72.9,40.5,32.1,-11.6,-69.2,8,28.5,138.72,0.7,Financial Services,CAD
+CVCB3.SA,CVC Brasil,Brasilien,0.75,-13.8,-65.9,-72.4,38.4,8.7,-59.0,-61.1,3,0.69,2.72,0.7,Consumer Cyclical,BRL
+GQG.AX,GQG Partners,Australien,0.49,-37.8,-68.7,-72.3,25.4,2.1,-55.1,-68.8,1,0.47,1.75,4.3,Financial Services,AUD
+CTD.AX,Corporate Travel Management,Australien,4.5,23.3,-72.0,-72.0,67.7,125.0,89.1,-72.0,18,2.0,16.07,0.0,unbekannt,
+CSNA3.SA,CSN,Brasilien,3.16,-29.6,-63.7,-71.0,33.3,0.0,-52.3,-63.2,0,3.16,10.89,6.0,Basic Materials,BRL
+DRO.AX,Droneshield,Australien,1.38,6.6,-58.7,-71.0,57.0,32.2,-14.3,-33.9,9,1.04,4.74,1.8,Industrials,AUD
+CIA.AX,Champion Iron,Australien,1.99,-8.7,-67.4,-69.8,53.4,22.1,-38.4,-67.9,7,1.63,6.59,1.9,Basic Materials,AUD
+5803.T,5803,Japan,2390.0,-22.6,-21.3,-69.3,37.2,15.9,-52.3,-19.5,6,2062.5,7791.61,9379.5,Industrials,JPY
+6976.T,6976,Japan,7521.0,8.0,108.1,-66.6,50.7,136.7,-19.8,136.7,22,3177.97,22542.88,1378.5,Technology,JPY
+4DX.AX,4DMedical,Australien,2.27,-4.2,-50.0,-66.6,44.3,11.8,-34.0,2.3,5,2.03,6.8,2.2,Healthcare,AUD
+LLC.AX,Lendlease,Australien,1.72,-31.2,-65.0,-65.8,42.3,13.2,-37.9,-65.2,6,1.52,5.03,2.2,Real Estate,AUD
+FICO,Fair Isaac,USA,643.17,-11.1,-60.9,-65.1,32.7,8.6,-33.0,-63.5,4,592.47,1844.98,23.5,Technology,USD
+5801.T,5801,Japan,2122.5,-3.4,103.3,-64.6,47.1,136.8,-44.6,132.6,24,896.24,5996.52,2854.1,Industrials,JPY
+IVN.TO,Ivanhoe Mines Ltd.,Kanada,6.77,-16.3,-57.8,-64.0,40.6,11.5,-47.0,-51.9,5,6.07,18.81,16.3,Basic Materials,CAD
+0960.HK,Longfor Properties,Hongkong,3.79,-13.1,-56.3,-63.6,46.2,17.7,-36.8,-62.0,8,3.22,10.41,44.4,Real Estate,HKD
+0241.HK,Alibaba Health,Hongkong,2.71,-9.5,-44.5,-62.9,47.1,5.4,-9.8,-47.0,3,2.57,7.3,52.5,Healthcare,HKD
+FIS,Fidelity National Information Services,USA,24.7,-12.8,-61.2,-62.3,31.4,0.0,-35.1,-61.1,0,24.7,65.45,22.2,Technology,USD
+ALB,Albemarle Corporation,USA,81.84,-17.4,-42.7,-61.8,38.7,2.7,-32.8,-34.9,2,79.7,214.35,16.1,Basic Materials,USD
+7735.T,7735,Japan,7425.0,-12.0,-5.9,-61.7,38.0,17.7,-42.8,20.0,9,6310.78,19406.23,2699.2,Technology,JPY
+COGN3.SA,Cogna,Brasilien,1.76,15.8,-43.5,-61.5,46.0,27.5,-28.2,-47.9,12,1.38,4.57,4.2,Consumer Defensive,BRL
+COIN,Coinbase,USA,107.39,-21.1,-54.6,-61.3,42.4,17.6,-37.7,-60.8,9,91.32,277.36,39.2,Financial Services,USD
+8267.T,8267,Japan,1114.0,-13.2,-54.8,-61.0,35.6,0.0,-20.9,-60.7,0,1114.0,2852.79,3801.3,Consumer Cyclical,JPY
+9888.HK,Baidu,Hongkong,62.8,-20.1,-56.3,-60.9,36.4,5.0,-29.6,-45.7,3,59.8,160.5,273.5,Communication Services,HKD
+ASM.TO,Avino Silver & Gold Mines Ltd.,Kanada,6.04,-8.2,-25.5,-60.4,50.8,24.3,-38.7,-21.6,11,4.86,15.26,1.7,Basic Materials,CAD
+9984.T,9984,Japan,3458.0,-10.7,-24.9,-59.9,48.0,28.2,-38.1,-14.7,13,2696.5,8624.4,32706.1,Communication Services,JPY
+ORCL,Oracle Corporation,USA,99.35,-17.1,-48.6,-59.7,38.7,4.8,-34.8,-54.3,3,94.8,246.38,433.6,Technology,USD
+INTC,Intel,USA,57.55,-3.1,46.1,-59.2,42.9,59.6,-42.6,42.8,20,36.05,140.94,541.8,Technology,USD
+APTV,Aptiv,USA,36.8,-7.8,-53.1,-58.5,40.0,4.2,-19.5,-52.3,3,35.33,88.67,10.5,Consumer Cyclical,USD
+RHM.DE,Rheinmetall,Deutschland,795.9,0.2,-49.8,-58.1,47.5,14.8,-20.1,-49.8,8,693.4,1901.0,56.1,Industrials,EUR
+BESI.AS,BE Semiconductors,Niederlande,134.8,-15.6,-9.0,-57.9,39.0,4.9,-23.4,2.4,3,128.49,320.3,18.5,Technology,EUR
+CIEN,Ciena,USA,264.25,-1.9,7.4,-57.9,44.8,29.6,-21.0,24.1,14,203.9,627.0,60.7,Technology,USD
+3436.T,3436,Japan,2240.0,17.2,55.0,-57.8,50.4,83.4,-30.6,83.2,25,1221.2,5307.0,1371.0,Technology,JPY
+INTU,Intuit,USA,284.44,-15.9,-54.2,-57.4,42.1,12.5,-8.6,-56.0,8,252.77,667.14,94.6,Technology,USD
+GLW,Corning Inc.,USA,108.51,-6.2,20.6,-57.4,45.6,28.3,-33.3,23.9,14,84.58,254.61,142.7,Technology,USD
+AG.TO,First Majestic Silver Corp.,Kanada,18.62,-12.2,-15.3,-57.2,50.1,21.5,-33.1,-6.2,12,15.33,43.52,13.2,Basic Materials,CAD
+5802.T,5802,Japan,1499.5,0.4,-8.8,-56.7,48.1,21.6,-29.1,1.1,12,1233.5,3461.1,7443.6,Consumer Cyclical,JPY
+HAPV3.SA,Grupo Hapvida,Brasilien,7.16,50.1,-50.8,-56.6,58.3,79.9,-0.4,-51.0,25,3.98,16.49,3.2,Financial Services,BRL
+BYD.TO,Boyd Group Services Inc.,Kanada,106.3,-14.9,-50.7,-56.6,43.3,9.5,-5.9,-54.2,6,97.11,244.99,3.7,Consumer Cyclical,CAD
+EVT.DE,Evotec,Deutschland,2.85,-9.7,-48.4,-56.5,51.4,16.7,-0.3,-45.6,10,2.44,6.55,0.6,Healthcare,EUR
+HFG.DE,HelloFresh,Deutschland,2.72,-5.8,-54.1,-55.9,37.4,18.9,-2.5,-51.5,11,2.29,6.16,0.5,Consumer Defensive,EUR
+FLEX,Flex Ltd.,USA,71.66,-8.3,12.5,-55.8,44.3,21.8,-33.7,6.1,12,58.83,162.07,46.6,Technology,USD
+1378.HK,China Hongqiao Group,Hongkong,16.87,-15.2,-47.6,-55.7,39.3,5.0,-28.0,-44.7,4,16.07,38.07,222.9,Basic Materials,HKD
+LRCX,Lam Research,USA,191.72,-13.2,4.1,-55.6,41.7,24.3,-35.5,18.3,13,154.28,432.18,415.9,Technology,USD
+CLS.TO,Celestica Inc.,Kanada,289.53,-9.2,-30.2,-55.6,42.2,7.5,-35.7,-38.7,5,269.23,652.82,58.7,Technology,CAD
+GDG.AX,Generation Development Group,Australien,2.75,-13.0,-53.1,-55.5,49.4,10.4,-8.9,-50.8,7,2.49,6.19,1.5,Financial Services,AUD
+BSX,Boston Scientific,USA,43.87,-0.3,-53.7,-55.5,48.6,5.5,1.8,-53.3,4,41.58,98.65,75.1,Healthcare,USD
+6981.T,6981,Japan,5449.0,3.3,65.9,-55.3,47.8,79.1,-23.9,74.3,26,3042.8,12196.43,14990.3,Technology,JPY
+AMAT,Applied Materials,USA,325.98,-11.9,21.9,-54.8,44.0,32.0,-28.1,22.2,17,247.02,721.14,402.7,Technology,USD
+0968.HK,Xinyi Solar,Hongkong,1.67,-18.5,-45.2,-54.7,38.7,3.1,-21.6,-48.1,2,1.62,3.69,20.7,Technology,HKD
+FSLR,First Solar,USA,146.32,-23.6,-46.7,-54.0,37.9,6.3,-29.4,-42.8,5,137.59,318.25,24.2,Technology,USD
+ECOR3.SA,EcoRodovias,Brasilien,6.8,29.8,-32.9,-53.9,46.3,39.3,-16.2,-36.6,19,4.88,14.75,4.1,Industrials,BRL
+LULU,Lululemon Athletica,USA,99.64,-11.5,-52.7,-53.8,44.0,8.4,2.8,-45.6,6,91.88,215.88,13.6,Consumer Cyclical,USD
+GBF.DE,Bilfinger,Deutschland,57.4,-7.0,-46.2,-53.7,46.3,6.4,-21.3,-44.9,5,53.95,123.87,2.8,Industrials,EUR
+KGX.DE,KION Group,Deutschland,32.05,-6.5,-53.4,-53.7,49.8,9.8,-21.3,-51.2,7,29.2,69.26,5.5,Industrials,EUR
+AIXA.DE,Aixtron,Deutschland,28.09,-18.1,43.8,-53.5,44.4,71.1,-15.7,58.9,27,16.42,60.42,4.7,Technology,EUR
+DML.TO,Denison Mines Corp.,Kanada,2.8,-10.8,-32.4,-53.1,45.9,16.2,-37.4,-26.1,11,2.41,5.97,4.0,Energy,CAD
+IGO.AX,IGO,Australien,4.75,-13.2,-41.8,-52.4,43.6,5.6,-35.1,-32.9,5,4.5,9.97,6.0,Basic Materials,AUD
+AAI.AX,Alcoa,Australien,55.49,-6.1,-30.6,-52.4,48.2,8.3,-17.2,-20.9,6,51.26,116.46,18.5,Basic Materials,AUD
+KLAC,KLA Corporation,USA,143.6,-5.0,13.3,-52.3,47.2,23.2,-18.8,17.9,15,116.59,300.91,266.2,Technology,USD
+ON,ON Semiconductor,USA,64.49,-6.7,13.7,-51.8,45.1,20.9,-8.1,14.4,14,53.33,133.93,32.2,Technology,USD
+0285.HK,BYD Electronics,Hongkong,17.3,-19.3,-50.6,-51.7,35.0,1.5,-28.2,-49.4,1,17.05,35.83,53.2,Technology,HKD
+NOW,ServiceNow,USA,83.98,-18.3,-43.0,-51.6,28.5,1.2,-36.0,-50.8,1,83.0,173.5,128.2,Technology,USD
+MRVL,Marvell Technology,USA,153.88,-0.5,72.4,-51.3,46.6,108.9,-32.2,67.5,33,73.66,316.28,199.3,Technology,USD
+1211.HK,BYD Company,Hongkong,55.25,-20.2,-43.8,-51.0,33.5,3.4,-30.5,-44.5,3,53.45,112.66,804.6,Consumer Cyclical,HKD
+0992.HK,Lenovo,Hongkong,18.37,-5.7,95.9,-50.9,44.7,116.5,-42.8,89.7,34,8.48,37.4,0.0,unbekannt,
+9988.HK,Alibaba Group,Hongkong,85.3,-15.2,-42.7,-50.8,41.0,5.9,-20.2,-45.6,5,80.55,173.31,2299.1,Consumer Cyclical,HKD
+CSGP,CoStar Group,USA,33.68,7.8,-48.7,-50.6,56.6,25.0,14.2,-49.2,16,26.95,68.23,13.1,Real Estate,USD
+PDN.AX,Paladin Energy,Australien,7.2,-17.2,-28.9,-50.5,52.0,23.1,-24.8,-23.3,16,5.85,14.54,4.6,Energy,AUD
+6506.T,6506,Japan,3777.0,0.1,-22.9,-50.3,51.7,18.8,-17.4,-1.1,14,3180.0,7598.56,1408.6,Industrials,JPY
+GIL.TO,Gildan Activewear Inc.,Kanada,48.35,-3.8,-42.9,-50.2,40.7,2.9,-28.1,-38.4,3,46.98,97.01,14.4,Consumer Cyclical,CAD
+AMER3.SA,Americanas,Brasilien,3.8,-17.4,-24.3,-50.1,38.7,12.1,-29.9,-42.9,10,3.39,7.61,0.7,Consumer Cyclical,BRL
+RYM.AX,Ryman Healthcare,Australien,1.3,-14.8,-49.4,-50.0,34.1,0.8,-18.5,-49.2,1,1.29,2.6,1.5,Healthcare,AUD
+IGG.L,IG Group,Grossbritannien,972.0,0.5,-25.6,-49.8,52.1,6.8,-27.7,-15.6,6,910.0,1937.79,4.5,Financial Services,GBp
+7012.T,7012,Japan,1817.5,-7.4,-17.7,-49.8,49.9,22.8,-24.7,-7.7,16,1479.5,3621.35,2488.2,Industrials,JPY
+9992.HK,Pop Mart,Hongkong,133.5,-7.9,-29.6,-49.6,39.8,3.9,-12.6,-37.9,4,128.5,265.1,202.1,Consumer Cyclical,HKD
+CSAN3.SA,Cosan,Brasilien,3.43,23.8,-34.7,-49.6,47.7,52.4,-12.3,-46.4,26,2.25,6.8,13.1,Energy,BRL
+EZTC3.SA,Eztec,Brasilien,9.91,1.7,-25.9,-49.5,43.0,11.5,-23.1,-37.2,9,8.89,19.61,3.0,Real Estate,BRL
+ATS.TO,ATS Corporation,Kanada,24.72,0.9,-35.5,-49.5,44.9,4.6,-6.2,-34.4,4,23.63,48.99,2.8,Industrials,CAD
+ASB.AX,Austal,Australien,4.43,-2.9,-34.7,-49.4,50.1,30.7,1.1,-28.9,19,3.39,8.76,1.8,Industrials,AUD
+CYL.AX,Catalyst Metals,Australien,4.89,7.9,-33.7,-49.3,61.8,40.1,-27.8,-22.9,23,3.49,9.64,1.6,Basic Materials,AUD
+1928.HK,Sands China,Hongkong,10.29,-8.0,-44.6,-49.3,45.2,6.1,-20.0,-49.5,6,9.7,20.28,114.6,Consumer Cyclical,HKD
+5713.T,5713,Japan,6432.0,-14.2,-0.3,-49.3,43.9,31.7,-35.5,35.4,20,4884.93,12686.23,2573.5,Basic Materials,JPY
+RENT3.SA,Localiza,Brasilien,27.73,-10.1,-33.6,-49.1,37.2,1.2,-23.6,-38.7,1,27.41,54.51,37.0,Industrials,BRL
+6146.T,6146,Japan,44950.0,-0.8,-11.2,-49.0,47.0,10.7,-17.2,3.1,9,40590.0,88177.48,7101.4,Technology,JPY
+6618.HK,JD Health,Hongkong,35.66,-15.0,-36.7,-48.8,48.0,11.5,2.9,-41.9,10,31.98,69.65,126.0,Healthcare,HKD
+MRVE3.SA,MRV,Brasilien,5.34,17.4,-30.8,-48.8,51.5,33.2,-8.1,-42.9,21,4.01,10.43,2.7,Real Estate,BRL
+APE.AX,Eagers Automotive,Australien,14.41,-6.9,-39.4,-48.7,41.6,5.6,-26.9,-39.1,5,13.64,28.09,6.6,Consumer Cyclical,AUD
+8035.T,8035,Japan,8025.0,-10.9,10.5,-48.7,41.7,34.6,-24.2,30.9,21,5961.58,15643.87,26883.5,Technology,JPY
+7201.T,7201,Japan,238.0,-15.6,-39.4,-48.7,37.6,2.7,-24.4,-37.7,3,231.8,463.8,1153.8,Consumer Cyclical,JPY
+CURA.TO,"Curaleaf Holdings, Inc.",Kanada,10.0,-21.3,-6.9,-48.6,38.4,26.3,-26.6,-5.8,18,7.92,19.47,3.5,Healthcare,CAD
+LITE,Lumentum,USA,582.62,-2.3,50.9,-48.6,47.2,84.3,-37.7,70.1,33,316.15,1133.4,0.0,unbekannt,
+0175.HK,Geely Auto,Hongkong,12.57,-11.8,-29.1,-48.3,41.5,6.0,-22.1,-24.8,6,11.86,24.34,192.2,Consumer Cyclical,HKD
+9501.T,9501,Japan,411.8,-7.8,-42.6,-48.1,37.5,0.4,-25.8,-48.6,0,410.1,793.0,828.3,Utilities,JPY
+5631.T,5631,Japan,5342.0,-7.6,-32.7,-48.0,50.8,25.3,-26.3,-39.1,18,4263.0,10269.89,575.1,Industrials,JPY
+IFX.DE,Infineon Technologies,Deutschland,45.72,-12.3,20.4,-48.0,45.4,31.3,-15.4,26.0,20,34.83,88.0,80.2,Technology,EUR
+6753.T,6753,Japan,425.0,-20.9,-46.6,-48.0,26.0,0.5,-34.1,-46.3,1,423.0,817.3,438.7,Technology,JPY
+CCO.TO,Cameco Corporation,Kanada,94.26,-8.6,-30.2,-48.0,45.9,13.7,-29.9,-25.0,12,82.89,181.18,59.0,Energy,CAD
+6963.T,6963,Japan,3089.0,1.7,37.4,-47.8,48.8,52.7,-36.2,50.4,27,2023.15,5919.22,0.0,unbekannt,
+ABRA.TO,AbraSilver Resource Corp.,Kanada,9.94,-13.0,-6.1,-47.7,47.7,21.4,-33.8,3.3,16,8.19,19.02,0.0,unbekannt,
+4755.T,4755,Japan,550.5,-15.3,-45.2,-47.2,43.3,7.6,-27.0,-42.2,7,511.5,1043.0,1666.6,Consumer Cyclical,JPY
+ZIM.AX,Zimplats Holdings,Australien,13.0,-9.2,-43.5,-47.0,42.6,3.8,-18.1,-27.5,4,12.52,24.52,1.6,Basic Materials,AUD
+6723.T,6723,Japan,2720.5,-0.8,22.3,-46.9,48.0,52.3,-17.6,50.3,28,1786.07,5123.0,6845.8,Technology,JPY
+6361.T,6361,Japan,3626.0,3.5,-6.2,-46.2,50.4,14.6,-18.3,-7.7,13,3165.0,6739.22,0.0,unbekannt,
+NKE,"Nike, Inc.",USA,35.25,-10.6,-42.2,-46.0,47.2,8.3,-2.6,-42.4,8,32.55,65.29,60.4,Consumer Cyclical,USD
+2015.HK,Li Auto,Hongkong,41.6,-14.5,-38.9,-45.9,39.3,0.5,-10.5,-40.4,1,41.38,76.85,93.2,Consumer Cyclical,HKD
+JUN3.DE,Jungheinrich,Deutschland,20.4,-10.5,-42.8,-45.9,39.7,3.0,-17.7,-41.5,3,19.8,37.71,2.5,Industrials,EUR
+LXS.DE,Lanxess,Deutschland,11.63,-10.0,-33.2,-45.8,45.5,6.3,-16.9,-33.1,7,10.94,21.46,1.3,Basic Materials,EUR
+CAT,Caterpillar Inc.,USA,574.87,-4.0,-3.1,-45.8,44.7,12.6,-28.4,-2.8,12,510.45,1060.41,0.0,unbekannt,
+KER.PA,Kering,Frankreich,171.12,-9.6,-43.0,-45.3,34.9,0.0,-28.1,-42.9,0,171.12,312.63,32.9,Consumer Cyclical,EUR
+HOOD,Robinhood Markets,USA,74.35,-10.8,-35.5,-45.2,47.6,19.6,-34.4,-45.5,17,62.17,135.71,85.9,Financial Services,USD
+EDR.TO,Endeavour Silver Corp.,Kanada,10.61,-7.5,-14.5,-45.1,55.0,30.7,-27.2,-9.8,22,8.12,19.33,4.4,Basic Materials,CAD
+FRES.L,Fresnillo plc,Grossbritannien,2446.0,-2.9,-27.0,-45.0,54.5,17.8,-16.0,-14.4,16,2076.0,4446.56,21.2,Basic Materials,GBp
+NDA.DE,Aurubis,Deutschland,120.9,-14.7,-3.2,-44.8,42.5,12.9,-26.2,3.7,12,107.1,219.2,7.3,Industrials,EUR
+2618.HK,JD Logistics,Hongkong,8.91,-16.3,-24.6,-44.5,42.5,5.9,-17.1,-28.6,6,8.42,16.05,74.9,Industrials,HKD
+NVDA,Nvidia,USA,132.82,-25.5,-29.4,-44.4,33.8,6.0,-39.1,-28.1,7,125.33,238.86,0.0,unbekannt,
+NFLX,Netflix,USA,59.94,-6.3,-34.1,-44.4,44.7,5.7,-21.1,-38.1,6,56.73,107.79,325.5,Communication Services,USD
+0700.HK,Tencent Holdings Limited,Hongkong,349.4,-14.7,-43.3,-44.2,41.9,4.5,-17.9,-42.7,5,334.4,625.71,3965.4,Communication Services,HKD
+9961.HK,Trip.com Group,Hongkong,340.2,-0.8,-41.6,-44.1,58.6,14.9,10.2,-37.3,14,296.0,609.0,219.9,Consumer Cyclical,HKD
+MIN.AX,Mineral Resources,Australien,41.11,-17.5,-24.9,-44.0,44.7,9.8,-27.6,-19.9,10,37.43,73.35,0.0,unbekannt,
+BE,Bloom Energy,USA,193.59,-0.1,96.2,-44.0,48.9,151.5,-25.1,73.2,43,76.97,345.85,0.0,unbekannt,
+K.TO,Kinross Gold Corporation,Kanada,28.92,-5.2,-25.1,-44.0,50.8,16.6,-27.5,-20.7,15,24.81,51.61,44.9,Basic Materials,CAD
+LWSA3.SA,LocaWeb,Brasilien,3.22,-6.4,-16.3,-43.8,41.3,6.6,-20.7,-26.1,7,3.02,5.73,0.0,unbekannt,BRL
+FIX,Comfort Systems USA,USA,1159.88,4.3,15.8,-43.8,47.4,31.5,-27.0,17.5,24,881.77,2063.66,0.0,unbekannt,
+CYRE3.SA,Cyrela Brazil Realty,Brasilien,20.0,4.8,-16.5,-43.8,44.9,19.2,-21.7,-41.1,17,16.78,35.57,7.8,Consumer Cyclical,BRL
+ASM.AS,ASM International,Niederlande,606.2,-16.7,9.9,-43.8,39.7,19.7,-20.2,18.0,17,506.23,1079.0,0.0,unbekannt,
+COHR,Coherent Corp.,USA,240.76,6.9,23.9,-43.6,52.2,41.8,-17.9,29.5,28,169.76,426.89,63.7,Technology,USD
+LVS,Las Vegas Sands,USA,37.09,-7.7,-41.7,-43.5,43.8,4.8,-12.2,-43.3,6,35.39,65.62,29.9,Consumer Cyclical,USD
+1810.HK,Xiaomi,Hongkong,24.28,-19.3,-39.7,-43.5,36.5,13.4,-6.3,-40.3,13,21.42,42.96,659.5,Technology,HKD
+ADYEN.AS,Adyen,Niederlande,828.2,-5.3,-40.7,-43.5,43.0,5.5,-13.0,-38.7,6,785.2,1465.4,33.5,Technology,EUR
+NXE.TO,NexGen Energy Ltd.,Kanada,10.68,-9.5,-24.1,-43.3,48.1,16.2,-24.6,-17.5,15,9.19,18.84,9.5,Energy,CAD
+COH.AX,Cochlear,Australien,153.77,2.0,-39.8,-43.3,55.0,72.5,13.8,-40.3,36,89.13,271.14,8.7,Healthcare,AUD
+6479.T,6479,Japan,2953.5,1.2,-5.8,-43.2,51.7,18.3,-10.6,0.4,17,2496.49,5201.88,1514.0,Technology,JPY
+360.AX,Life360,Australien,19.72,-5.2,-39.2,-43.2,45.9,10.1,0.9,-43.4,11,17.91,34.7,5.8,Technology,AUD
+CS.TO,Capstone Copper Corp.,Kanada,9.47,-15.5,-30.2,-43.2,47.6,18.5,-34.8,-27.3,17,7.99,16.66,9.6,Basic Materials,CAD
+DXCO3.SA,Dexco,Brasilien,4.73,-0.4,-5.8,-43.1,39.2,6.1,-17.5,-1.3,7,4.46,8.32,0.0,unbekannt,BRL
+AGI.TO,Alamos Gold Inc.,Kanada,42.87,-1.9,-18.3,-43.1,56.5,20.4,-13.0,-12.4,18,35.6,75.31,19.4,Basic Materials,CAD
+PAAS.TO,Pan American Silver Corp.,Kanada,52.53,-6.8,-23.9,-43.1,52.3,20.0,-24.7,-11.7,18,43.78,92.26,27.3,Basic Materials,CAD
+2899.HK,Zijin Mining,Hongkong,25.56,-11.7,-28.8,-43.0,47.4,13.1,-31.5,-19.6,13,22.6,44.84,925.4,Basic Materials,HKD
+NGEX.TO,NGEx Minerals Ltd.,Kanada,18.16,-18.5,-27.5,-43.0,45.6,14.2,-29.2,-27.2,14,15.9,31.84,0.0,unbekannt,
+ERO.TO,Ero Copper Corp.,Kanada,32.05,-26.5,-19.7,-42.6,38.1,4.2,-33.7,-5.0,5,30.76,55.85,0.0,unbekannt,CAD
+NEM.DE,Nemetschek,Deutschland,53.8,-16.5,-39.8,-42.5,37.7,5.5,-10.3,-41.1,7,51.0,93.55,7.1,Technology,EUR
+0981.HK,Semiconductor Manufacturing International Corporation,Hongkong,51.4,4.9,-31.6,-42.5,51.4,20.6,-19.0,-25.1,19,42.62,89.4,606.1,Technology,HKD
+EQX.TO,Equinox Gold Corp.,Kanada,14.65,-8.0,-21.7,-42.4,54.6,22.2,-13.1,-20.8,20,11.99,25.45,18.8,Basic Materials,CAD
+0762.HK,China Unicom,Hongkong,5.09,-8.0,-35.6,-42.4,33.6,0.0,-13.2,-43.1,0,5.09,8.83,193.8,Communication Services,HKD
+5332.T,5332,Japan,5332.0,-8.0,24.2,-42.2,44.7,33.9,-8.8,33.4,26,3981.76,9219.41,1090.5,Industrials,JPY
+ARB.AX,ARB Corporation,Australien,18.18,-2.6,-41.0,-42.1,55.4,10.4,2.9,-40.4,11,16.47,31.38,1.6,Consumer Cyclical,AUD
+NXG.AX,Nexgen Energy,Australien,11.32,-8.3,-20.8,-42.0,50.1,11.6,-16.1,-20.3,13,10.14,19.52,9.6,Energy,AUD
+CSC.AX,Capstone Copper,Australien,10.17,-14.8,-29.9,-42.0,50.1,18.9,-27.8,-31.9,18,8.55,17.54,0.0,unbekannt,
+EFN.TO,Element Fleet Management Corp.,Kanada,21.0,7.0,-40.4,-41.8,55.7,7.9,-15.5,-41.0,9,19.46,36.06,11.0,Industrials,CAD
+ADBE,Adobe Inc.,USA,208.1,-12.3,-37.6,-41.8,33.0,7.6,-16.4,-38.6,9,193.41,357.53,104.9,Technology,USD
+BBAS3.SA,Banco do Brasil,Brasilien,15.84,-6.9,-25.2,-41.7,44.8,12.2,-29.9,-28.0,13,14.12,27.18,104.9,Financial Services,BRL
+MSB.AX,Mesoblast,Australien,1.79,-11.6,-35.2,-41.5,46.7,6.5,-15.3,-35.2,8,1.68,3.07,2.9,Healthcare,AUD
+1801.T,1801,Japan,11615.0,1.8,-22.0,-41.4,52.2,11.0,-6.9,-11.1,12,10460.0,19821.83,2127.3,Industrials,JPY
+6526.T,6526,Japan,1758.0,5.7,-20.7,-41.1,51.5,21.8,-9.0,-18.5,20,1443.0,2984.53,371.4,Industrials,JPY
+LREN3.SA,Lojas Renner,Brasilien,9.03,-10.9,-29.0,-41.1,39.3,1.8,-20.6,-38.8,2,8.87,15.33,10.8,Consumer Cyclical,BRL
+ALPA4.SA,Alpargatas,Brasilien,10.81,-21.2,-7.8,-40.9,28.4,1.7,-17.2,-0.3,2,10.63,18.29,8.7,Consumer Cyclical,BRL
+FM.TO,First Quantum Minerals Ltd.,Kanada,28.85,-15.5,-22.6,-40.7,46.3,18.1,-32.8,-11.8,18,24.42,48.69,0.0,unbekannt,
+BEEF3.SA,Minerva Foods,Brasilien,3.71,31.6,-30.4,-40.6,52.7,49.6,-6.3,-37.0,33,2.48,6.25,3.2,Consumer Defensive,BRL
+7011.T,7011,Japan,3071.0,-2.5,-25.7,-40.5,51.1,17.1,-17.9,-21.4,18,2622.0,5161.58,13766.8,Industrials,JPY
+HVN.AX,Harvey Norman,Australien,3.99,-11.3,-39.4,-40.5,37.4,0.5,-0.2,-39.4,1,3.97,6.71,6.0,Consumer Cyclical,AUD
+APP,AppLovin,USA,437.0,6.6,-29.3,-40.4,64.8,91.2,39.0,-36.6,41,228.5,733.6,105.6,Communication Services,USD
+A2M.AX,a2 Milk Company,Australien,5.62,-22.6,-35.1,-40.2,24.2,13.9,-15.8,-32.4,15,4.94,9.39,4.9,Consumer Defensive,AUD
+7013.T,7013,Japan,2676.0,9.2,-10.2,-40.1,64.0,22.7,2.4,-1.6,22,2181.0,4468.55,3210.2,Industrials,JPY
+EOS.AX,Electro Optic Systems Holdings,Australien,7.34,-5.9,-26.2,-40.1,47.0,25.3,-19.7,46.5,23,5.86,12.26,1.9,Industrials,AUD
+6862.HK,Haidilao,Hongkong,9.97,0.7,-26.5,-40.1,54.1,9.8,0.5,-25.1,12,9.07,16.64,61.8,Consumer Cyclical,HKD
+5333.T,5333,Japan,4663.0,-0.5,39.6,-39.9,50.8,56.2,-10.0,58.1,35,2985.8,7761.31,1667.8,Industrials,JPY
+MCHP,Microchip Technology,USA,60.91,-0.1,-4.0,-39.8,46.5,10.8,-14.2,-7.3,13,54.98,101.26,43.0,Technology,USD
+DELL,Dell Technologies,USA,354.01,2.2,179.9,-39.8,48.7,220.7,-30.0,154.8,51,110.39,587.59,0.0,unbekannt,
+LUN.TO,Lundin Mining Corporation,Kanada,26.76,-12.9,-9.6,-39.5,49.3,18.6,-22.4,6.0,19,22.56,44.26,30.1,Basic Materials,CAD
+5214.T,5214,Japan,4899.0,2.6,-20.3,-39.5,51.8,11.5,3.4,-12.0,14,4394.0,8094.66,379.1,Technology,JPY
+4506.T,4506,Japan,1930.0,-0.4,-21.6,-39.4,49.7,56.9,16.8,-26.4,36,1230.0,3184.0,615.5,Healthcare,JPY
+6594.T,6594,Japan,1763.0,1.6,-15.7,-39.2,54.7,12.7,-32.5,-10.0,15,1564.0,2899.0,0.0,unbekannt,
+6762.T,6762,Japan,2477.5,9.8,12.1,-39.2,51.1,31.5,-14.1,2.2,27,1884.73,4076.22,6093.1,Technology,JPY
+MU,Micron Technology,USA,739.08,0.8,134.5,-39.1,50.0,228.1,-24.4,199.7,52,225.26,1213.18,0.0,unbekannt,
+5201.T,5201,Japan,4946.0,1.6,-3.9,-38.9,49.5,9.8,-11.5,-3.3,12,4504.0,8100.2,1266.2,Industrials,JPY
+BMW.DE,BMW,Deutschland,55.7,-3.9,-38.8,-38.8,44.1,6.7,-11.2,-38.3,9,52.18,91.07,35.4,Consumer Cyclical,EUR
+CMI,Cummins,USA,441.97,-4.8,-14.0,-38.7,46.2,9.5,-19.2,-11.6,12,403.61,721.11,0.0,unbekannt,USD
+0101.HK,Hang Lung Properties Limited,Hongkong,6.01,-8.7,-26.9,-37.9,35.9,1.1,-13.2,-29.7,2,5.94,9.67,36.9,Real Estate,HKD
+JBL,Jabil,USA,240.19,-4.9,0.0,-37.7,44.4,13.1,-20.7,6.7,16,212.33,385.43,0.0,unbekannt,USD
+7211.T,7211,Japan,277.2,-18.6,-23.4,-37.7,30.8,0.5,-23.9,-23.4,1,275.7,444.91,458.8,Consumer Cyclical,JPY
+MC.PA,LVMH,Frankreich,395.1,-0.6,-36.6,-37.6,51.6,5.8,-4.0,-35.0,8,373.29,632.72,226.0,Consumer Cyclical,EUR
+MBG.DE,Mercedes-Benz Group,Deutschland,36.21,-12.6,-37.4,-37.4,30.1,0.0,-22.4,-36.6,0,36.21,57.87,44.1,Consumer Cyclical,EUR
+EL.PA,EssilorLuxottica,Frankreich,172.65,-5.4,-33.4,-37.3,49.2,24.2,16.9,-37.4,25,139.0,275.49,74.7,Healthcare,EUR
+ACS.MC,ACS,Spanien,86.75,-6.7,3.3,-37.3,50.5,9.1,-5.6,2.2,12,79.55,138.35,0.0,unbekannt,
+DDOG,Datadog,USA,184.83,2.9,38.2,-37.0,47.3,80.1,-16.6,19.8,43,102.61,293.26,0.0,unbekannt,USD
+GEV,GE Vernova,USA,741.49,-10.6,9.4,-36.9,43.0,21.0,-19.7,19.5,23,612.7,1174.17,0.0,unbekannt,USD
+BBDC4.SA,Bradesco,Brasilien,14.13,-3.6,-17.3,-36.8,40.4,4.3,-20.8,-21.3,7,13.54,22.36,179.8,Financial Services,BRL
+6752.T,6752,Japan,3024.0,-4.5,47.5,-36.6,44.7,67.4,-26.9,66.6,41,1806.29,4769.0,0.0,unbekannt,JPY
+AXON,Axon Enterprise,USA,409.9,35.2,-27.3,-36.5,65.3,40.8,-14.4,-25.9,33,291.14,645.72,49.8,Industrials,USD
+FMG.AX,Fortescue,Australien,14.28,-7.4,-31.8,-36.2,48.1,8.5,-13.6,-34.3,12,13.16,22.39,54.3,Basic Materials,AUD
+5711.T,5711,Japan,3853.0,-6.9,6.7,-36.1,44.2,27.6,-25.5,24.5,28,3020.22,6030.7,0.0,unbekannt,
+3690.HK,Meituan,Hongkong,67.75,-7.0,-35.2,-36.1,48.6,10.3,-9.4,-29.8,14,61.45,106.1,538.2,Consumer Cyclical,HKD
+IAU.TO,I-80 Gold Corp.,Kanada,1.82,-8.1,-9.0,-36.1,53.3,25.5,-24.2,5.8,26,1.45,2.85,0.0,unbekannt,
+CASH3.SA,Méliuz,Brasilien,3.78,-9.6,-1.3,-36.0,45.7,16.7,-29.2,-7.6,20,3.24,5.91,0.0,unbekannt,BRL
+HBM.TO,Hudbay Minerals Inc.,Kanada,28.19,-9.5,2.3,-36.0,49.4,21.6,-23.5,17.2,24,23.18,44.03,0.0,unbekannt,
+MGLU3.SA,Magazine Luiza,Brasilien,8.72,49.3,-0.3,-35.8,48.5,124.7,49.6,-12.7,50,3.88,13.58,3.0,Consumer Cyclical,BRL
+CEG,Constellation Energy,USA,242.32,-12.1,-33.4,-35.6,43.9,3.0,-15.1,-31.8,5,235.28,376.35,100.1,Utilities,USD
+BA,Boeing,USA,162.4,-5.8,-28.7,-35.6,38.3,4.2,-20.7,-21.3,7,155.89,252.15,0.0,unbekannt,
+HPE,Hewlett Packard Enterprise,USA,47.15,-0.5,98.1,-35.6,49.0,139.4,-14.1,101.9,51,19.69,73.2,0.0,unbekannt,
+NWL.AX,Netwealth Group,Australien,17.09,-12.5,-32.6,-35.5,37.5,10.8,-9.3,-35.1,15,15.42,26.49,5.9,Technology,AUD
+HOT.DE,Hochtief,Deutschland,354.4,-5.2,6.3,-35.4,49.0,12.4,-6.0,9.0,17,315.3,549.0,0.0,unbekannt,
+6857.T,6857,Japan,27015.0,-9.0,27.9,-35.4,44.9,44.1,-18.2,39.2,36,18752.16,41850.0,0.0,unbekannt,
+1812.T,1812,Japan,4831.0,0.2,-17.2,-35.3,53.9,9.8,-0.7,-13.3,14,4399.0,7468.81,2275.7,Industrials,JPY
+1803.T,1803,Japan,2230.0,3.2,-15.1,-35.3,56.0,13.8,-4.0,-12.7,18,1959.5,3445.2,1640.6,Industrials,JPY
+LII,Lennox International,USA,369.34,5.7,-25.3,-35.3,59.1,11.2,-0.5,-25.8,16,332.18,570.79,14.6,Industrials,USD
+ZTS,Zoetis,USA,83.38,1.3,-32.3,-35.2,55.9,21.5,15.2,-27.8,25,68.64,128.76,0.0,unbekannt,
+0868.HK,Xinyi Glass,Hongkong,7.28,-13.7,-10.9,-35.2,33.8,0.0,-17.5,-15.1,0,7.28,11.24,39.6,Basic Materials,HKD
+DECK,Deckers Brands,USA,78.42,-13.3,-26.6,-35.2,42.9,3.5,-1.8,-22.5,6,75.75,120.94,12.7,Consumer Cyclical,USD
+6920.T,6920,Japan,37110.0,6.1,17.5,-35.2,52.8,34.8,11.8,40.6,32,27524.0,57263.49,3479.5,Technology,JPY
+2313.HK,Shenzhou International,Hongkong,43.18,1.9,-26.8,-35.2,59.7,29.0,22.5,-35.1,29,33.48,66.67,62.3,Consumer Cyclical,HKD
+B3SA3.SA,B3,Brasilien,15.44,4.0,18.6,-34.9,45.6,23.7,-11.4,8.5,26,12.48,23.71,73.2,Financial Services,BRL
+OGC.TO,OceanaGold Corporation,Kanada,37.52,-5.5,-2.0,-34.8,52.5,21.1,-9.2,5.7,25,30.99,57.52,8.8,Basic Materials,CAD
+BBDC3.SA,Bradesco,Brasilien,12.85,-4.1,-12.2,-34.4,39.8,3.6,-18.2,-16.2,6,12.41,19.6,155.4,Financial Services,BRL
+KKR,KKR & Co.,USA,92.89,-5.1,-27.4,-34.4,45.4,11.4,-7.7,-28.1,16,83.38,141.67,105.3,Financial Services,USD
+LEN,Lennar,USA,79.22,-13.5,-22.3,-34.3,44.4,7.7,2.4,-32.9,12,73.53,120.62,20.9,Consumer Cyclical,USD
+MGM,MGM Resorts,USA,33.3,1.2,-8.7,-34.3,51.3,22.1,-18.2,-5.7,26,27.27,50.69,10.0,Consumer Cyclical,USD
+PRY.MI,Prysmian,Italien,103.2,-7.7,15.7,-34.2,46.6,26.9,-12.7,23.9,29,81.31,156.9,36.1,Industrials,EUR
+BOL.ST,Boliden,Schweden,464.7,-10.9,-8.8,-34.2,41.0,4.1,-11.6,2.2,7,446.5,706.64,149.1,Basic Materials,SEK
+5301.T,5301,Japan,1565.5,-1.4,62.9,-34.2,45.7,74.2,-14.0,59.2,45,898.49,2380.0,0.0,unbekannt,JPY
+4061.T,4061,Japan,2943.5,-0.3,10.3,-34.1,54.2,17.3,-7.9,19.2,22,2508.5,4464.36,304.8,Basic Materials,JPY
+AVGO,Broadcom,USA,316.37,-1.0,-8.5,-34.1,46.2,8.5,-12.2,-20.5,13,291.53,479.94,0.0,unbekannt,
+LYC.AX,Lynas Rare Earths,Australien,14.57,4.7,19.2,-34.0,59.0,36.0,4.3,13.4,34,10.71,22.07,16.5,Basic Materials,AUD
+CRM,Salesforce,USA,174.77,-18.7,-30.6,-33.9,28.8,16.6,-28.0,-32.1,22,149.86,264.42,160.7,Technology,USD
+0288.HK,WH Group,Hongkong,6.66,-2.3,-17.7,-33.9,45.1,6.7,0.3,-14.0,11,6.24,10.07,101.2,Consumer Defensive,HKD
+BRAP4.SA,Bradespar,Brasilien,16.15,-14.4,-15.9,-33.8,36.3,2.5,-26.3,-9.0,5,15.76,24.39,8.0,Financial Services,BRL
+ANTO.L,Antofagasta plc,Grossbritannien,2951.0,-10.8,-9.4,-33.7,49.3,17.9,-17.7,-0.4,23,2503.0,4454.24,0.0,unbekannt,
+5714.T,5714,Japan,7716.0,-2.3,6.5,-33.7,47.7,34.3,-16.6,34.7,33,5744.68,11640.0,548.1,Basic Materials,JPY
+LYB,LyondellBasell,USA,53.0,-9.8,24.9,-33.5,32.5,30.0,-16.6,31.1,31,40.78,79.73,20.6,Basic Materials,USD
+MONC.MI,Moncler,Italien,37.86,-13.9,-28.8,-33.5,27.4,0.0,-14.6,-30.2,0,37.86,56.91,0.0,unbekannt,
+7911.T,7911,Japan,1916.0,-5.3,-16.7,-33.4,50.5,15.6,-24.0,-15.3,21,1657.5,2875.0,0.0,unbekannt,
+IP,International Paper,USA,31.21,-11.0,-18.5,-33.3,44.6,10.5,-7.7,-14.8,16,28.24,46.81,0.0,unbekannt,
+ARE,Alexandria Real Estate Equities,USA,38.14,-16.9,-18.6,-33.3,35.9,0.0,-21.9,-10.1,0,38.14,57.14,8.3,Real Estate,USD
+DVA,DaVita,USA,161.08,-13.2,40.7,-33.2,41.0,55.1,-11.2,37.6,42,103.87,240.96,11.6,Healthcare,USD
+4043.T,4043,Japan,3699.0,-2.3,-8.5,-33.2,50.9,10.9,-3.7,-4.6,17,3335.0,5539.81,305.3,Basic Materials,JPY
+WYNN,Wynn Resorts,USA,84.64,-2.1,-30.2,-33.2,54.6,18.9,-4.0,-32.7,24,71.17,126.64,10.6,Consumer Cyclical,USD
+YAR.OL,Yara International,Norwegen,383.0,-6.3,-2.7,-33.1,43.1,5.3,-16.9,1.6,9,363.71,572.42,106.6,Basic Materials,NOK
+CIGI.TO,Colliers International Group Inc.,Kanada,137.39,4.9,-31.0,-33.0,56.2,12.5,9.0,-30.2,18,122.15,204.98,7.5,Real Estate,CAD
+6504.T,6504,Japan,11475.0,0.7,-3.4,-33.0,50.0,15.7,-11.8,6.7,22,9922.0,17136.35,0.0,unbekannt,
+WEIR.L,Weir,Grossbritannien,2384.0,-0.5,-17.0,-32.8,56.0,15.5,-8.3,-18.8,22,2064.0,3545.45,6.9,Industrials,GBp
+2628.HK,China Life,Hongkong,22.9,-6.1,-17.2,-32.8,46.0,7.6,-22.8,-12.6,13,21.28,34.08,757.5,Financial Services,HKD
+AMD,Advanced Micro Devices,USA,437.85,-13.9,95.9,-32.6,44.8,129.3,-13.1,98.0,54,190.95,649.42,0.0,unbekannt,USD
+GAW.L,Games Workshop,Grossbritannien,14810.0,-11.3,-19.7,-32.5,31.8,0.0,-15.8,-24.2,0,14810.0,21936.54,0.0,unbekannt,
+FCT.MI,Fincantieri,Italien,13.67,13.0,-22.6,-32.5,70.3,39.4,11.2,-25.9,37,9.81,20.24,4.8,Industrials,EUR
+ELD.TO,Eldorado Gold Corporation,Kanada,45.18,-10.2,-6.3,-32.5,53.1,27.6,-23.5,6.4,31,35.41,66.93,0.0,unbekannt,
+6954.T,6954,Japan,5628.0,1.8,-8.7,-32.4,53.0,15.8,-3.9,16.6,22,4860.57,8325.13,6004.9,Industrials,JPY
+FCX,Freeport-McMoRan,USA,53.89,-13.5,4.7,-32.4,45.7,21.4,-24.2,20.9,27,44.39,79.74,0.0,unbekannt,USD
+F,Ford Motor Company,USA,11.52,-6.9,-9.6,-32.4,44.1,6.5,-16.0,-8.2,11,10.82,17.05,0.0,unbekannt,
+1965.T,1965,Japan,1905.0,8.4,-11.9,-32.3,54.5,21.7,-13.1,5.9,27,1565.0,2812.25,123.6,Industrials,JPY
+8830.T,8830,Japan,3577.0,8.6,-7.1,-32.1,58.4,16.9,11.4,-3.9,23,3060.0,5268.48,3123.7,Real Estate,JPY
+AAF.L,Airtel Africa,Grossbritannien,285.2,-0.6,-21.1,-32.1,55.6,10.1,-17.1,-8.0,16,258.98,420.13,12.0,Communication Services,GBp
+MDA.TO,MDA Space Ltd.,Kanada,45.63,3.9,65.1,-32.0,62.8,87.5,14.2,86.9,50,24.34,67.13,7.9,Industrials,CAD
+ECHO,EchoStar,USA,96.43,-4.7,-14.0,-32.0,54.7,14.9,5.0,9.3,22,83.89,141.8,26.7,Communication Services,USD
+BG,Bunge Global,USA,88.12,-12.3,-2.4,-32.0,38.0,4.8,-28.8,-1.7,9,84.06,129.64,0.0,unbekannt,
+AT1.DE,Aroundtown,Deutschland,2.02,21.0,-20.3,-31.9,74.7,49.3,12.1,-19.5,41,1.35,2.96,2.2,Real Estate,EUR
+JHSF3.SA,JHSF Participações,Brasilien,9.81,-0.2,35.6,-31.8,43.1,40.8,-13.5,37.3,38,6.97,14.39,7.2,Real Estate,BRL
+XRO.AX,Xero,Australien,78.84,11.3,-29.8,-31.8,58.3,42.5,16.6,-30.1,39,55.31,115.64,14.1,Technology,AUD
+BPAC11.SA,BTG Pactual,Brasilien,55.78,-2.9,8.4,-31.7,46.5,15.0,-7.8,3.8,22,48.49,81.71,168.5,Financial Services,BRL
+7731.T,7731,Japan,1582.0,-1.4,-8.0,-31.6,47.1,7.1,-15.4,-11.0,12,1477.5,2314.07,0.0,unbekannt,
+COF,Capital One,USA,173.66,-12.2,-28.8,-31.6,27.3,0.0,-15.8,-23.5,0,173.66,253.91,0.0,unbekannt,
+ILU.AX,Iluka Resources,Australien,5.83,-9.0,0.2,-31.5,51.5,19.1,-4.1,0.7,26,4.9,8.51,3.1,Basic Materials,AUD
+FVI.TO,Fortuna Mining Corp.,Kanada,12.76,-5.5,-2.5,-31.5,53.2,21.5,-23.4,-0.3,28,10.5,18.64,4.4,Basic Materials,CAD
+7004.T,7004,Japan,995.0,4.3,6.3,-31.5,51.5,10.4,-13.9,5.1,17,901.0,1453.0,195.5,Industrials,JPY
+HUB.AX,HUB24,Australien,70.16,-11.2,-26.0,-31.4,42.6,14.4,-0.3,-28.5,22,61.31,102.33,7.1,Financial Services,AUD
+LNW.AX,Light & Wonder,Australien,125.37,2.8,-19.6,-31.3,58.9,22.1,1.9,-17.2,28,102.66,182.5,10.4,Consumer Cyclical,AUD
+HII,Huntington Ingalls Industries,USA,307.98,1.7,-10.5,-31.2,57.3,20.4,9.9,-0.8,27,255.84,447.56,12.9,Industrials,USD
+XYL,Xylem Inc.,USA,99.17,0.4,-26.5,-31.1,54.2,12.9,-6.5,-27.2,20,87.84,143.88,27.9,Industrials,USD
+GIS,General Mills,USA,32.05,-8.1,-25.1,-31.1,36.7,3.3,-9.2,-25.5,7,31.03,46.49,20.3,Consumer Defensive,USD
+SGM.AX,Sims Metal,Australien,20.53,-1.9,14.4,-31.0,49.9,16.5,-14.6,14.1,24,17.62,29.74,0.0,unbekannt,
+MOS,Mosaic Company (The),USA,21.07,-6.5,-12.6,-30.9,53.1,23.2,-16.2,-7.5,30,17.1,30.47,6.9,Basic Materials,USD
+MKC,McCormick & Company,USA,48.17,0.6,-26.3,-30.8,50.3,10.3,-4.7,-21.5,17,43.68,69.64,14.7,Consumer Defensive,USD
+ALQ.AX,ALS,Australien,17.6,-17.0,-18.3,-30.8,39.3,8.0,-14.6,-17.2,14,16.3,25.42,0.0,unbekannt,AUD
+ANA.MC,Acciona,Spanien,192.5,-12.7,3.2,-30.8,45.4,12.0,-2.0,8.1,19,171.91,278.26,11.2,Industrials,EUR
+EGIE3.SA,ENGIE Brasil,Brasilien,25.72,-7.2,-14.6,-30.7,42.1,4.1,-16.7,-14.1,8,24.71,37.14,39.7,Utilities,BRL
+ARIS.TO,Aris Mining Corporation,Kanada,21.41,-5.3,-1.2,-30.7,55.1,24.3,-20.2,11.2,31,17.23,30.9,0.0,unbekannt,
+ASML.AS,ASML Holding,Niederlande,1191.8,-15.1,21.6,-30.6,41.4,37.2,-14.0,28.8,38,868.69,1717.03,0.0,unbekannt,
+LIF.TO,Labrador Iron Ore Royalty Corporation,Kanada,21.37,-1.6,-24.5,-30.6,56.1,8.3,-15.7,-25.4,15,19.73,30.81,0.0,unbekannt,
+ENR.DE,Siemens Energy,Deutschland,130.34,-1.8,6.6,-30.5,53.8,15.9,-1.7,6.0,24,112.46,187.62,0.0,unbekannt,EUR
+2413.T,2413,Japan,1791.5,-5.0,-12.4,-30.5,52.7,36.4,0.1,-31.5,38,1313.5,2578.12,1133.0,Healthcare,JPY
+ISRG,Intuitive Surgical,USA,412.63,-10.4,-26.6,-30.4,43.0,24.3,14.5,-27.2,31,332.02,592.85,141.3,Healthcare,USD
+5019.T,5019,Japan,1152.0,-10.7,-0.1,-30.4,31.5,3.2,-20.8,2.7,7,1116.59,1654.95,1566.0,Energy,JPY
+0688.HK,China Overseas Land & Investment Limited,Hongkong,11.05,-14.5,-8.0,-30.4,42.0,4.7,-11.9,-13.3,9,10.55,15.88,0.0,unbekannt,
+DOW,Dow Inc.,USA,28.21,-7.8,21.6,-30.3,36.5,29.2,-3.7,29.1,34,21.83,40.5,22.4,Basic Materials,USD
+AXIA3.SA,Eletrobras,Brasilien,46.85,-4.5,-6.3,-30.2,39.4,2.9,-16.5,-26.6,6,45.52,67.15,0.0,unbekannt,BRL
+1942.T,1942,Japan,5070.0,15.0,-0.4,-30.2,58.2,24.8,-8.9,7.6,32,4062.0,7261.64,1098.6,Industrials,JPY
+DPM.TO,Dundee Precious Metals Inc.,Kanada,49.06,-9.0,16.5,-30.0,51.4,24.4,-18.0,25.5,31,39.43,70.09,0.0,unbekannt,
+GOOG,Alphabet Inc. (Class C),USA,278.59,-2.5,-11.4,-30.0,43.3,5.6,-15.6,-11.2,11,263.79,398.23,0.0,unbekannt,
+WSM,"Williams-Sonoma, Inc.",USA,189.4,-27.6,2.2,-29.9,27.3,13.0,-15.1,7.0,21,167.57,270.08,0.0,unbekannt,USD
+7974.T,7974,Japan,9042.0,7.0,-12.6,-29.9,57.3,38.5,3.3,-29.7,39,6526.4,12901.17,10260.6,Communication Services,JPY
+YDUQ3.SA,YDUQS,Brasilien,10.34,7.2,-15.2,-29.9,48.2,41.3,3.9,-20.5,41,7.32,14.76,1.9,Consumer Defensive,BRL
+EQTL3.SA,Equatorial Energia,Brasilien,35.41,2.3,-7.0,-29.8,44.8,10.8,-9.2,-11.1,19,31.96,50.44,43.8,Utilities,BRL
+IGTI11.SA,Iguatemi,Brasilien,23.25,-3.2,-6.0,-29.7,44.3,7.8,-11.6,-12.4,15,21.57,33.08,0.0,Real Estate,BRL
+GOOGL,Alphabet Inc. (Class A),USA,282.54,-1.9,-10.1,-29.7,44.2,6.6,-15.0,-9.7,13,265.09,401.81,0.0,unbekannt,
+JIOFIN.NS,Jio Financial Services,Indien,212.99,-7.4,-27.8,-29.7,39.5,4.2,-9.1,-30.0,9,204.5,303.04,1644.5,Financial Services,INR
+FLT.AX,Flight Centre Travel Group,Australien,11.15,-10.1,-22.8,-29.6,51.9,19.1,6.1,-21.8,28,9.36,15.83,2.6,Consumer Cyclical,AUD
+CHRW,C.H. Robinson,USA,146.51,14.1,-9.1,-29.4,59.9,18.1,-3.5,-3.0,27,124.07,207.62,17.4,Industrials,USD
+AKAM,Akamai Technologies,USA,113.8,41.7,33.7,-29.4,71.2,46.2,6.2,33.4,43,77.84,161.14,18.0,Technology,USD
+2688.HK,ENN Energy,Hongkong,49.24,-0.7,-25.7,-29.3,49.8,23.4,-1.1,-27.5,31,39.89,69.65,51.6,Utilities,HKD
+BKR,Baker Hughes,USA,48.72,1.0,5.0,-29.2,48.0,11.3,-17.6,4.4,20,43.78,68.85,0.0,unbekannt,
+LHX,L3Harris,USA,263.5,-2.5,-12.0,-29.2,51.7,13.3,6.6,-4.8,22,232.55,372.12,54.3,Industrials,USD
+KLBN11.SA,Klabin,Brasilien,14.88,-16.6,-22.1,-29.2,20.5,0.0,-24.1,-11.7,0,14.88,21.02,0.0,unbekannt,BRL
+4385.T,4385,Japan,3559.0,-9.8,13.9,-29.2,53.5,36.6,-19.9,34.4,39,2606.0,5030.0,0.0,unbekannt,
+EME,Emcor,USA,667.05,2.2,4.7,-29.2,50.9,12.1,-10.8,6.2,21,595.19,942.76,0.0,unbekannt,
+4519.T,4519,Japan,7344.0,2.5,-13.0,-29.1,56.6,22.0,8.1,-11.9,31,6019.0,10362.18,11410.1,Healthcare,JPY
+EDV.L,Endeavour Mining,Grossbritannien,3754.0,-9.0,2.9,-29.0,54.6,19.7,-16.4,6.0,29,3136.0,5287.97,9.9,Basic Materials,GBp
+2802.T,2802,Japan,4374.0,0.7,33.0,-28.8,48.6,33.9,-15.0,23.0,39,3265.47,6142.93,0.0,unbekannt,
+BKNG,Booking Holdings,USA,155.42,-4.9,-26.5,-28.7,53.2,7.3,-10.6,-24.4,14,144.91,218.11,0.0,unbekannt,
+1605.T,1605,Japan,3440.0,-3.0,12.3,-28.6,45.3,15.8,-9.0,8.1,25,2969.53,4818.11,4395.5,Energy,JPY
+YAL.AX,Yancoal Australia,Australien,6.14,7.7,26.0,-28.6,64.8,31.8,-0.2,19.6,38,4.66,8.6,7.6,Energy,AUD
+GS,Goldman Sachs,USA,816.21,-9.4,-8.9,-28.4,42.4,5.9,-19.5,-3.9,12,770.42,1139.7,0.0,unbekannt,
+8031.T,8031,Japan,4665.0,-6.3,0.5,-28.3,44.1,16.5,-5.7,15.5,26,4003.8,6505.92,13675.0,Industrials,JPY
+CARR,Carrier Global,USA,54.17,1.6,2.8,-28.2,50.5,8.4,-4.0,3.8,17,49.96,75.4,0.0,unbekannt,
+6472.T,6472,Japan,339.5,-2.8,-5.5,-28.0,52.5,11.2,-10.6,-2.8,21,305.3,471.34,0.0,unbekannt,
+ILMN,"Illumina, Inc.",USA,211.94,-4.0,57.8,-27.8,46.3,85.2,5.3,66.6,54,114.44,293.69,0.0,unbekannt,USD
+6645.T,6645,Japan,5040.0,-3.0,28.7,-27.8,52.1,32.8,-18.2,32.3,39,3796.37,6981.32,0.0,unbekannt,JPY
+P,Everpure,USA,113.28,10.2,64.2,-27.8,52.5,98.8,20.4,59.5,56,56.99,156.97,0.0,unbekannt,
+2768.T,2768,Japan,4970.0,-3.6,2.9,-27.8,45.9,13.5,-12.4,13.2,24,4380.41,6879.61,0.0,unbekannt,
+1979.T,1979,Japan,3540.0,6.6,10.7,-27.7,53.5,17.4,-6.9,14.5,28,3015.4,4899.41,247.6,Industrials,JPY
+WDO.TO,Wesdome Gold Mines Ltd.,Kanada,26.8,-5.4,23.5,-27.7,50.1,27.7,-20.0,24.4,36,20.98,37.05,0.0,unbekannt,CAD
+BAC,Bank of America,USA,46.44,-7.5,-15.1,-27.5,31.6,1.1,-25.3,-11.9,3,45.93,64.05,0.0,unbekannt,
+LDOS,Leidos,USA,142.39,4.9,-21.7,-27.5,64.6,42.9,10.3,-22.4,44,99.68,196.51,18.1,Technology,USD
+COO,Cooper Companies (The),USA,61.13,-4.4,-24.6,-27.5,51.5,14.8,12.8,-21.7,25,53.27,84.32,0.0,unbekannt,
+FDR.MC,Fluidra,Spanien,18.23,-4.0,-19.7,-27.3,47.1,9.2,3.9,-19.4,18,16.7,25.07,0.0,unbekannt,
+7532.T,7532,Japan,763.0,-0.4,-16.2,-27.3,42.7,12.5,-1.7,-18.5,23,678.1,1050.14,0.0,unbekannt,
+DASH,DoorDash,USA,172.51,-4.7,-21.5,-27.2,49.2,17.7,-14.2,-23.5,29,146.6,236.93,94.0,Consumer Cyclical,USD
+IT,Gartner,USA,185.69,-2.8,-21.7,-27.1,46.8,47.7,8.8,-18.3,47,125.73,254.59,11.4,Technology,USD
+ADM,Archer Daniels Midland,USA,63.76,-8.0,11.0,-27.1,29.6,14.1,-26.1,13.2,25,55.89,87.43,0.0,unbekannt,
+4021.T,4021,Japan,6636.0,-3.6,28.0,-27.0,40.3,34.8,-15.2,32.4,41,4923.4,9090.0,0.0,unbekannt,
+ASAI3.SA,Sendas Distribuidora,Brasilien,10.2,13.6,42.0,-27.0,49.7,45.6,11.7,10.3,46,7.01,13.98,10.8,Consumer Defensive,BRL
+1109.HK,China Resources Land Limited,Hongkong,26.98,-14.0,1.1,-27.0,37.8,3.3,-9.9,-7.7,8,26.11,36.97,0.0,unbekannt,
+4004.T,4004,Japan,14240.0,18.7,110.9,-26.8,54.3,148.5,-8.3,147.6,62,5731.14,19450.0,0.0,unbekannt,
+6103.T,6103,Japan,4040.0,-2.7,14.0,-26.7,48.3,20.6,-11.6,19.4,32,3350.31,5509.37,0.0,unbekannt,
+HLMA.L,Halma plc,Grossbritannien,3574.0,0.3,2.1,-26.7,53.8,10.2,4.1,1.3,20,3244.0,4877.8,13.9,Industrials,GBp
+BTRW.L,Barratt Redrow,Grossbritannien,293.1,-10.0,-22.6,-26.7,41.8,21.5,6.1,-19.1,33,241.19,399.91,4.5,Consumer Cyclical,GBp
+6841.T,6841,Japan,4494.0,4.8,-11.2,-26.7,56.6,16.7,-3.9,-8.2,28,3850.0,6127.75,0.0,unbekannt,
+ETN,Eaton Corporation,USA,336.56,-6.0,4.0,-26.6,45.9,8.1,-17.5,-0.9,17,311.33,458.55,0.0,unbekannt,
+CHTR,Charter Communications,USA,182.07,50.2,-13.0,-26.6,78.2,78.2,29.5,-11.0,55,102.18,248.19,20.8,Communication Services,USD
+6471.T,6471,Japan,1004.0,0.7,4.3,-26.5,58.0,14.2,-8.3,14.3,26,878.8,1366.28,0.0,unbekannt,
+4063.T,4063,Japan,5720.0,1.1,17.1,-26.5,48.1,25.6,-0.8,25.4,36,4554.49,7779.15,0.0,unbekannt,
+CPRT,Copart,USA,30.58,-5.8,-19.0,-26.4,50.6,16.4,-0.6,-20.4,28,26.27,41.54,30.5,Industrials,USD
+ENGI11.SA,Energisa,Brasilien,50.59,6.8,8.6,-26.4,45.7,16.6,-1.7,3.1,28,43.4,68.71,13.4,Utilities,BRL
+8801.T,8801,Japan,1545.0,-0.7,-10.7,-26.4,50.5,9.2,3.6,-13.9,19,1415.0,2098.41,3922.5,Real Estate,JPY
+FISV,Fiserv,USA,51.58,-18.8,-21.4,-26.2,37.4,16.3,5.4,-21.5,28,44.36,69.85,28.9,unbekannt,USD
+WCH.DE,Wacker Chemie,Deutschland,77.95,-5.7,9.1,-26.2,45.0,19.5,-8.7,16.5,31,65.25,105.6,0.0,unbekannt,EUR
+NXT.AX,NextDC,Australien,12.1,16.8,-3.5,-26.1,73.0,126.2,3.3,-10.4,61,5.35,16.37,0.0,unbekannt,
+EXE,Expand Energy,USA,84.79,-0.7,-20.9,-26.1,45.8,5.0,-11.9,-27.1,12,80.79,114.68,22.7,Energy,USD
+9999.HK,NetEase,Hongkong,168.8,-14.2,-26.0,-26.1,46.0,9.7,-7.7,-24.5,20,153.89,228.46,619.8,Communication Services,HKD
+MRL.MC,Merlin Properties,Spanien,11.45,-2.1,-5.4,-26.0,48.7,4.8,-5.9,-3.9,11,10.93,15.47,0.0,unbekannt,
+AAUC.TO,Allied Gold Corporation,Kanada,32.35,1.7,2.2,-26.0,64.2,34.8,4.0,8.1,42,24.0,43.7,4.4,Basic Materials,CAD
+BC8.DE,Bechtle,Deutschland,32.54,-5.1,-24.4,-26.0,42.7,29.2,-8.7,-23.2,39,25.19,43.96,4.4,Technology,EUR
+MULT3.SA,Multiplan,Brasilien,28.79,2.7,9.5,-26.0,49.8,15.0,-4.3,-1.5,27,25.04,38.91,13.1,Real Estate,BRL
+2318.HK,Ping An Insurance,Hongkong,51.5,-2.2,-18.6,-26.0,49.4,6.4,-6.1,-5.3,15,48.38,69.58,988.7,Financial Services,HKD
+CRH,CRH plc,USA,95.81,-1.6,-23.1,-25.9,55.2,21.5,9.8,-23.1,34,78.87,129.38,64.6,Basic Materials,USD
+2331.HK,Li-Ning,Hongkong,13.43,4.8,-8.1,-25.8,67.7,33.1,24.7,-1.6,42,10.09,18.11,36.8,Consumer Cyclical,HKD
+7202.T,7202,Japan,2078.0,-5.3,-12.2,-25.8,47.4,3.8,-4.4,-8.0,10,2002.0,2798.96,1556.9,Consumer Cyclical,JPY
+6305.T,6305,Japan,5040.0,-1.5,11.0,-25.8,50.0,15.4,-14.3,14.2,28,4366.2,6790.91,1146.6,Industrials,JPY
+HAL,Halliburton,USA,31.47,-0.8,8.3,-25.7,44.8,17.9,-12.3,14.2,31,26.68,42.38,0.0,unbekannt,USD
+4183.T,4183,Japan,1718.0,1.2,-11.7,-25.7,45.9,9.2,-21.3,-6.3,20,1573.0,2311.32,0.0,unbekannt,
+CNA.L,Centrica,Grossbritannien,162.63,5.0,-6.7,-25.6,67.0,12.0,10.5,-1.6,24,145.2,218.63,7.2,Utilities,GBp
+1975.T,1975,Japan,3420.0,0.3,0.5,-25.6,52.6,12.8,-9.9,16.4,25,3032.97,4597.29,96.5,Industrials,JPY
+6503.T,6503,Japan,4859.0,-1.0,2.6,-25.5,51.4,16.4,-6.9,15.4,29,4175.09,6522.25,0.0,unbekannt,
+1963.T,1963,Japan,2134.0,-1.5,9.7,-25.5,54.3,20.1,-9.0,13.3,33,1776.4,2863.0,0.0,unbekannt,
+BEI.DE,Beiersdorf,Deutschland,80.6,-4.4,-12.0,-25.5,45.7,19.8,7.8,-13.0,33,67.3,108.22,17.1,Consumer Defensive,EUR
+1959.T,1959,Japan,7663.0,2.9,1.0,-25.4,51.1,11.2,-3.9,-0.5,23,6894.0,10269.72,0.0,unbekannt,
+MS,Morgan Stanley,USA,168.44,-10.0,-5.3,-25.4,38.8,11.0,-20.3,-2.6,22,151.78,225.92,0.0,unbekannt,
+RIO.L,Rio Tinto,Grossbritannien,6199.0,-2.9,3.6,-25.4,54.6,12.2,-14.0,9.1,24,5527.0,8306.27,0.0,unbekannt,
+0883.HK,CNOOC Limited,Hongkong,21.48,-5.5,4.2,-25.3,41.1,13.0,-14.1,4.3,25,19.01,28.76,1132.2,Energy,HKD
+HDFCLIFE.NS,HDFC Life,Indien,578.7,2.4,-22.6,-25.3,51.7,12.7,8.5,-23.5,25,513.6,775.09,1163.8,Financial Services,INR
+ABX.TO,Barrick Gold Corporation,Kanada,52.56,-6.4,-11.3,-25.3,51.0,16.7,-12.2,-3.2,30,45.02,70.35,0.0,unbekannt,
+CBK.DE,Commerzbank,Deutschland,31.97,-20.4,-9.5,-25.2,33.4,11.3,-25.1,-6.5,23,28.71,42.75,36.0,Financial Services,EUR
+6971.T,6971,Japan,2908.0,-1.0,32.8,-25.2,44.4,40.2,-16.4,40.3,46,2073.76,3886.39,0.0,unbekannt,
+WSP.TO,WSP Global Inc.,Kanada,202.45,12.1,-18.6,-25.2,62.9,26.3,11.8,-15.5,38,160.27,270.58,26.4,Industrials,CAD
+CDNS,Cadence Design Systems,USA,311.87,-7.3,0.5,-25.1,51.0,17.4,9.4,-7.5,31,265.66,416.39,89.6,Technology,USD
+HBAN,Huntington Bancshares,USA,14.02,-11.9,-17.4,-25.1,30.0,0.0,-15.4,-14.1,0,14.02,18.72,0.0,unbekannt,
+1332.T,1332,Japan,1137.0,7.2,2.5,-25.1,57.9,11.3,-6.2,-7.0,23,1022.0,1518.29,0.0,unbekannt,
+KRN.DE,Krones,Deutschland,104.2,-6.8,-21.4,-25.1,44.6,2.4,-5.8,-20.7,6,101.8,139.07,0.0,unbekannt,
+1945.T,1945,Japan,1947.0,3.8,6.9,-25.0,55.5,16.5,-5.8,5.7,30,1671.27,2595.98,67.1,Industrials,JPY
+AFX.DE,Carl Zeiss Meditec,Deutschland,31.26,-9.1,-19.3,-25.0,37.0,36.5,3.2,-20.1,44,22.9,41.7,2.8,Healthcare,EUR
+CTSH,Cognizant,USA,63.59,0.5,-19.9,-24.9,51.8,66.0,9.6,-19.4,54,38.3,84.72,27.8,Technology,USD
+GNRC,Generac,USA,221.83,17.5,57.2,-24.9,56.8,62.7,22.1,35.2,54,136.37,295.54,12.9,Industrials,USD
+HRL,Hormel Foods,USA,19.41,-12.8,-12.4,-24.8,32.8,2.7,-5.4,-14.1,7,18.9,25.8,0.0,unbekannt,
+GGP.AX,Greatland Resources,Australien,11.46,3.3,8.5,-24.8,66.7,33.6,6.7,21.4,43,8.58,15.23,8.1,Basic Materials,AUD
+III.L,3i,Grossbritannien,2630.0,2.6,-18.0,-24.8,49.7,26.4,-0.0,-17.1,39,2081.24,3495.73,27.9,unbekannt,GBp
+6273.T,6273,Japan,63230.0,5.1,11.7,-24.7,54.2,20.8,-5.1,17.0,34,52348.98,83954.88,0.0,unbekannt,
+BTE.TO,Baytex Energy Corp.,Kanada,5.83,-1.5,29.8,-24.7,45.1,42.0,-16.3,34.4,47,4.1,7.74,0.0,unbekannt,
+1944.T,1944,Japan,6320.0,9.2,-7.4,-24.6,58.2,18.5,-8.7,1.6,32,5334.0,8377.1,0.0,unbekannt,
+1808.T,1808,Japan,2552.5,-6.8,-14.8,-24.4,45.5,2.4,-8.9,-11.0,7,2493.5,3375.46,0.0,unbekannt,
+AMRZ.SW,Amrize AG,Schweiz,37.4,8.8,-14.6,-24.3,67.4,25.2,15.5,-12.6,39,29.88,49.4,20.7,Basic Materials,CHF
+BX,Blackstone Inc.,USA,118.93,-4.1,-22.0,-24.3,49.4,19.9,-4.3,-18.2,34,99.21,157.02,172.0,Financial Services,USD
+1968.T,1968,Japan,2343.0,-0.4,9.6,-24.3,53.8,12.4,-5.9,7.6,26,2084.91,3095.0,150.6,Industrials,JPY
+RNO.PA,Renault,Frankreich,25.82,-11.9,-23.6,-24.3,38.3,4.6,-12.1,-25.7,12,24.68,34.1,0.0,unbekannt,
+MPC,Marathon Petroleum,USA,365.9,-5.9,124.8,-24.3,40.8,128.2,-6.5,95.7,64,160.32,483.57,0.0,unbekannt,
+EFX.TO,Equifax Inc.,Kanada,29.57,3.8,36.1,-24.3,52.3,45.6,-4.3,49.7,49,20.3,39.04,0.0,unbekannt,
+JEN.DE,Jenoptik,Deutschland,35.98,-5.8,78.9,-24.2,49.3,92.2,-4.7,91.2,60,18.72,47.46,0.0,unbekannt,
+2382.HK,Sunny Optical,Hongkong,62.55,-5.1,-6.6,-24.2,47.4,20.5,-9.1,-6.2,35,51.93,82.57,63.1,Technology,HKD
+EQT,EQT Corporation,USA,51.11,2.4,-3.3,-24.1,48.5,5.6,-6.7,-11.8,14,48.41,67.32,33.2,Energy,USD
+MPCC.OL,MPC Container Ships,Norwegen,22.52,-11.1,37.2,-24.0,33.2,39.5,-17.3,30.9,47,16.14,29.65,10.7,Industrials,NOK
+INFY.NS,Infosys,Indien,1231.4,6.7,-21.0,-23.8,63.1,27.8,15.8,-17.6,41,963.23,1616.97,4735.4,Technology,INR
+MAU.TO,Montage Gold Corp.,Kanada,16.09,-3.0,63.0,-23.8,56.9,100.6,-16.6,99.6,62,8.02,21.12,6.6,Basic Materials,CAD
+6326.T,6326,Japan,2445.5,-4.0,10.1,-23.8,45.3,12.5,-18.6,12.6,26,2173.76,3211.37,0.0,unbekannt,
+NCLH,Norwegian Cruise Line Holdings,USA,19.07,3.5,-16.3,-23.8,60.8,35.1,30.9,-0.2,45,14.12,25.02,8.7,Consumer Cyclical,USD
+0016.HK,Sun Hung Kai Properties Limited,Hongkong,108.6,-4.0,16.1,-23.8,48.0,19.6,-4.6,12.2,34,90.82,142.55,337.6,Real Estate,HKD
+8002.T,8002,Japan,4701.0,-7.6,8.2,-23.7,45.6,18.7,-6.1,19.2,34,3961.63,6157.43,8020.4,Industrials,JPY
+ORA.AX,Orora,Australien,1.7,3.7,-19.5,-23.6,65.1,39.8,18.5,-18.0,48,1.22,2.22,1.8,Consumer Cyclical,AUD
+0005.HK,HSBC Holdings plc,Hongkong,127.9,-9.7,6.9,-23.6,36.2,21.8,-22.3,19.7,37,105.05,167.51,0.0,unbekannt,HKD
+6113.T,6113,Japan,2418.0,6.0,31.9,-23.5,54.8,36.5,-2.4,36.7,47,1771.75,3159.04,786.4,Industrials,JPY
+WDAY,"Workday, Inc.",USA,172.24,-9.4,-16.3,-23.3,40.0,53.1,-6.9,-22.1,53,112.5,224.49,47.2,Technology,USD
+ROST,Ross Stores,USA,194.99,-17.5,7.6,-23.3,29.8,11.1,-13.3,10.6,25,175.56,254.16,0.0,unbekannt,
+CVS,CVS Health,USA,83.76,-1.7,7.7,-23.3,47.4,22.2,-11.5,12.8,37,68.55,109.14,0.0,unbekannt,
+EXPE,Expedia Group,USA,259.61,0.4,-7.5,-23.2,52.1,38.8,-6.1,-1.1,48,187.06,337.97,0.0,unbekannt,
+7261.T,7261,Japan,1015.5,-11.7,-14.4,-23.2,35.4,4.7,-11.7,-6.6,13,969.5,1322.22,0.0,unbekannt,JPY
+NDX1.DE,Nordex,Deutschland,38.46,-8.1,27.1,-23.1,52.1,34.1,1.3,33.4,46,28.68,50.0,9.3,Industrials,EUR
+4005.T,4005,Japan,476.7,-5.2,8.5,-22.9,41.5,12.5,-18.7,2.6,27,423.83,618.06,0.0,unbekannt,
+ITUB4.SA,Itaú Unibanco,Brasilien,38.87,-6.8,1.5,-22.9,37.2,5.1,-8.3,2.5,14,37.0,50.43,423.0,Financial Services,BRL
+8802.T,8802,Japan,4044.0,0.0,6.1,-22.9,53.5,17.8,10.2,12.6,34,3434.0,5245.42,4414.9,Real Estate,JPY
+WTC.AX,Wisetech Global,Australien,54.07,14.7,-20.7,-22.9,57.5,88.7,66.7,-23.4,61,28.66,70.11,14.6,Technology,AUD
+BPT.AX,Beach Energy,Australien,1.0,9.9,-12.1,-22.8,69.0,23.5,13.1,-10.6,39,0.81,1.29,2.0,Energy,AUD
+HSY,Hershey Company (The),USA,178.28,3.6,0.8,-22.7,53.6,14.1,3.1,1.7,30,156.3,230.71,37.0,Consumer Defensive,USD
+AEM.TO,Agnico Eagle Mines Limited,Kanada,264.91,-1.8,14.2,-22.6,59.5,38.9,-2.4,17.1,49,190.73,342.27,131.1,Basic Materials,CAD
+JBH.AX,JB Hi-Fi,Australien,71.59,-7.4,-22.3,-22.6,39.6,10.6,9.6,-18.5,25,64.74,92.48,8.9,Consumer Cyclical,AUD
+GLEN.L,Glencore,Grossbritannien,486.9,-5.6,19.1,-22.6,49.3,30.5,-17.6,28.0,44,373.22,629.0,0.0,unbekannt,
+8308.T,8308,Japan,2019.0,-11.9,32.0,-22.6,40.3,37.3,-20.2,26.1,48,1470.41,2610.0,0.0,unbekannt,
+KEYS,Keysight Technologies,USA,300.67,4.0,45.5,-22.5,51.8,51.4,-7.7,43.4,54,198.53,388.03,0.0,unbekannt,USD
+KNT.TO,K92 Mining Inc.,Kanada,25.7,-5.2,14.3,-22.5,54.5,26.0,-11.0,24.3,42,20.4,33.17,6.4,Basic Materials,CAD
+ITC.NS,ITC,Indien,301.3,8.1,-13.2,-22.4,58.4,18.2,14.3,-21.2,35,255.0,388.41,3485.8,Consumer Defensive,INR
+HLE.DE,Hella,Deutschland,65.8,-0.6,-20.7,-22.3,45.9,2.2,-6.0,-19.1,7,64.4,84.64,0.0,unbekannt,EUR
+EVN.AX,Evolution Mining,Australien,13.39,-4.4,8.4,-22.2,61.2,31.8,-1.2,7.7,46,10.16,17.22,26.8,Basic Materials,AUD
+1964.T,1964,Japan,3870.0,2.0,-7.6,-22.2,62.9,8.4,-2.4,-10.7,21,3570.0,4976.92,0.0,unbekannt,
+6301.T,6301,Japan,6100.0,-0.5,23.8,-22.1,48.5,27.6,-17.5,21.5,43,4780.1,7829.0,0.0,unbekannt,
+1929.HK,Chow Tai Fook,Hongkong,11.58,-4.5,-3.6,-22.1,53.8,14.3,-3.0,-12.7,31,10.13,14.87,122.3,Consumer Cyclical,HKD
+9502.T,9502,Japan,2500.0,2.5,5.1,-22.1,47.8,17.7,-13.5,4.8,35,2123.53,3209.88,0.0,unbekannt,
+ALGN,Align Technology,USA,153.87,-11.7,-1.4,-22.1,42.2,10.0,2.1,-2.4,24,139.87,197.51,0.0,unbekannt,
+BARC.L,Barclays,Grossbritannien,413.9,-4.8,-13.7,-22.0,48.1,10.7,-13.5,-7.4,26,373.86,530.34,0.0,unbekannt,
+EBO.AX,EBOS Group,Australien,18.29,4.0,-18.5,-22.0,56.8,22.3,12.2,-19.6,39,14.96,23.46,3.6,Healthcare,AUD
+ADI,Analog Devices,USA,345.51,-12.2,27.7,-22.0,44.4,29.0,-4.1,25.3,44,267.79,442.73,0.0,unbekannt,
+1952.T,1952,Japan,3210.0,13.1,4.1,-21.9,61.0,20.6,4.3,8.2,38,2661.0,4111.19,142.8,Industrials,JPY
+ITSA4.SA,Itaúsa,Brasilien,12.9,-3.6,13.9,-21.9,39.7,17.2,-8.9,15.1,34,11.01,16.51,0.0,unbekannt,
+EQB.TO,EQB Inc.,Kanada,116.29,-8.6,13.2,-21.9,41.3,21.4,-9.1,23.3,39,95.8,148.88,0.0,unbekannt,
+C,Citigroup,USA,112.55,-7.7,-3.2,-21.9,36.8,8.3,-18.3,5.5,21,103.9,144.14,0.0,unbekannt,
+CFG,Citizens Financial Group,USA,57.89,-11.1,0.3,-21.9,32.1,6.5,-16.2,6.8,18,54.36,74.14,0.0,unbekannt,USD
+CCA.TO,Cogeco Communications Inc.,Kanada,57.11,6.7,-9.1,-21.8,63.9,19.5,1.8,-8.7,37,47.8,72.99,0.0,unbekannt,
+NTPC.NS,NTPC,Indien,314.5,-4.3,-3.8,-21.8,44.5,6.5,-4.4,-1.6,18,295.18,401.97,0.0,unbekannt,
+ADANIENT.NS,Adani Enterprises,Indien,2513.1,-7.1,11.2,-21.8,32.6,43.0,-14.8,12.3,52,1758.01,3212.1,0.0,unbekannt,INR
+3289.T,3289,Japan,1191.5,0.1,-13.1,-21.7,48.7,2.3,-7.4,-14.3,8,1164.5,1521.37,0.0,unbekannt,
+HSBA.L,HSBC,Grossbritannien,1250.8,-7.7,5.0,-21.7,41.2,12.5,-18.6,13.5,29,1111.33,1597.23,0.0,unbekannt,GBp
+ACX.MC,Acerinox,Spanien,14.49,-9.3,16.4,-21.6,37.5,27.1,-15.6,25.3,44,11.4,18.48,0.0,unbekannt,EUR
+2914.T,2914,Japan,6090.0,10.7,10.5,-21.6,48.3,15.7,-10.5,9.0,33,5265.0,7769.0,0.0,unbekannt,
+1044.HK,Hengan International Group Co. Ltd,Hongkong,21.6,-1.9,-18.1,-21.6,55.3,12.5,1.3,-20.2,29,19.2,27.55,0.0,unbekannt,
+JBHT,J.B. Hunt,USA,233.04,3.9,19.3,-21.6,52.9,23.7,-12.8,23.7,41,188.33,297.3,0.0,unbekannt,
+ARES,Ares Management,USA,134.47,-3.7,-16.4,-21.5,53.5,44.2,4.0,-14.7,53,93.27,171.2,47.5,Financial Services,USD
+FRA.DE,Fraport,Deutschland,66.2,-3.6,-4.5,-21.5,51.1,15.5,10.2,-5.2,33,57.3,84.37,6.1,Industrials,EUR
+AMP.AX,AMP,Australien,2.09,-7.5,17.4,-21.4,42.9,82.5,-16.1,16.5,62,1.15,2.66,0.0,unbekannt,AUD
+9005.T,9005,Japan,1543.5,-6.0,-13.3,-21.4,44.7,1.7,-4.3,-14.4,6,1518.0,1962.77,0.0,unbekannt,
+PBH.TO,Premium Brands Holdings Corporation,Kanada,80.8,4.5,-18.5,-21.4,65.6,15.8,7.3,-15.5,33,69.76,102.74,4.2,Consumer Defensive,CAD
+FTT.TO,Finning International Inc.,Kanada,89.04,0.3,19.9,-21.3,50.1,25.6,-3.7,17.0,43,70.9,113.13,0.0,unbekannt,
+MLM,Martin Marietta Materials,USA,554.17,4.5,-12.1,-21.3,59.9,17.8,10.5,-10.4,36,470.37,704.0,32.9,Basic Materials,USD
+ABBN.SW,ABB Ltd,Schweiz,69.78,-1.3,15.6,-21.2,51.1,23.6,-7.5,19.5,41,56.46,88.56,0.0,unbekannt,CHF
+FLRY3.SA,Grupo Fleury,Brasilien,21.92,6.0,53.2,-21.2,45.1,57.6,6.9,49.4,58,13.91,27.81,0.0,unbekannt,BRL
+ITH.L,Ithaca Energy,Grossbritannien,246.2,-3.8,51.7,-21.2,47.0,60.2,-12.8,50.6,58,153.68,312.6,0.0,unbekannt,
+DOO.TO,BRP Inc.,Kanada,87.4,-6.6,-10.5,-21.2,50.8,25.9,4.5,-14.9,43,69.42,110.85,6.5,Consumer Cyclical,CAD
+ADSK,Autodesk,USA,237.44,-9.8,-17.2,-21.2,42.8,26.5,12.2,-21.2,44,187.72,301.23,53.1,Technology,USD
+7912.T,7912,Japan,2595.5,-3.7,-4.5,-21.2,45.8,4.0,-14.4,2.4,13,2494.77,3294.49,0.0,unbekannt,
+NST.AX,Northern Star Resources,Australien,24.5,-8.3,2.4,-21.1,49.9,44.2,8.3,-8.4,53,16.99,31.07,32.1,Basic Materials,AUD
+1950.T,1950,Japan,4140.0,11.3,27.8,-21.1,66.2,37.8,3.6,32.8,51,3004.22,5250.0,227.9,Industrials,JPY
+BAB.L,Babcock International,Grossbritannien,1186.3,14.1,-6.8,-21.0,69.4,33.7,23.4,-3.5,49,887.18,1501.9,5.7,Industrials,GBp
+2269.HK,WuXi Biologics,Hongkong,45.72,-6.5,40.5,-21.0,50.1,53.9,-3.7,45.7,57,29.7,57.9,0.0,unbekannt,HKD
+8804.T,8804,Japan,3393.0,0.7,-2.1,-21.0,55.6,11.3,0.5,2.5,28,3047.92,4293.59,700.8,Real Estate,JPY
+CLNX.MC,Cellnex Telecom,Spanien,25.3,-4.5,-5.0,-20.9,45.4,14.1,-0.5,1.9,32,22.17,31.99,0.0,unbekannt,
+LUV,Southwest Airlines,USA,42.84,-7.5,5.1,-20.8,40.5,19.1,10.7,14.9,38,35.96,54.07,21.2,Industrials,USD
+AZO,AutoZone,USA,3080.5,-5.3,-6.8,-20.7,41.8,10.3,6.9,-18.2,26,2792.03,3882.47,49.4,Consumer Cyclical,USD
+NAS.OL,Norwegian Air Shuttle,Norwegen,13.51,-0.7,-19.0,-20.7,63.4,25.2,12.7,-17.1,44,10.79,17.03,14.0,Industrials,NOK
+CVNA,Carvana,USA,75.94,-0.4,-5.1,-20.6,59.8,35.0,8.1,-15.2,50,56.26,95.69,112.5,Consumer Cyclical,USD
+APO,Apollo Global Management,USA,119.11,-2.1,-17.3,-20.6,49.4,20.3,-6.4,-11.8,39,98.98,150.08,0.0,unbekannt,
+8354.T,8354,Japan,6389.0,-7.9,28.0,-20.5,40.0,37.7,-18.3,37.0,52,4641.28,8033.0,0.0,unbekannt,
+MARUTI.NS,Maruti Suzuki,Indien,13620.0,5.4,-17.7,-20.4,60.0,21.9,6.7,-15.3,41,11170.0,17120.06,4304.2,Consumer Cyclical,INR
+MTLN.L,Metlen Energy & Metals,Grossbritannien,40.46,-10.8,-9.6,-20.4,35.6,30.6,-13.9,-4.2,48,30.98,50.85,5.7,Utilities,EUR
+GDDY,GoDaddy,USA,102.1,-8.6,-13.9,-20.4,45.8,36.2,5.9,-19.8,51,74.99,128.3,12.0,Technology,USD
+NXPI,NXP Semiconductors,USA,262.06,2.6,20.5,-20.3,52.8,41.5,16.7,16.9,54,185.18,328.75,59.2,Technology,USD
+HWM,Howmet Aerospace,USA,233.17,7.8,10.4,-20.3,60.6,25.5,2.4,20.7,44,185.78,292.45,0.0,unbekannt,
+0027.HK,Galaxy Entertainment Group Ltd.,Hongkong,33.32,-3.8,-9.3,-20.2,52.7,17.0,3.9,-14.5,37,28.47,41.75,0.0,unbekannt,
+1946.T,1946,Japan,1931.0,6.0,-0.5,-20.2,57.7,16.7,-12.0,3.0,36,1655.0,2419.99,0.0,unbekannt,
+IMG.TO,Iamgold Corporation,Kanada,26.81,1.8,20.5,-20.1,61.6,36.9,-3.5,30.3,52,19.58,33.56,14.5,Basic Materials,CAD
+HINDALCO.NS,Hindalco Industries,Indien,913.85,-4.8,2.6,-20.1,47.7,13.3,-9.2,13.9,32,806.59,1143.73,0.0,unbekannt,
+SFR.AX,Sandfire Resources,Australien,19.02,-8.5,7.3,-20.0,52.6,31.2,-9.3,12.9,49,14.5,23.78,0.0,unbekannt,AUD
+HEI.DE,Heidelberg Materials,Deutschland,187.5,3.6,-13.8,-20.0,67.1,34.1,24.9,-14.9,50,139.8,234.32,28.4,Basic Materials,EUR
+CPFE3.SA,CPFL Energia,Brasilien,42.14,-5.7,-15.4,-20.0,38.7,2.8,-10.9,-8.5,10,40.99,52.65,47.6,Utilities,BRL
+5831.T,5831,Japan,2915.5,-8.2,20.7,-20.0,39.6,33.9,-19.4,35.3,50,2178.12,3645.0,0.0,unbekannt,
