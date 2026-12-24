@@ -587,7 +587,6 @@ APP,AppLovin,USA
 APTV,Aptiv,USA
 AQN.TO,Algonquin Power & Utilities Corp.,Kanada
 ARB.AX,ARB Corporation,Australien
-ARE,Alexandria Real Estate Equities,USA
 ARE.TO,Aecon Group Inc.,Kanada
 ARES,Ares Management,USA
 ARG.AX,Argo Investments,Australien
@@ -1312,6 +1311,7 @@ LLOY.L,Lloyds Banking Group,Grossbritannien
 LLY,Lilly (Eli),USA
 LMP.L,LondonMetric Property,Grossbritannien
 LMT,Lockheed Martin,USA
+LNG,Cheniere Energy,USA
 LNR.TO,Linamar Corporation,Kanada
 LNT,Alliant Energy,USA
 LNW.AX,Light & Wonder,Australien
@@ -1383,7 +1383,6 @@ MNG.L,M&G,Grossbritannien
 MNST,Monster Beverage,USA
 MO,Altria,USA
 MONC.MI,Moncler,Italien
-MOS,Mosaic Company (The),USA
 MOWI.OL,Mowi,Norwegen
 MPC,Marathon Petroleum,USA
 MPCC.OL,MPC Container Ships,Norwegen
@@ -1628,6 +1627,7 @@ RMS-PA,Hermès,Europa
 RMS.AX,Ramelius Resources,Australien
 RMS.PA,Hermès,Frankreich
 RNO.PA,Renault,Frankreich
+ROIV,Roivant Sciences,USA
 ROK,Rockwell Automation,USA
 ROL,"Rollins, Inc.",USA
 ROP,Roper Technologies,USA
